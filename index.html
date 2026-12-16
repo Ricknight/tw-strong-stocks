@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>台股強勢股日報</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#0f0f23;color:#edf2f7;font-family:-apple-system,BlinkMacSystemFont,'Noto Sans TC',sans-serif;overflow:hidden}
+.topbar{height:48px;background:#16213e;border-bottom:1px solid #ffffff1a;display:flex;align-items:center;justify-content:space-between;padding:0 12px;gap:8px}
+.brand{font-size:14px;font-weight:900;color:#ffd166;white-space:nowrap}
+.controls{display:flex;align-items:center;gap:8px}
+select{background:#0f0f23;color:#edf2f7;border:1px solid #3498db66;border-radius:8px;padding:5px 10px;font-size:13px;font-weight:700}
+.open-btn{font-size:12px;color:#66b3ff;text-decoration:none;padding:5px 9px;border:1px solid #66b3ff44;border-radius:8px;white-space:nowrap}
+.open-btn:hover{background:#66b3ff1a}
+iframe{width:100%;height:calc(100% - 48px);border:0;display:block;background:#0f0f23}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand">📈 台股強勢股日報</div>
+  <div class="controls">
+    <select id="dateSel" aria-label="選擇日期"></select>
+    <a id="rawLink" class="open-btn" target="_blank" rel="noopener">新分頁</a>
+  </div>
+</div>
+<iframe id="frame" title="台股強勢股日報內容"></iframe>
+<script>
+const REPORTS = [{"date": "20261216", "label": "2026/12/16", "file": "reports/20261216.html"}];
+const sel = document.getElementById('dateSel');
+const frame = document.getElementById('frame');
+const rawLink = document.getElementById('rawLink');
+
+REPORTS.forEach(r => {
+  const opt = document.createElement('option');
+  opt.value = r.file;
+  opt.textContent = r.label;
+  sel.appendChild(opt);
+});
+
+function loadReport(file) {
+  frame.src = file;
+  rawLink.href = file;
+}
+
+const params = new URLSearchParams(location.search);
+const reqDate = params.get('d');
+const found = reqDate ? REPORTS.find(r => r.date === reqDate) : null;
+const initial = found ? found.file : REPORTS[0].file;
+sel.value = initial;
+loadReport(initial);
+
+sel.addEventListener('change', () => {
+  const r = REPORTS.find(x => x.file === sel.value);
+  if (r) history.replaceState(null, '', '?d=' + r.date);
+  loadReport(sel.value);
+});
+</script>
+</body>
+</html>
