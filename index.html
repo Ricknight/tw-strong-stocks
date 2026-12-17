@@ -8,19 +8,19 @@
 <title>台股強勢股日報</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;background:#0f0f23;color:#edf2f7;font-family:-apple-system,BlinkMacSystemFont,'Noto Sans TC',sans-serif;overflow:hidden}
-.topbar{height:48px;background:#16213e;border-bottom:1px solid #ffffff1a;display:flex;align-items:center;justify-content:space-between;padding:0 12px;gap:8px}
-.brand{font-size:14px;font-weight:900;color:#ffd166;white-space:nowrap}
+html,body{height:100%;background:#111318;color:#e6e9ef;font-family:'Inter','Noto Sans TC',-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft JhengHei',sans-serif;overflow:hidden}
+.topbar{height:46px;background:#171a21;border-bottom:1px solid #262b36;display:flex;align-items:center;justify-content:space-between;padding:0 14px;gap:8px}
+.brand{font-size:13.5px;font-weight:600;color:#e6e9ef;letter-spacing:0.02em;white-space:nowrap}
 .controls{display:flex;align-items:center;gap:8px}
-select{background:#0f0f23;color:#edf2f7;border:1px solid #3498db66;border-radius:8px;padding:5px 10px;font-size:13px;font-weight:700}
-.open-btn{font-size:12px;color:#66b3ff;text-decoration:none;padding:5px 9px;border:1px solid #66b3ff44;border-radius:8px;white-space:nowrap}
-.open-btn:hover{background:#66b3ff1a}
-iframe{width:100%;height:calc(100% - 48px);border:0;display:block;background:#0f0f23}
+select{background:#111318;color:#e6e9ef;border:1px solid #343b4a;border-radius:6px;padding:4px 10px;font-size:12.5px;font-weight:500}
+.open-btn{font-size:12px;color:#b4bcc8;text-decoration:none;padding:4px 9px;border:1px solid #262b36;border-radius:6px;white-space:nowrap}
+.open-btn:hover{border-color:#7aa2c7;color:#e6e9ef}
+iframe{width:100%;height:calc(100% - 46px);border:0;display:block;background:#111318}
 </style>
 </head>
 <body>
 <div class="topbar">
-  <div class="brand">📈 台股強勢股日報</div>
+  <div class="brand">台股強勢股日報</div>
   <div class="controls">
     <select id="dateSel" aria-label="選擇日期"></select>
     <a id="rawLink" class="open-btn" target="_blank" rel="noopener">新分頁</a>
@@ -28,7 +28,7 @@ iframe{width:100%;height:calc(100% - 48px);border:0;display:block;background:#0f
 </div>
 <iframe id="frame" title="台股強勢股日報內容"></iframe>
 <script>
-const REPORTS = [{"date": "20261216", "label": "2026/12/16", "file": "reports/20261216.html"}];
+const REPORTS = [{"date": "20261217", "label": "2026/12/17", "file": "reports/20261217.html"}, {"date": "20261216", "label": "2026/12/16", "file": "reports/20261216.html"}];
 const sel = document.getElementById('dateSel');
 const frame = document.getElementById('frame');
 const rawLink = document.getElementById('rawLink');
