@@ -41,8 +41,9 @@ REPORTS.forEach(r => {
 });
 
 function loadReport(file) {
-  frame.src = file;
-  rawLink.href = file;
+  const busted = file + '?v=1797514150';
+  frame.src = busted;
+  rawLink.href = busted;
 }
 
 const params = new URLSearchParams(location.search);
