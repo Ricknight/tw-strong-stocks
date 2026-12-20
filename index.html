@@ -5,83 +5,59 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>台股盤後日報（強勢股 / 可轉債）</title>
+<title>台股強勢股日報</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;background:#1e232d;color:#f3f5f9;font-family:'Inter','Noto Sans TC',-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft JhengHei',sans-serif;overflow:hidden}
-.topbar{height:48px;background:#272d3a;border-bottom:1px solid #3d4659;display:flex;align-items:center;justify-content:space-between;padding:0 12px;gap:8px}
-.mode-tabs{display:flex;align-items:center;gap:4px;background:#1e232d;padding:3px;border-radius:7px;border:1px solid #3d4659}
-.mode-btn{background:transparent;border:0;color:#a0aab9;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:5px;cursor:pointer;white-space:nowrap;font-family:inherit}
-.mode-btn.active{background:rgba(140,184,224,0.2);color:#f2f7fc}
-.controls{display:flex;align-items:center;gap:7px}
-select{background:#1e232d;color:#f3f5f9;border:1px solid #505c73;border-radius:6px;padding:4px 8px;font-size:12.5px;font-weight:500}
-.open-btn{font-size:12px;color:#cfd6e1;text-decoration:none;padding:4px 8px;border:1px solid #3d4659;border-radius:6px;white-space:nowrap}
+.topbar{height:46px;background:#272d3a;border-bottom:1px solid #3d4659;display:flex;align-items:center;justify-content:space-between;padding:0 14px;gap:8px}
+.brand{font-size:13.5px;font-weight:600;color:#f3f5f9;letter-spacing:0.02em;white-space:nowrap}
+.controls{display:flex;align-items:center;gap:8px}
+select{background:#1e232d;color:#f3f5f9;border:1px solid #505c73;border-radius:6px;padding:4px 10px;font-size:12.5px;font-weight:500}
+.open-btn{font-size:12px;color:#cfd6e1;text-decoration:none;padding:4px 9px;border:1px solid #3d4659;border-radius:6px;white-space:nowrap}
 .open-btn:hover{border-color:#8cb8e0;color:#ffffff}
-iframe{width:100%;height:calc(100% - 48px);border:0;display:block;background:#1e232d}
+iframe{width:100%;height:calc(100% - 46px);border:0;display:block;background:#1e232d}
 </style>
 </head>
 <body>
 <div class="topbar">
-  <div class="mode-tabs">
-    <button class="mode-btn" data-mode="stock" type="button">強勢股</button>
-    <button class="mode-btn" data-mode="cb" type="button">可轉債</button>
-  </div>
+  <div class="brand">台股強勢股日報</div>
   <div class="controls">
     <select id="dateSel" aria-label="選擇日期"></select>
     <a id="rawLink" class="open-btn" target="_blank" rel="noopener">新分頁</a>
   </div>
 </div>
-<iframe id="frame" title="台股盤後日報內容"></iframe>
+<iframe id="frame" title="台股強勢股日報內容"></iframe>
 <script>
-const DATA = {
-  stock: [{"date": "20261218", "label": "2026/12/18", "file": "reports/20261218.html"}, {"date": "20261217", "label": "2026/12/17", "file": "reports/20261217.html"}, {"date": "20261216", "label": "2026/12/16", "file": "reports/20261216.html"}],
-  cb: [{"date": "20261218", "label": "2026/12/18", "file": "cb/20261218.html"}]
-};
-const VER = '1797781144';
+const REPORTS = [{"date": "20261218", "label": "2026/12/18", "file": "reports/20261218.html"}, {"date": "20261217", "label": "2026/12/17", "file": "reports/20261217.html"}, {"date": "20261216", "label": "2026/12/16", "file": "reports/20261216.html"}];
 const sel = document.getElementById('dateSel');
 const frame = document.getElementById('frame');
 const rawLink = document.getElementById('rawLink');
-const btns = document.querySelectorAll('.mode-btn');
 
-let curMode = 'stock';
+REPORTS.forEach(r => {
+  const opt = document.createElement('option');
+  opt.value = r.file;
+  opt.textContent = r.label;
+  sel.appendChild(opt);
+});
 
 function loadReport(file) {
-  const busted = file + '?v=' + VER;
+  const busted = file + '?v=1797781986';
   frame.src = busted;
   rawLink.href = busted;
 }
 
-function setMode(mode, reqDate) {
-  if (!DATA[mode] || !DATA[mode].length) mode = DATA.stock.length ? 'stock' : 'cb';
-  curMode = mode;
-  btns.forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
-  const list = DATA[mode] || [];
-  sel.innerHTML = '';
-  list.forEach(r => {
-    const opt = document.createElement('option');
-    opt.value = r.file;
-    opt.textContent = r.label;
-    sel.appendChild(opt);
-  });
-  const found = reqDate ? list.find(r => r.date === reqDate) : null;
-  const chosen = found || list[0];
-  if (chosen) {
-    sel.value = chosen.file;
-    history.replaceState(null, '', '?t=' + mode + '&d=' + chosen.date);
-    loadReport(chosen.file);
-  }
-}
+const params = new URLSearchParams(location.search);
+const reqDate = params.get('d');
+const found = reqDate ? REPORTS.find(r => r.date === reqDate) : null;
+const initial = found ? found.file : REPORTS[0].file;
+sel.value = initial;
+loadReport(initial);
 
-btns.forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode, null)));
 sel.addEventListener('change', () => {
-  const r = (DATA[curMode] || []).find(x => x.file === sel.value);
-  if (r) history.replaceState(null, '', '?t=' + curMode + '&d=' + r.date);
+  const r = REPORTS.find(x => x.file === sel.value);
+  if (r) history.replaceState(null, '', '?d=' + r.date);
   loadReport(sel.value);
 });
-
-const params = new URLSearchParams(location.search);
-const initMode = params.get('t') === 'cb' ? 'cb' : 'stock';
-setMode(initMode, params.get('d'));
 </script>
 </body>
 </html>
