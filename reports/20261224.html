@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>台股強勢股日報 — 2026/12/24</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --fs: 1.06;
+  --bg: #1e232d;
+  --surface: #272d3a;
+  --surface-2: #303847;
+  --chip-bg: #222834;
+  --row-hover: #2f3645;
+  --border: #3d4659;
+  --border-strong: #505c73;
+  --text: #f3f5f9;
+  --heading: #ffffff;
+  --text-2: #d4dbe6;
+  --muted: #a0aab9;
+  --accent: #8cb8e0;
+  --accent-bg: rgba(140, 184, 224, 0.18);
+  --accent-text: #f2f7fc;
+  --up: #ed8282;
+  --up-text: #f7baba;
+  --up-bg: rgba(237, 130, 130, 0.16);
+  --dn: #74c694;
+  --dn-text: #abe2c4;
+  --dn-bg: rgba(116, 198, 148, 0.15);
+  --warn: #e6b36e;
+  --warn-text: #f2d0a0;
+  --warn-bg: rgba(230, 179, 110, 0.16);
+  --fs-text: #e6d0a6;
+}
+body.br-dark {
+  --bg: #111318;
+  --surface: #171a21;
+  --surface-2: #1e222b;
+  --chip-bg: #14171d;
+  --row-hover: #1d212a;
+  --border: #282d39;
+  --border-strong: #373f50;
+  --text: #e8ebf0;
+  --text-2: #b8c0cc;
+  --muted: #828b9c;
+}
+body.br-bright {
+  --bg: #2c3340;
+  --surface: #363e4f;
+  --surface-2: #404a5e;
+  --chip-bg: #313847;
+  --row-hover: #3e475a;
+  --border: #4e5970;
+  --border-strong: #64728e;
+  --text: #f7f9fc;
+  --heading: #ffffff;
+  --text-2: #e2e7f0;
+  --muted: #b6c0d0;
+}
+body.br-light {
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --surface-2: #f6f8fa;
+  --chip-bg: #f8f9fb;
+  --row-hover: #f0f3f7;
+  --border: #dde2ea;
+  --border-strong: #c2cad6;
+  --text: #1a1f29;
+  --heading: #11151c;
+  --text-2: #3c4556;
+  --muted: #667085;
+  --accent: #35699e;
+  --accent-bg: rgba(53, 105, 158, 0.11);
+  --accent-text: #1f4e7e;
+  --up: #c43e3e;
+  --up-text: #a83232;
+  --up-bg: rgba(196, 62, 62, 0.1);
+  --dn: #267847;
+  --dn-text: #1f663b;
+  --dn-bg: rgba(38, 120, 71, 0.1);
+  --warn: #a86819;
+  --warn-text: #8c5511;
+  --warn-bg: rgba(168, 104, 25, 0.11);
+  --fs-text: #8a641d;
+}
+body.fs-sm { --fs: 0.92; }
+body.fs-md { --fs: 1.06; }
+body.fs-lg { --fs: 1.22; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: calc(14px * var(--fs, 1.06));
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+strong { color: var(--heading); font-weight: 600; }
+.mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+.up { color: var(--up); }
+.dn { color: var(--dn); }
+.warn { color: var(--warn); }
+
+.wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 64px; }
+
+/* Header */
+.header { padding-bottom: 20px; margin-bottom: 24px; border-bottom: 1px solid var(--border); }
+.header-top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+.header .eyebrow { font-size: calc(11px * var(--fs, 1.06)); letter-spacing: 1.6px; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+.header h1 { font-size: calc(26px * var(--fs, 1.06)); font-weight: 700; letter-spacing: -0.02em; margin-top: 4px; color: var(--heading); }
+.header .date { font-size: calc(14px * var(--fs, 1.06)); color: var(--text-2); font-weight: 500; }
+.header .rule { font-size: calc(12px * var(--fs, 1.06)); color: var(--muted); margin-top: 6px; }
+.pref-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; }
+.pref-group { display: inline-flex; align-items: center; gap: 2px; background: var(--surface); border: 1px solid var(--border); border-radius: 7px; padding: 2px; }
+.pref-lbl { font-size: 11px !important; color: var(--muted); padding: 0 7px 0 6px; font-weight: 500; }
+.pref-btn { background: transparent; border: 0; color: var(--text-2); font-size: 11.5px !important; font-weight: 500; padding: 4px 8px; border-radius: 5px; cursor: pointer; font-family: inherit; }
+.pref-btn:hover { color: var(--heading); }
+.pref-btn.on { background: var(--accent-bg); color: var(--accent-text); font-weight: 600; }
+
+/* Overview */
+.overview {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 22px;
+  margin-bottom: 24px;
+}
+.overview-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.label { font-size: calc(11px * var(--fs, 1.06)); color: var(--muted); font-weight: 500; letter-spacing: 0.03em; }
+.index-row { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-top: 2px; }
+.index { font-size: calc(32px * var(--fs, 1.06)); font-weight: 700; letter-spacing: -0.02em; color: var(--heading); }
+.change { font-size: calc(17px * var(--fs, 1.06)); font-weight: 600; }
+.headline { font-size: calc(13.5px * var(--fs, 1.06)); color: var(--text-2); max-width: 520px; line-height: 1.6; }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+.stat .k { font-size: calc(11px * var(--fs, 1.06)); color: var(--muted); }
+.stat .v { font-size: calc(14px * var(--fs, 1.06)); font-weight: 600; color: var(--text); margin-top: 3px; }
+.stat .sub { font-size: calc(11px * var(--fs, 1.06)); color: var(--muted); margin-top: 1px; }
+
+.catalyst { padding-top: 15px; }
+.catalyst .k { font-size: calc(12px * var(--fs, 1.06)); font-weight: 600; color: var(--text); margin-bottom: 5px; }
+.catalyst .v { font-size: calc(13.5px * var(--fs, 1.06)); color: var(--text-2); line-height: 1.8; }
+
+/* Controls */
+.controls-panel { margin-bottom: 18px; }
+.search-row { display: flex; gap: 8px; align-items: center; margin-bottom: 12px; flex-wrap: wrap; }
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: var(--text);
+  font-size: calc(13px * var(--fs, 1.06));
+  font-family: inherit;
+  outline: none;
+}
+.search-input:focus { border-color: var(--accent); }
+.search-input::placeholder { color: var(--muted); }
+.tool-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-2);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: calc(12px * var(--fs, 1.06));
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+.tool-btn:hover { border-color: var(--border-strong); color: var(--text); }
+
+.filter-block { margin-bottom: 10px; }
+.filter-label { font-size: calc(11px * var(--fs, 1.06)); color: var(--muted); font-weight: 500; margin-bottom: 6px; }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.filters button {
+  padding: 5px 11px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  font-size: calc(12px * var(--fs, 1.06));
+  font-weight: 500;
+  font-family: inherit;
+  background: var(--surface);
+  color: var(--text-2);
+  transition: background .15s, border-color .15s, color .15s;
+}
+.filters button:hover { border-color: var(--border-strong); color: var(--text); }
+.filters button.active {
+  background: var(--accent-bg);
+  border-color: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+.filters button.active-warn {
+  background: var(--up-bg);
+  border-color: var(--up);
+  color: var(--up-text);
+  font-weight: 600;
+}
+.result-meta { font-size: calc(12px * var(--fs, 1.06)); color: var(--muted); margin: 10px 0 12px; }
+
+/* Stock cards */
+.stock-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 8px;
+  overflow: hidden;
+  transition: border-color .15s;
+}
+.stock-card:hover { border-color: var(--border-strong); }
+.stock-card.expanded { border-color: var(--border-strong); }
+.card-header {
+  padding: 13px 16px;
+  display: grid;
+  grid-template-columns: 32px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+.rank { font-size: calc(12px * var(--fs, 1.06)); color: var(--muted); font-weight: 500; text-align: right; }
+.title-line { display: flex; gap: 7px; align-items: center; flex-wrap: wrap; }
+.name { font-size: calc(15px * var(--fs, 1.06)); font-weight: 600; color: var(--heading); }
+.code { font-size: calc(12.5px * var(--fs, 1.06)); color: var(--muted); }
+.pill {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 4px;
+  font-size: calc(11px * var(--fs, 1.06));
+  font-weight: 500;
+  background: var(--surface-2);
+  color: var(--text-2);
+  border: 1px solid var(--border);
+}
+.pill-mkt { color: var(--muted); background: transparent; }
+.pill-lock { color: var(--up-text); background: var(--up-bg); border-color: rgba(223,109,109,0.35); }
+.pill-high { color: var(--up-text); background: var(--up-bg); border-color: rgba(223,109,109,0.4); }
+.pill-medium { color: var(--warn-text); background: var(--warn-bg); border-color: rgba(212,157,87,0.4); }
+.pill-healthy { color: var(--dn-text); background: var(--dn-bg); border-color: rgba(93,168,122,0.35); }
+.pill-neutral { color: var(--muted); background: var(--surface-2); border-color: var(--border); }
+
+.preview { font-size: calc(12.5px * var(--fs, 1.06)); color: var(--muted); margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 640px; }
+.price { text-align: right; white-space: nowrap; }
+.price .p { font-size: calc(15.5px * var(--fs, 1.06)); font-weight: 600; color: var(--heading); }
+.price .pct { font-size: calc(12.5px * var(--fs, 1.06)); font-weight: 600; color: var(--up); margin-left: 6px; }
+.price .vol-mini { font-size: calc(11.5px * var(--fs, 1.06)); color: var(--muted); margin-top: 2px; }
+
+.card-body { display: none; padding: 0 16px 16px; }
+.stock-card.expanded .card-body { display: block; }
+.inner { border-top: 1px solid var(--border); padding-top: 14px; }
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.info {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+.info .k { font-size: calc(10.5px * var(--fs, 1.06)); color: var(--muted); }
+.info .v { font-size: calc(12.5px * var(--fs, 1.06)); font-weight: 600; color: var(--text); margin-top: 2px; }
+
+.chip-box {
+  margin-top: 12px;
+  background: var(--chip-bg);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--border-strong);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+.chip-box.alert-high { border-left-color: var(--up); }
+.chip-box.alert-medium { border-left-color: var(--warn); }
+.chip-box.alert-healthy { border-left-color: var(--dn); }
+.chip-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+.chip-title { font-size: calc(12px * var(--fs, 1.06)); font-weight: 600; color: var(--text); }
+.chip-summary { font-size: calc(13px * var(--fs, 1.06)); color: var(--text-2); margin-bottom: 10px; line-height: 1.7; }
+
+.broker-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.broker-col { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; }
+.broker-col .bt { font-size: calc(11px * var(--fs, 1.06)); font-weight: 600; color: var(--muted); margin-bottom: 5px; padding-bottom: 4px; border-bottom: 1px solid var(--border); }
+.b-row { display: flex; justify-content: space-between; gap: 8px; font-size: calc(12px * var(--fs, 1.06)); padding: 3px 0; color: var(--text-2); }
+.b-row.df-hit { color: var(--up-text); font-weight: 600; }
+.b-row.fs-hit { color: var(--fs-text); }
+.b-tag { font-size: calc(10px * var(--fs, 1.06)); color: var(--muted); margin-left: 4px; }
+
+.detail-list { margin-top: 12px; display: grid; gap: 8px; }
+.detail .k { font-size: calc(11px * var(--fs, 1.06)); color: var(--muted); font-weight: 600; margin-bottom: 2px; }
+.detail .v { font-size: calc(13.5px * var(--fs, 1.06)); color: var(--text-2); line-height: 1.75; }
+
+.load-more-wrap { text-align: center; margin: 16px 0 8px; }
+.load-more-btn {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+  padding: 9px 22px;
+  border-radius: 8px;
+  font-size: calc(13px * var(--fs, 1.06));
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+.load-more-btn:hover { border-color: var(--accent); color: #fff; }
+
+/* Analysis sections */
+.section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px;
+  margin-top: 24px;
+}
+.section h2 {
+  font-size: calc(17px * var(--fs, 1.06));
+  font-weight: 700;
+  color: var(--heading);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.section h3 {
+  font-size: calc(13.5px * var(--fs, 1.06));
+  font-weight: 600;
+  color: var(--text);
+  margin: 20px 0 10px;
+}
+.section h3:first-of-type { margin-top: 0; }
+.section p { font-size: calc(13.5px * var(--fs, 1.06)); color: var(--text-2); line-height: 1.85; }
+
+.item-block {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+}
+.item-block:last-child { border-bottom: 0; padding-bottom: 0; }
+.item-title { font-size: calc(13.5px * var(--fs, 1.06)); font-weight: 600; color: var(--text); }
+.item-desc { font-size: calc(13px * var(--fs, 1.06)); color: var(--text-2); margin-top: 4px; line-height: 1.75; }
+
+.alert-item {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--border-strong);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+}
+.alert-item.tone-high { border-left-color: var(--up); }
+.alert-item.tone-med { border-left-color: var(--warn); }
+.alert-item.tone-ok { border-left-color: var(--dn); }
+.alert-title { font-size: calc(13px * var(--fs, 1.06)); font-weight: 600; color: var(--text); }
+.alert-desc { font-size: calc(13px * var(--fs, 1.06)); color: var(--text-2); margin-top: 4px; line-height: 1.75; }
+
+.pick-item {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+}
+.pick-item:last-child { border-bottom: 0; padding-bottom: 0; }
+.pick-title { font-size: calc(13.5px * var(--fs, 1.06)); font-weight: 600; color: var(--text); }
+.pick-desc { font-size: calc(13px * var(--fs, 1.06)); color: var(--text-2); margin-top: 3px; line-height: 1.75; }
+
+.risk-list { padding-left: 18px; color: var(--text-2); font-size: calc(13px * var(--fs, 1.06)); line-height: 1.8; }
+.risk-list li { margin: 6px 0; }
+
+/* Appendix table */
+.appendix { margin-top: 24px; }
+.appendix-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.appendix h2 { font-size: calc(16px * var(--fs, 1.06)); font-weight: 700; color: var(--heading); margin: 0; }
+.appendix-tools { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.appendix-meta { font-size: calc(12px * var(--fs, 1.06)); color: var(--muted); }
+.tablewrap {
+  overflow: auto;
+  max-height: 660px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+table { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 1120px; }
+th, td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  font-size: calc(12px * var(--fs, 1.06));
+  white-space: nowrap;
+}
+thead tr.sort-row th {
+  position: sticky;
+  top: 0;
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-weight: 600;
+  font-size: 12px !important;
+  line-height: 1.2;
+  padding: 0 10px;
+  z-index: 3;
+  cursor: pointer;
+  user-select: none;
+  height: 36px;
+}
+thead tr.sort-row th:hover { color: var(--heading); background: var(--row-hover); }
+thead tr.sort-row th.num { text-align: right; }
+thead tr.sort-row th .sort-ico { font-size: 10px !important; margin-left: 4px; color: var(--muted); opacity: 0.65; }
+thead tr.sort-row th.sorted { color: var(--accent-text); }
+thead tr.sort-row th.sorted .sort-ico { color: var(--accent); opacity: 1; }
+thead tr.filter-row th {
+  position: sticky;
+  top: 36px;
+  background: var(--surface);
+  z-index: 2;
+  padding: 5px 6px;
+  border-bottom: 1px solid var(--border-strong);
+}
+.th-in, .th-sel {
+  width: 100%;
+  min-width: 52px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 3px 5px;
+  font-size: 11px !important;
+  font-family: inherit;
+  outline: none;
+}
+.th-in.num-in { text-align: right; font-family: 'JetBrains Mono', ui-monospace, monospace; }
+.th-in:focus, .th-sel:focus { border-color: var(--accent); }
+.th-in::placeholder { color: var(--muted); opacity: 0.7; }
+td { color: var(--text-2); }
+td.num { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; text-align: right; }
+tbody tr:hover td { background: var(--row-hover); }
+
+.footer-note {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: calc(11.5px * var(--fs, 1.06));
+  color: var(--muted);
+  line-height: 1.8;
+}
+.footer-note + .footer-note { margin-top: 10px; }
+
+@media (max-width: 820px) {
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .info-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .wrap { padding: 18px 12px 48px; }
+  .header h1 { font-size: calc(22px * var(--fs, 1.06)); }
+  .index { font-size: calc(26px * var(--fs, 1.06)); }
+  .change { font-size: calc(15px * var(--fs, 1.06)); }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .broker-grid { grid-template-columns: 1fr; }
+  .card-header { grid-template-columns: 24px 1fr auto; padding: 11px 12px; gap: 8px; }
+  .preview { display: none; }
+  .name { font-size: calc(14px * var(--fs, 1.06)); }
+  .price .p { font-size: calc(14px * var(--fs, 1.06)); }
+  .price .pct { display: block; margin-left: 0; font-size: calc(12px * var(--fs, 1.06)); }
+}
+</style></head>
+<body><div class="wrap">
+<div class="header">
+  <div class="header-top">
+    <div>
+      <div class="eyebrow">Taiwan Stock Daily Briefing</div>
+      <h1>台股強勢股日報</h1>
+    </div>
+    <div class="date mono">2026/12/24（四）</div>
+  </div>
+  <div class="rule">篩選條件：上市＋上櫃，單日漲幅 ≥ 7.0%，排除成交量 &lt; 200 張（另排除低流動性個股 8 檔）</div>
+  <div class="pref-bar">
+    <div class="pref-group" id="fsGroup" aria-label="字體大小">
+      <span class="pref-lbl">字體</span>
+      <button class="pref-btn" data-fs="sm" type="button">小</button>
+      <button class="pref-btn" data-fs="md" type="button">中</button>
+      <button class="pref-btn" data-fs="lg" type="button">大</button>
+    </div>
+    <div class="pref-group" id="brGroup" aria-label="亮度與底色">
+      <span class="pref-lbl">亮度</span>
+      <button class="pref-btn" data-br="dark" type="button">深</button>
+      <button class="pref-btn" data-br="mid" type="button">中</button>
+      <button class="pref-btn" data-br="bright" type="button">亮</button>
+      <button class="pref-btn" data-br="light" type="button">白</button>
+    </div>
+  </div>
+</div>
+
+<div class="overview">
+  <div class="overview-top">
+    <div>
+      <div class="label">加權指數</div>
+      <div class="index-row">
+        <div class="index mono">38,040.02</div>
+        <div class="change mono up">+768.89（+2.06%）</div>
+      </div>
+    </div>
+    <div class="headline">大盤強彈 768 點重返 38,000！散熱雙雄鎖漲停、ETF 換股猛掃半導體通路，54 檔強勢股中 15 檔亮高隔日沖警訊</div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="k">大盤成交值</div><div class="v mono">5,882.95 億</div></div>
+    <div class="stat"><div class="k">強勢股家數</div><div class="v mono">54 檔</div><div class="sub">漲停鎖死 37 檔</div></div>
+    <div class="stat"><div class="k">隔日沖警訊</div><div class="v mono up">15 高 / 11 中</div><div class="sub">佔比達警戒門檻</div></div>
+    <div class="stat"><div class="k">三大法人</div><div class="v mono">+246.59 億</div></div>
+    <div class="stat"><div class="k">外資</div><div class="v mono">+253.00 億</div></div>
+    <div class="stat"><div class="k">投信 / 自營商</div><div class="v mono">-27.09 / +20.69 億</div></div>
+  </div>
+  <div class="catalyst">
+    <div class="k">盤面催化劑與籌碼定調</div>
+    <div class="v">受美中貿易休戰協議（釜山協議）延長半年、美股科技股與輝達（NVIDIA）回神激勵，12/24 平安夜台股擺脫昨日重挫陰霾展開強勢反彈，終場大漲 <strong>768.89 點（+2.06%）</strong>收 <strong>38,040.02 點</strong>，重新站回 38,000 點整數大關與 5 日線，台積電上漲 55 元收 2,120 元、台達電大漲 4.55% 重返千元收 1,035 元。惟適逢聖誕與年底長假前夕，大盤成交值略縮至 <strong>5,882.95 億元</strong>，呈現「價漲量縮、權值修復」格局。三大法人合計買超 <strong>+246.59 億元</strong>（<strong>外資連續兩日回補 +253.00 億元</strong>、投信小賣 -27.09 億元、自營商 +20.69 億元）。全場符合條件強勢股共 <strong>54 檔（漲停鎖死 37 檔）</strong>，以 <strong>AI 散熱雙雄</strong>（奇鋐、健策鎖停）、<strong>高股息 ETF 換股被動買盤鎖定之半導體通路與伺服器指標</strong>（大聯大、文曄、緯穎）、<strong>機器人自動化</strong>（所羅門、盟立、高鋒、和大）及昨日強勢延續的<strong>資安軟體與生技防疫</strong>為主軸；另須注意 <strong>15 檔亮高度隔日沖紅燈</strong>（11 檔中度），明日開高仍需提防短線倒貨與換手震盪。</div>
+  </div>
+</div>
+
+<div class="controls-panel">
+  <div class="search-row">
+    <input id="searchBox" class="search-input" type="search" placeholder="搜尋股票代碼、名稱或關鍵字（例如：2344、信驊、隔日沖）">
+    <button id="toggleAllBtn" class="tool-btn" type="button">全部收合</button>
+  </div>
+  <div class="filter-block">
+    <div class="filter-label">題材分類</div>
+    <div class="filters" id="filters"></div>
+  </div>
+  <div class="filter-block">
+    <div class="filter-label">籌碼與隔日沖狀態</div>
+    <div class="filters" id="chip-filters"></div>
+  </div>
+  <div class="result-meta" id="result-meta"></div>
+</div>
+
+<div id="stock-list"></div>
+<div class="load-more-wrap" id="load-more-wrap"></div>
+
+<div class="section">
+  <h2>盤後資金輪動與籌碼判讀</h2>
+
+  <h3>今日資金輪動主線</h3>
+  <p>繼昨日「棄硬就軟」避險殺盤後，12/24 盤面轉為<strong>「AI 硬體跌深強彈＋ETF 換股機構買盤＋軟體生技強者續飆」</strong>的多軸輪動。從籌碼結構拆解，今日最關鍵的辨識重點在於區分<strong>「投信與 ETF 換股被動機構買盤」</strong>與<strong>「本土隔日沖鎖碼」</strong>：如 <strong>大聯大（3702）投信單日狂買 +20,663 張、文曄（3036）投信大買 +11,784 張</strong>（皆為 00919 等高股息 ETF 年底換股生效期機構席位買盤，由凱基、永豐金、富邦、華南永昌總公司執行，隔日沖 0.0%），以及 <strong>緯穎（6669）投信大買 +3,923 張</strong>（00713 等 ETF 納入，元大證券與統一總公司主買、隔日沖 0.0%），均屬扎實法人機構籌碼而非散戶隔日沖。此外，跌深的 AI 散熱雙雄 <strong>奇鋐（3017）與健策（3653）</strong> 同步鎖死漲停，網通龍頭 <strong>中磊（5388）</strong> 爆量 81.6 億元續獲外資與投信同買 +3,255 張；相對地，昨日連飆的資安小型股與生技補漲股中，<strong>博晟生醫(63.5%)、凌網(31.5%)、匯鑽科(28.0%)、友勁(26.1%)、偉康科技(23.2%)、欣大健康(23.1%)、楠梓電(13.5%)</strong> 均已出現凱基系高比例鎖板，短線追高風險顯著升溫。</p>
+
+  <h3>題材結構</h3>
+  <div><div class="item-block"><div class="item-title">AI 散熱 / 伺服器 / 半導體與通路（11 檔）：跌深強彈與 ETF 換股雙引擎</div><div class="item-desc">受前兩日急殺後回補與 ETF 換股買盤雙重推動：<strong>奇鋐(3017)</strong> 收 2,325 元鎖停、法人買超 +609 張且隔日沖僅 1.92%；<strong>健策(3653)</strong> 鎖 4,925 元漲停、委買 1,096 張；<strong>緯穎(6669)</strong> 大漲 8.41%（115.7 億元）獲投信狂買 +3,923 張、<strong>文曄(3036)</strong> 與 <strong>大聯大(3702)</strong> 獲投信分別大買 +11,784 張與 +20,663 張，皆為 00919／00713 年底換股總公司機構席位買盤且隔日沖 0.0%。另邊緣 AI <strong>宸曜(6922)</strong> 土洋同買鎖停、<strong>高力(8996)</strong> 漲 7.05%；須留意 <strong>匯鑽科(28.02%)、騏億鑫(7.63%)</strong> 隔日沖偏高。</div></div>
+<div class="item-block"><div class="item-title">機器人 / 工具機 / 自動化（10 檔）：CES 2027 暖身全面點火</div><div class="item-desc">隨 2027 年初 CES 展將近，實體 AI 與機器人概念再起：<strong>所羅門(2359)</strong> 爆量 19.1 億元鎖 122 元漲停、三大法人買超 +1,180 張（惟凱基-台北介入 5.72% 亮高警訊）；<strong>盟立(2464)</strong> 爆量 78.5 億元大漲 7.10%，獲投信逆勢加碼 +1,939 張；<strong>高鋒(4510)</strong> 鎖單 5,564 張、<strong>和大(1536)</strong> 鎖單 12,676 張（元大證券單點買超 80.88%）、<strong>富田-創(4590)</strong> 零隔日沖鎖停、<strong>雅特力-KY(6907)</strong> 機器人靈巧手 MCU 攻頂。惟 <strong>慧友(15.31%)、彬台(9.77%)、所羅門(6.55%)</strong> 須防凱基-台北短線倒貨。</div></div>
+<div class="item-block"><div class="item-title">生技醫療 / 防疫概念（15 檔）：新藥授權續強、防疫口罩急拉</div><div class="item-desc"><strong>浩鼎(4174)</strong> 受諾華 ADC 授權發酵連 3 停收 160 元，投信今日轉買 +265 張、隔日沖降至 5.50%；<strong>泰福-KY(6541)、台新藥(6838)、訊聯基因(4160)</strong> 均連 2 停。另傳出新疆等地疫情消息點火防疫族群：<strong>恆大(1325)、康那香(9919)、美德醫療-DR(9103)</strong> 齊攻漲停，<strong>毛寶(1732)</strong> 大漲 8.26%，四者隔日沖皆極低（0%–1.53%）。須嚴防 <strong>博晟生醫(63.51%)、欣大健康(23.10%)、訊聯(11.69%)、訊聯基因(7.46%)</strong> 之隔日沖賣壓。</div></div>
+<div class="item-block"><div class="item-title">網通 / 光通訊（5 檔）：外資續抱中磊、東典與台林連 3 停</div><div class="item-desc"><strong>中磊(5388)</strong> 今日續放量 77,545 張（81.6 億元）勁揚 7.35% 收 109.5 元，外資續買 +3,041 張、投信 +230 張且隔日沖僅 0.46%；<strong>東典光電(6588)</strong> 受誠美材換股結盟發酵連 3 停逼近百元（99.4 元、成交 10.2 億元）；<strong>台林(5353)</strong> 量比 10.13 倍連 3 停且隔日沖 0.0%；<strong>宇智(6470)</strong> 鎖單 3,367 張；惟低價股 <strong>友勁(6142)</strong> 遭凱基-台北介入 22.06%（合計隔日沖 26.06%）。</div></div>
+<div class="item-block"><div class="item-title">資安 / 軟體 / 系統整合（7 檔）：4 檔連 4 停，流動性與隔日沖警戒拉高</div><div class="item-desc">資安軟體連飆氣勢未歇，<strong>偉康科技(6865)、奧義賽博-KY創(7823)、凌網(5212)、安瑞-KY(3664)</strong> 同步拉出<strong>連 4 根漲停</strong>，<strong>海柏特(6884)</strong> 連 2 停，<strong>綠界科技*(6763)</strong> 與 <strong>嘉實(3158)</strong> 同步鎖停。惟多數軟體股單日成交量僅 300–850 張且近 20 日漲幅已達 +80% 至 +168%，<strong>凌網(31.52%)、偉康科技(23.21%)、海柏特(10.84%)、綠界科技*(10.28%)</strong> 隔日沖密集，奧義賽博亦有華南永昌單點佔 51.98%，追價風險極高。</div></div>
+<div class="item-block"><div class="item-title">PCB / 傳產與其他電子（6 檔）：外資鎖定競國與正新，楠梓電見凱基-信義鎖板</div><div class="item-desc"><strong>楠梓電(2316)</strong> 放量 12.1 億元鎖 157 元漲停（委買 9,077 張），投信買超 +524 張但遭凱基-信義單點大買 +997 張（12.74%），合計隔日沖 13.51%；<strong>競國(6108)</strong> 受惠 DDR5 記憶體模組板需求轉盈鎖停，外資買超 +1,034 張（高盛、小摩、美林同買）；傳產 <strong>正新(2105)</strong> 獲外資爆買 +8,821 張大漲 8.12%，光學感測 <strong>菱光(8249)</strong> 漲 8.26%、<strong>虹光(2380)</strong> 與 <strong>聲寶(1604)</strong> 同步收漲。</div></div></div>
+
+  <h3>隔日沖鎖板與籌碼警示</h3>
+  <div><div class="alert-item tone-high"><div class="alert-title">高度隔日沖鎖板警訊（15 檔，明日早盤開高慎防集體倒貨）</div><div class="alert-desc">今日凱基-台北、凱基-城中、凱基-信義、凱基-站前與永豐金-忠孝積極鎖定中小型漲停股，高風險名單共 15 檔：<strong>博晟生醫(6733, 63.51%)、凌網(5212, 31.52%)、匯鑽科(8431, 28.02%)、友勁(6142, 26.06%)、偉康科技(6865, 23.21%)、欣大健康(4198, 23.10%)、慧友(5484, 15.31%)、楠梓電(2316, 13.51%)、訊聯(1784, 11.69%)、海柏特(6884, 10.84%)、綠界科技*(6763, 10.28%)、彬台(3379, 9.77%)、騏億鑫(7848, 7.63%)、訊聯基因(4160, 7.46%)、所羅門(2359, 6.55%)</strong>。其中博晟生醫僅成交 211 張卻有永豐金-忠孝(41.6%)與凱基-城中(21.0%)聯手掃貨逾六成；凌網、偉康科技已連 4 停且隔日沖逾兩成，明日 09:00–09:15 易出現開高急殺換手。</div></div>
+<div class="alert-item tone-med"><div class="alert-title">連 4 停過熱與單一分點極端集中警示</div><div class="alert-desc"><strong>偉康科技(6865)</strong> 連 4 停、20 日暴漲 <strong>+168.27%</strong>；<strong>奧義賽博-KY創(7823)</strong> 連 4 停、20 日 <strong>+129.92%</strong>（華南永昌單點佔 51.98%）；<strong>凌網(5212)</strong> 連 4 停、20 日 <strong>+80.87%</strong>（台新-松德單點佔 60.11%）。另有 <strong>和大(1536)</strong> 元大證券單點佔 80.88%、<strong>天擎(6708)</strong> 富邦-豐原單點佔 72.44%、<strong>永笙-KY(4178)</strong> 台新-松德佔 44.71%、<strong>聲寶(1604)</strong> 元大-中山北路佔 40.0%，籌碼過度集中單一分點或成交量偏低（200–400 張），須嚴防流動性反轉風險。</div></div>
+<div class="alert-item tone-ok"><div class="alert-title">ETF 換股與外資／投信實質重倉且隔日沖極低（籌碼最健康）</div><div class="alert-desc"><strong>大聯大(3702)</strong> 投信狂買 <strong>+20,663 張</strong>、<strong>文曄(3036)</strong> 投信大買 <strong>+11,784 張</strong>、<strong>緯穎(6669)</strong> 投信買超 <strong>+3,923 張</strong>，三者皆為高股息 ETF 年底換股由總公司機構席位執行，本土隔日沖 <strong>0.0%</strong>；<strong>中磊(5388)</strong> 外資 +3,041／投信 +230 張、隔日沖 0.46%；<strong>奇鋐(3017)</strong> 爆量 73.2 億鎖停、三大法人 +609 張、隔日沖 1.92%；<strong>正新(2105)</strong> 外資大買 +8,821 張；<strong>競國(6108)</strong> 外資 +1,034 張；<strong>宸曜(6922)</strong> 土洋同買 +206 張、隔日沖 0.0%；<strong>高鋒(4510)</strong> 鎖單 5,564 張、法人 +106 張。</div></div></div>
+
+  <h3>最具代表性個股</h3>
+  <div><div class="pick-item"><div class="pick-title">1. 奇鋐（3017）&amp; 健策（3653）— AI 散熱雙雄連袂鎖停，領軍電子硬體反攻</div><div class="pick-desc">前兩日隨大盤急殺修正後，今日資金果斷回流高確定性的液冷散熱與均熱片雙指標。奇鋐放量 73.2 億元鎖 2,325 元漲停、法人同買 +609 張（野村、美林、法巴居前三大買超），隔日沖僅 1.92%；健策鎖 4,925 元漲停且委買高掛 1,096 張，直接穩住千金股與 AI 伺服器多頭軍心。</div></div>
+<div class="pick-item"><div class="pick-title">2. 緯穎（6669）、文曄（3036）、大聯大（3702）— ETF 年底換股投信狂掃，零隔日沖</div><div class="pick-desc">三檔均受 00919、00713 等高股息 ETF 年底成分股換血生效期推升，今日投信分別大買 <strong>+3,923 張（緯穎）、+11,784 張（文曄）、+20,663 張（大聯大）</strong>，買超前三大分點均為元大、凱基、永豐金、華南永昌、富邦等總公司機構執行席位，本土隔日沖 <strong>0.0%</strong>，屬標準機構法人換股籌碼，切勿誤判為短線隔日沖。</div></div>
+<div class="pick-item"><div class="pick-title">3. 中磊（5388）— 連日爆量 81.6 億續漲 7.35%，外資投信連買</div><div class="pick-desc">繼昨日逆勢爆量近百億後，今日再放量 77,545 張（81.6 億元）收 109.5 元，20 日累計漲幅 +60.56%。外資續買 +3,041 張、投信 +230 張，瑞銀、高盛、大摩列前三大買超，傳統隔日沖僅 0.46%，為全場中大型網通股中換手最順暢的領頭羊。</div></div>
+<div class="pick-item"><div class="pick-title">4. 浩鼎（4174）&amp; 東典光電（6588）— 產業實質結盟／授權催化連 3 停</div><div class="pick-desc">浩鼎受諾華 ADC 授權利多發酵連 3 停收 160 元，今日放量 5,781 張換手後投信轉買 +265 張、隔日沖自昨日 24.3% 大幅降溫至 5.50%；東典光電因誠美材換股結盟連 3 停收 99.4 元（成交 10.2 億），隔日沖僅 4.25%，兩者籌碼均較昨日明顯沉澱。</div></div>
+<div class="pick-item"><div class="pick-title">5. 宸曜（6922）&amp; 競國（6108）— 中小型基本面轉機＋法人／外資買超</div><div class="pick-desc">宸曜（邊緣 AI／半導體設備自動化）放量 3.52 倍鎖 266 元漲停，外資(+132)與投信(+77)齊買且隔日沖 0.0%；競國受惠 DDR5 記憶體模組板放量轉盈鎖停，外資買超 +1,034 張（高盛、小摩、美林進駐），皆具實質業績與法人買盤支撐。</div></div></div>
+
+  <h3>短線風險與明日觀察</h3>
+  <ul class="risk-list"><li><strong>平安夜價漲量縮、外資期貨淨空單仍高：</strong>大盤雖強彈 768 點站回 38,040 點，但成交值縮至 5,882.95 億（較 12/23 量縮），且外資台指期淨空單仍高達近 10 萬口水準，節前觀望氣氛下明日早盤仍須觀察大型權值與成交量能否有效跟上。</li>
+<li><strong>15 檔高隔日沖鎖板股明日早盤防集體獲利回吐：</strong>博晟生醫(63.5%)、凌網(31.5%)、匯鑽科(28.0%)、友勁(26.1%)、偉康科技(23.2%)、欣大健康(23.1%)、慧友(15.3%)、楠梓電(13.5%)、訊聯(11.7%) 等均見凱基系與永豐金-忠孝重壓，切勿於明日開高時盲目追高。</li>
+<li><strong>連 4 停資安股與低量股流動性風險：</strong>偉康科技（20 日 +168.3%）、奧義賽博-KY創（20 日 +129.9%）、凌網（20 日 +80.9%）均已連 4 根漲停且日成交量不足千張，另有 8 檔強勢股因日量未達 200 張被排除，中小型股流動性極端分化。</li>
+<li><strong>當沖統計資料暫缺提醒：</strong>今日 TWSE 官方 TWTB4U 當沖明細來源持續解析異常（0 筆），報表中當沖比顯示 0.0% 屬系統來源暫缺，並非當日實際零當沖，判斷盤中過熱度請搭配量比與券商分點進出交叉檢視。</li></ul>
+</div>
+
+<div class="appendix">
+  <div class="appendix-head">
+    <h2>12/24 全部 54 檔強勢股價量與籌碼總表</h2>
+    <div class="appendix-tools">
+      <span class="appendix-meta" id="all-meta">顯示 54 / 54 檔 · 點標題排序，數值欄可輸入如 1000 或 &lt;50</span>
+      <button class="tool-btn" id="resetTableBtn" type="button">重設篩選／排序</button>
+    </div>
+  </div>
+  <div class="tablewrap">
+    <table id="all-table">
+      <thead>
+        <tr class="sort-row" id="all-sort-row">
+          <th class="num" data-key="idx" data-type="num">#<span class="sort-ico">▲</span></th>
+          <th data-key="code" data-type="str">代碼<span class="sort-ico">↕</span></th>
+          <th data-key="name" data-type="str">股票<span class="sort-ico">↕</span></th>
+          <th data-key="market" data-type="str">市場<span class="sort-ico">↕</span></th>
+          <th data-key="theme" data-type="str">題材<span class="sort-ico">↕</span></th>
+          <th class="num" data-key="n_close" data-type="num">收盤<span class="sort-ico">↕</span></th>
+          <th class="num" data-key="n_chg" data-type="num">漲幅<span class="sort-ico">↕</span></th>
+          <th class="num" data-key="n_vol" data-type="num">量(張)<span class="sort-ico">↕</span></th>
+          <th class="num" data-key="n_vr" data-type="num">量比<span class="sort-ico">↕</span></th>
+          <th class="num" data-key="n_d5" data-type="num">近5日<span class="sort-ico">↕</span></th>
+          <th class="num" data-key="n_d10" data-type="num">近10日<span class="sort-ico">↕</span></th>
+          <th class="num" data-key="n_d20" data-type="num">近20日<span class="sort-ico">↕</span></th>
+          <th class="num" data-key="n_inst" data-type="num">三大法人(張)<span class="sort-ico">↕</span></th>
+          <th class="num" data-key="n_dt" data-type="num">當沖%<span class="sort-ico">↕</span></th>
+          <th class="num" data-key="n_df" data-type="num">隔日沖%<span class="sort-ico">↕</span></th>
+          <th data-key="dfShort" data-type="str">分點判讀<span class="sort-ico">↕</span></th>
+        </tr>
+        <tr class="filter-row" id="all-filter-row">
+          <th></th>
+          <th><input class="th-in" data-fkey="code" placeholder="篩選"></th>
+          <th><input class="th-in" data-fkey="name" placeholder="篩選"></th>
+          <th><select class="th-sel" data-fkey="market" data-exact="1"><option value="">全部</option></select></th>
+          <th><select class="th-sel" data-fkey="theme" data-exact="1"><option value="">全部</option></select></th>
+          <th><input class="th-in num-in" data-fkey="n_close" data-num="1" placeholder=">="></th>
+          <th><input class="th-in num-in" data-fkey="n_chg" data-num="1" placeholder=">="></th>
+          <th><input class="th-in num-in" data-fkey="n_vol" data-num="1" placeholder=">="></th>
+          <th><input class="th-in num-in" data-fkey="n_vr" data-num="1" placeholder=">="></th>
+          <th><input class="th-in num-in" data-fkey="n_d5" data-num="1" placeholder=">="></th>
+          <th><input class="th-in num-in" data-fkey="n_d10" data-num="1" placeholder=">="></th>
+          <th><input class="th-in num-in" data-fkey="n_d20" data-num="1" placeholder=">="></th>
+          <th><input class="th-in num-in" data-fkey="n_inst" data-num="1" placeholder=">="></th>
+          <th><input class="th-in num-in" data-fkey="n_dt" data-num="1" placeholder=">="></th>
+          <th><input class="th-in num-in" data-fkey="n_df" data-num="1" placeholder=">="></th>
+          <th><select class="th-sel" data-fkey="dfShort" data-exact="1"><option value="">全部</option></select></th>
+        </tr>
+      </thead>
+      <tbody id="all-body"></tbody>
+    </table>
+  </div>
+</div>
+
+<div class="footer-note"><strong>資料來源與計算口徑：</strong>
+<a href="https://www.twse.com.tw/" target="_blank">臺灣證券交易所（TWSE）</a>、<a href="https://www.tpex.org.tw/" target="_blank">證券櫃檯買賣中心（TPEx）</a>、<a href="https://fubon-ebrokerdj.fbs.com.tw/" target="_blank">嘉實資訊公開券商分點明細</a>、中央社、鉅亨網、聯合報、工商時報、中時新聞網、非凡新聞 2026/12/24 盤後報導。
+價量、漲跌幅、近 5/10/20 日報酬、量比（今日量÷前5日均量）、三大法人、當沖比重取自臺灣證券交易所（TWSE）與櫃買中心（TPEx）盤後官方資料；市值依收盤價×最新已發行股數計算；個股前 15 大買賣超券商分點取自公開券商分點明細（富邦／國泰嘉實系統）。隔日沖分點統計涵蓋凱基台北／松山／市政／城中／站前、富邦嘉義／建國、元大土城永寧、虎尾幫、國票安和、永豐松山、群益大安等常見隔日沖分點，並獨立標記美林、摩根大通、瑞銀等外資短線分點。
+</div>
+<div class="footer-note"><strong>免責聲明：</strong>本報告為 2026/12/24 盤後市場與公開籌碼資料整理，僅供研究參考，不構成任何投資建議。知名隔日沖分點亦可能包含一般客戶或波段單，隔日開盤走勢仍受美股、大盤量能與突發消息影響；追高與高週轉個股波動劇烈，請審慎評估風險。</div>
+</div>
+
+<script>
+const THEMES=[{"id": "ai_cooling_server", "name": "AI 散熱 / 伺服器 / 半導體與通路", "color": "#7aa2c7"}, {"id": "robot_auto", "name": "機器人 / 工具機 / 自動化", "color": "#7aa2c7"}, {"id": "biotech", "name": "生技醫療 / 防疫概念", "color": "#7aa2c7"}, {"id": "optical_cpo", "name": "網通 / 光通訊", "color": "#7aa2c7"}, {"id": "cyber_soft", "name": "資安 / 軟體 / 系統整合", "color": "#7aa2c7"}, {"id": "pcb_other", "name": "PCB / 傳產與其他電子", "color": "#7aa2c7"}];
+const STOCKS=[{"rank": 1, "code": "3017", "name": "奇鋐", "market": "上市", "theme": "ai_cooling_server", "close": "2,325", "changePct": "+9.93%", "volume": "3,234 張", "tradeValue": "73.24 億", "volRatio": "1.02x", "marketCap": "9,172 億", "weekPct": "-9.88%", "d10": "-8.28%", "d20": "-16.82%", "breakType": "鎖漲停 · 跌深反彈（5日 -9.88%）", "locked": true, "bidLockLots": 428, "consecLU": 1, "foreignLots": 547, "trustLots": 61, "dealerLots": 1, "instTotalLots": 609, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "healthy", "dfLabel": "法人／主力集中", "dfNetLots": 62, "dfVolPct": 1.92, "mainConcPct": 19.2, "dfSummary": "知名隔日沖分點合計買超 62 張（佔成交 1.92%）：凱基-城中(+51張/1.6%)、凱基-信義(+11張/0.34%、只買不賣)；外資分點合計買超 808 張（24.98%）：港商野村(+414張/12.96%)、美林(+211張/6.6%)、法銀巴黎(+139張/4.35%)；尾盤漲停鎖死（委買排隊 428 張）；主力買賣超淨集中度 +19.2%，籌碼結構相對穩定。", "topBuyers": [{"broker": "港商野村", "net": 414, "pct": 12.96, "isDF": false, "isFS": true}, {"broker": "美林", "net": 211, "pct": 6.6, "isDF": false, "isFS": true}, {"broker": "法銀巴黎", "net": 139, "pct": 4.35, "isDF": false, "isFS": true}, {"broker": "富邦證券", "net": 69, "pct": 2.16, "isDF": false, "isFS": false}, {"broker": "凱基-城中", "net": 51, "pct": 1.6, "isDF": true, "isFS": false}], "topSellers": [{"broker": "台灣摩根士丹利", "net": 94, "pct": 2.94}, {"broker": "摩根大通", "net": 57, "pct": 1.78}, {"broker": "亞東-新竹", "net": 40, "pct": 1.25}, {"broker": "新加坡商瑞銀", "net": 34, "pct": 1.06}, {"broker": "群益金鼎", "net": 31, "pct": 0.97}], "driver": "AI 液冷散熱龍頭 · 73.2 億強鎖漲停 · 法人買超 +609 張", "reason": "奇鋐擺脫前兩日重挫陰霾，今日爆量 73.2 億元強鎖 2,325 元漲停（委買 428 張）。受惠 AI 伺服器水冷板、分歧管與 CDU 液冷滲透率持續拉升，三大法人買超 <strong>+609 張</strong>（外資 +547／投信 +61），港商野村(+414)、美林(+211)與法銀巴黎(+139)居前三大買超，本土隔日沖僅佔 1.92%，領軍散熱族群強勢反攻。", "news": "聯合報／FTNN：資金回流 AI 散熱主流，奇鋐強攻 2,325 元漲停", "peers": "健策(3653)、高力(8996)、其陽(3564)、緯穎(6669)"}, {"rank": 2, "code": "3653", "name": "健策", "market": "上市", "theme": "ai_cooling_server", "close": "4,925", "changePct": "+9.93%", "volume": "847 張", "tradeValue": "40.69 億", "volRatio": "0.54x", "marketCap": "7,250 億", "weekPct": "-10.54%", "d10": "-3.43%", "d20": "+7.42%", "breakType": "鎖漲停 · 跌深反彈（5日 -10.54%）", "locked": true, "bidLockLots": 1096, "consecLU": 1, "foreignLots": 22, "trustLots": -6, "dealerLots": 11, "instTotalLots": 26, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "foreign_short", "dfLabel": "外資短線大買", "dfNetLots": 33, "dfVolPct": 3.9, "mainConcPct": 13.11, "dfSummary": "知名隔日沖分點合計買超 33 張（佔成交 3.9%）：凱基-台北(+21張/2.48%)、凱基-城中(+12張/1.42%、只買不賣)；外資分點合計買超 103 張（12.16%）：新加坡商瑞銀(+30張/3.54%)、美林(+24張/2.83%)、港商野村(+16張/1.89%)；尾盤漲停鎖死（委買排隊 1,096 張）。", "topBuyers": [{"broker": "富邦證券", "net": 44, "pct": 5.19, "isDF": false, "isFS": false}, {"broker": "新加坡商瑞銀", "net": 30, "pct": 3.54, "isDF": false, "isFS": true}, {"broker": "美林", "net": 24, "pct": 2.83, "isDF": false, "isFS": true}, {"broker": "凱基-台北", "net": 21, "pct": 2.48, "isDF": true, "isFS": false}, {"broker": "港商野村", "net": 16, "pct": 1.89, "isDF": false, "isFS": true}], "topSellers": [{"broker": "統一", "net": 21, "pct": 2.48}, {"broker": "永豐金-敦南", "net": 20, "pct": 2.36}, {"broker": "兆豐-大同", "net": 11, "pct": 1.3}, {"broker": "中國信託", "net": 9, "pct": 1.06}, {"broker": "國泰-敦南", "net": 6, "pct": 0.71}], "driver": "均熱片千金指標 · 鎖 4,925 元漲停委買 1,096 張", "reason": "健策隨美系 AI 晶片與 ASIC/TPU 散熱均熱片長線需求回溫，成交 40.7 億元直奔 4,925 元漲停（委買高掛 1,096 張），結束近五日 -10.54% 修正。三大法人小買 +26 張，富邦總公司、瑞銀與美林進駐，惟凱基-台北與凱基-城中合計佔比 3.90%（外資與短線分點交錯）。", "news": "FTNN／CMoney：AI 散熱與先進封裝題材發酵，健策與奇鋐齊亮紅燈", "peers": "奇鋐(3017)、高力(8996)、緯穎(6669)"}, {"rank": 3, "code": "6669", "name": "緯穎", "market": "上市", "theme": "ai_cooling_server", "close": "1,675", "changePct": "+8.41%", "volume": "7,035 張", "tradeValue": "115.68 億", "volRatio": "0.87x", "marketCap": "9,782 億", "weekPct": "+7.03%", "d10": "+13.18%", "d20": "+6.69%", "breakType": "首日轉強（5日 +7.03%）", "locked": false, "bidLockLots": 0, "consecLU": 0, "foreignLots": -1574, "trustLots": 3923, "dealerLots": -239, "instTotalLots": 2110, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "healthy", "dfLabel": "法人／主力集中", "dfNetLots": 0, "dfVolPct": 0.0, "mainConcPct": 9.32, "dfSummary": "買超前 15 大未見本土指標隔日沖大戶明顯集中；主力買賣超淨集中度 +9.32%，籌碼結構相對穩定。", "topBuyers": [{"broker": "元大證券", "net": 1970, "pct": 28.24, "isDF": false, "isFS": false}, {"broker": "統一", "net": 1300, "pct": 18.64, "isDF": false, "isFS": false}, {"broker": "群益金鼎", "net": 248, "pct": 3.56, "isDF": false, "isFS": false}, {"broker": "(牛牛牛)亞證券", "net": 85, "pct": 1.22, "isDF": false, "isFS": false}, {"broker": "國泰證券", "net": 82, "pct": 1.18, "isDF": false, "isFS": false}], "topSellers": [{"broker": "兆豐-中壢", "net": 1184, "pct": 16.97}, {"broker": "美林", "net": 546, "pct": 7.83}, {"broker": "美商高盛", "net": 442, "pct": 6.34}, {"broker": "摩根大通", "net": 274, "pct": 3.93}, {"broker": "新加坡商瑞銀", "net": 195, "pct": 2.8}], "driver": "00713 等 ETF 年底換股 · 投信狂買 +3,923 張 · 零隔日沖", "reason": "緯穎放量 115.7 億元（7,035 張）大漲 8.41% 收 1,675 元。受惠 <strong>元大台灣高息低波（00713）等高股息 ETF 年底成分股納入過渡買盤</strong>，投信單日狂掃 <strong>+3,923 張</strong>完全吃下外資 -1,574 張賣壓；前三大買超為元大證券(+1,970 張, 28.24%)與統一總公司(+1,300 張, 18.64%)等機構執行席位，本土隔日沖 0.0%，屬純正法人籌碼。", "news": "聯合報／ETtoday：高股息 ETF 年底換股買盤湧入，緯穎大漲逾 8%", "peers": "文曄(3036)、大聯大(3702)、奇鋐(3017)、健策(3653)"}, {"rank": 4, "code": "3036", "name": "文曄", "market": "上市", "theme": "ai_cooling_server", "close": "214.5", "changePct": "+8.33%", "volume": "20,890 張", "tradeValue": "42.84 億", "volRatio": "0.76x", "marketCap": "2,888 億", "weekPct": "+15.32%", "d10": "+28.06%", "d20": "+27.30%", "breakType": "波段延伸（10日 +28.06%）", "locked": false, "bidLockLots": 0, "consecLU": 0, "foreignLots": -5566, "trustLots": 11784, "dealerLots": -569, "instTotalLots": 5649, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "healthy", "dfLabel": "法人／主力集中", "dfNetLots": 0, "dfVolPct": 0.0, "mainConcPct": 15.76, "dfSummary": "買超前 15 大未見本土指標隔日沖大戶明顯集中；主力買賣超淨集中度 +15.76%，籌碼結構相對穩定。", "topBuyers": [{"broker": "華南永昌", "net": 3950, "pct": 18.91, "isDF": false, "isFS": false}, {"broker": "富邦證券", "net": 3322, "pct": 15.9, "isDF": false, "isFS": false}, {"broker": "群益金鼎", "net": 1744, "pct": 8.35, "isDF": false, "isFS": false}, {"broker": "永豐金證券", "net": 1602, "pct": 7.67, "isDF": false, "isFS": false}, {"broker": "台灣摩根士丹利", "net": 123, "pct": 0.59, "isDF": false, "isFS": true}], "topSellers": [{"broker": "摩根大通", "net": 1169, "pct": 5.6}, {"broker": "國票-安和", "net": 1018, "pct": 4.87}, {"broker": "港商野村", "net": 937, "pct": 4.49}, {"broker": "美商高盛", "net": 916, "pct": 4.38}, {"broker": "新加坡商瑞銀", "net": 827, "pct": 3.96}], "driver": "00919 換股被動資金 · 投信大買 +11,784 張 · 零隔日沖", "reason": "文曄成交 42.8 億元（20,890 張）大漲 8.33% 收 214.5 元。因新納入 <strong>00919 群益台灣精選高息等 ETF 成分股</strong>，<strong>投信單日狂買 +11,784 張</strong>（外資對作調節 -5,566 張），買盤高度集中於華南永昌(+3,950, 18.91%)、富邦證券(+3,322, 15.90%)與群益金鼎(+1,744, 8.35%)等總公司法人下單席位，隔日沖 0.0%。", "news": "自由財經／聯合報：00919 年底換股生效期點火，文曄獲投信爆買逾萬張", "peers": "大聯大(3702)、緯穎(6669)"}, {"rank": 5, "code": "3702", "name": "大聯大", "market": "上市", "theme": "ai_cooling_server", "close": "94.7", "changePct": "+8.23%", "volume": "44,763 張", "tradeValue": "42.08 億", "volRatio": "1.37x", "marketCap": "1,659 億", "weekPct": "+11.81%", "d10": "+16.63%", "d20": "+20.95%", "breakType": "突破延伸（5日 +11.81%）", "locked": false, "bidLockLots": 0, "consecLU": 0, "foreignLots": -12347, "trustLots": 20663, "dealerLots": -679, "instTotalLots": 7636, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "healthy", "dfLabel": "法人／主力集中", "dfNetLots": 0, "dfVolPct": 0.0, "mainConcPct": 16.51, "dfSummary": "買超前 15 大未見本土指標隔日沖大戶明顯集中；主力買賣超淨集中度 +16.51%，籌碼結構相對穩定。", "topBuyers": [{"broker": "凱基", "net": 7863, "pct": 17.57, "isDF": false, "isFS": false}, {"broker": "永豐金證券", "net": 7154, "pct": 15.98, "isDF": false, "isFS": false}, {"broker": "富邦證券", "net": 3108, "pct": 6.94, "isDF": false, "isFS": false}, {"broker": "元大證券", "net": 2760, "pct": 6.17, "isDF": false, "isFS": false}, {"broker": "台新", "net": 423, "pct": 0.94, "isDF": false, "isFS": false}], "topSellers": [{"broker": "美商高盛", "net": 4693, "pct": 10.48}, {"broker": "摩根大通", "net": 3184, "pct": 7.11}, {"broker": "台灣摩根士丹利", "net": 1776, "pct": 3.97}, {"broker": "凱基-台北", "net": 1090, "pct": 2.44}, {"broker": "凱基-士林", "net": 789, "pct": 1.76}], "driver": "00919 換股主力標的 · 投信狂買 +20,663 張 · 零隔日沖", "reason": "大聯大爆量 44,763 張（42.1 億元）大漲 8.23% 收 94.7 元，三大法人合計買超 +7,636 張，其中 <strong>投信單日掃貨高達 +20,663 張</strong>承接外資 -12,347 張調節。前三大分點凱基(+7,863, 17.57%)、永豐金證券(+7,154, 15.98%)、富邦證券(+3,108, 6.94%)皆為 ETF 投信法人代操總公司席位，隔日沖 0.0%。", "news": "自由財經／理財周刊：00919 新納入成分股發威，大聯大獲投信狂掃逾 2 萬張", "peers": "文曄(3036)、緯穎(6669)"}, {"rank": 6, "code": "5388", "name": "中磊", "market": "上市", "theme": "optical_cpo", "close": "109.5", "changePct": "+7.35%", "volume": "77,545 張", "tradeValue": "81.56 億", "volRatio": "2.28x", "marketCap": "333 億", "weekPct": "+43.51%", "d10": "+52.29%", "d20": "+60.56%", "breakType": "短線過熱（5日 +43.51%）", "locked": false, "bidLockLots": 0, "consecLU": 0, "foreignLots": 3041, "trustLots": 230, "dealerLots": -16, "instTotalLots": 3255, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "normal", "dfLabel": "籌碼分散", "dfNetLots": 358, "dfVolPct": 0.46, "mainConcPct": 5.59, "dfSummary": "知名隔日沖分點合計買超 358 張（佔成交 0.46%）：永豐金-松山(+221張/0.28%)、凱基-站前(+137張/0.18%)；外資分點合計買超 4,549 張（5.87%）：新加坡商瑞銀(+1,290張/1.66%)、美商高盛(+1,269張/1.64%)、台灣摩根士丹利(+1,220張/1.57%)。", "topBuyers": [{"broker": "新加坡商瑞銀", "net": 1290, "pct": 1.66, "isDF": false, "isFS": true}, {"broker": "美商高盛", "net": 1269, "pct": 1.64, "isDF": false, "isFS": true}, {"broker": "台灣摩根士丹利", "net": 1220, "pct": 1.57, "isDF": false, "isFS": true}, {"broker": "統一", "net": 1056, "pct": 1.36, "isDF": false, "isFS": false}, {"broker": "富邦證券", "net": 689, "pct": 0.89, "isDF": false, "isFS": false}], "topSellers": [{"broker": "凱基-台北", "net": 1346, "pct": 1.74}, {"broker": "元大-和平", "net": 665, "pct": 0.86}, {"broker": "台新", "net": 575, "pct": 0.74}, {"broker": "群益金鼎", "net": 244, "pct": 0.31}, {"broker": "富邦-青埔", "net": 231, "pct": 0.3}], "driver": "北美雲端與 PQC 網通 · 爆量 81.6 億、法人連買 +3,255 張", "reason": "中磊延續昨日逆勢強攻氣勢，今日再爆 77,545 張（81.6 億元、量比 2.28 倍）勁揚 7.35% 收 109.5 元，近 20 日漲幅達 +60.56%。三大法人續買 <strong>+3,255 張</strong>（外資 +3,041／投信 +230），瑞銀、高盛、大摩齊站買方，傳統隔日沖僅 0.46%，為大成交值股中最具延續性之網通指標。", "news": "永豐金證／聯合報：外資連續回補北美網通急單受惠股，中磊帶量續創波段高", "peers": "東典光電(6588)、台林(5353)、宇智(6470)、友勁(6142)"}, {"rank": 7, "code": "2464", "name": "盟立", "market": "上市", "theme": "robot_auto", "close": "188.5", "changePct": "+7.10%", "volume": "43,172 張", "tradeValue": "78.49 億", "volRatio": "1.08x", "marketCap": "432 億", "weekPct": "+4.43%", "d10": "+2.17%", "d20": "+32.75%", "breakType": "首日轉強（5日 +4.43%）", "locked": false, "bidLockLots": 0, "consecLU": 0, "foreignLots": -7079, "trustLots": 1939, "dealerLots": 86, "instTotalLots": -5054, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "normal", "dfLabel": "籌碼分散", "dfNetLots": 121, "dfVolPct": 0.28, "mainConcPct": -9.08, "dfSummary": "知名隔日沖分點合計買超 121 張（佔成交 0.28%）：國泰-敦南(+121張/0.28%)。", "topBuyers": [{"broker": "元大證券", "net": 804, "pct": 1.86, "isDF": false, "isFS": false}, {"broker": "富邦證券", "net": 476, "pct": 1.1, "isDF": false, "isFS": false}, {"broker": "永豐金證券", "net": 370, "pct": 0.86, "isDF": false, "isFS": false}, {"broker": "凱基", "net": 326, "pct": 0.76, "isDF": false, "isFS": false}, {"broker": "統一", "net": 263, "pct": 0.61, "isDF": false, "isFS": false}], "topSellers": [{"broker": "美商高盛", "net": 2893, "pct": 6.7}, {"broker": "台灣摩根士丹利", "net": 1212, "pct": 2.81}, {"broker": "新加坡商瑞銀", "net": 825, "pct": 1.91}, {"broker": "凱基-台北", "net": 706, "pct": 1.64}, {"broker": "摩根大通", "net": 649, "pct": 1.5}], "driver": "自動化設備與機器人 · 爆量 78.5 億漲 7.10% · 投信買 +1,939 張", "reason": "盟立爆出 43,172 張（78.5 億元）大漲 7.10% 收 188.5 元，近 20 日漲幅 +32.75%。籌碼呈現土洋對作：外資逢高調節 -7,079 張，<strong>投信逆勢買超 +1,939 張</strong>力挺（元大、富邦、永豐金總公司均為買盤），本土隔日沖佔比僅 0.28%。", "news": "鉅亨網／CMoney：自動化與先進封裝機器人需求穩健，盟立放量收漲逾 7%", "peers": "所羅門(2359)、高鋒(4510)、和大(1536)、雅特力-KY(6907)"}, {"rank": 8, "code": "8996", "name": "高力", "market": "上市", "theme": "ai_cooling_server", "close": "1,215", "changePct": "+7.05%", "volume": "3,367 張", "tradeValue": "39.20 億", "volRatio": "1.06x", "marketCap": "1,138 億", "weekPct": "-2.41%", "d10": "-5.81%", "d20": "+27.09%", "breakType": "跌深反彈（5日 -2.41%）", "locked": false, "bidLockLots": 0, "consecLU": 0, "foreignLots": -564, "trustLots": -48, "dealerLots": 8, "instTotalLots": -604, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "normal", "dfLabel": "籌碼分散", "dfNetLots": 108, "dfVolPct": 3.21, "mainConcPct": -5.76, "dfSummary": "知名隔日沖分點合計買超 108 張（佔成交 3.21%）：國票-安和(+70張/2.08%、只買不賣)、凱基-信義(+38張/1.13%、只買不賣)。", "topBuyers": [{"broker": "台灣摩根士丹利", "net": 100, "pct": 2.97, "isDF": false, "isFS": true}, {"broker": "康和", "net": 81, "pct": 2.41, "isDF": false, "isFS": false}, {"broker": "國票-安和", "net": 70, "pct": 2.08, "isDF": true, "isFS": false}, {"broker": "元大證券", "net": 66, "pct": 1.96, "isDF": false, "isFS": false}, {"broker": "凱基-信義", "net": 38, "pct": 1.13, "isDF": true, "isFS": false}], "topSellers": [{"broker": "新加坡商瑞銀", "net": 218, "pct": 6.47}, {"broker": "摩根大通", "net": 195, "pct": 5.79}, {"broker": "美商高盛", "net": 100, "pct": 2.97}, {"broker": "凱基-台北", "net": 70, "pct": 2.08}, {"broker": "美林", "net": 52, "pct": 1.54}], "driver": "液冷 CDU 與燃料電池 · 隨散熱族群強彈 7.05%", "reason": "高力受惠 AI 液冷散熱歧管／CDU 與燃料電池熱交換器長線題材，隨奇鋐、健策漲停帶動，今日成交 39.2 億元（3,367 張）大漲 7.05% 收 1,215 元。惟三大法人小幅調節 -604 張（外資 -564），短線隔日沖 3.21%，上方仍待消化前波套牢賣壓。", "news": "富邦證／鉅亨網：散熱族群集體反彈，高力強漲逾 7% 站回 1,200 元", "peers": "奇鋐(3017)、健策(3653)、其陽(3564)"}, {"rank": 9, "code": "2359", "name": "所羅門", "market": "上市", "theme": "robot_auto", "close": "122", "changePct": "+9.91%", "volume": "16,420 張", "tradeValue": "19.12 億", "volRatio": "0.79x", "marketCap": "209 億", "weekPct": "+15.64%", "d10": "+22.00%", "d20": "+59.48%", "breakType": "鎖漲停 · 中期主升（20日 +59.48%）", "locked": true, "bidLockLots": 254, "consecLU": 1, "foreignLots": 1044, "trustLots": 0, "dealerLots": 136, "instTotalLots": 1180, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 6.5%", "dfNetLots": 1075, "dfVolPct": 6.55, "mainConcPct": 11.49, "dfSummary": "知名隔日沖分點合計買超 1,075 張（佔成交 6.55%）：凱基-台北(+940張/5.72%)、凱基-虎尾(+96張/0.58%、只買不賣)、富邦-嘉義(+39張/0.24%、只買不賣)；尾盤漲停鎖死（委買排隊 254 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "凱基-台北", "net": 940, "pct": 5.72, "isDF": true, "isFS": false}, {"broker": "台灣摩根士丹利", "net": 450, "pct": 2.74, "isDF": false, "isFS": true}, {"broker": "統一", "net": 318, "pct": 1.94, "isDF": false, "isFS": false}, {"broker": "美林", "net": 206, "pct": 1.25, "isDF": false, "isFS": true}, {"broker": "元大-竹科", "net": 161, "pct": 0.98, "isDF": false, "isFS": false}], "topSellers": [{"broker": "永豐金-豐原", "net": 253, "pct": 1.54}, {"broker": "國泰-敦南", "net": 100, "pct": 0.61}, {"broker": "元大證券", "net": 73, "pct": 0.44}, {"broker": "富邦-宜蘭", "net": 64, "pct": 0.39}, {"broker": "華南永昌-麻豆", "net": 62, "pct": 0.38}], "driver": "CES 2027 機器人暖身 · 外資 +1,044 張鎖停 · 惟高隔日沖 6.55%", "reason": "所羅門受即將登場的 CES 2027 實體 AI 與機器人題材激勵，尾盤急拉爆量 19.1 億元（16,420 張）鎖 122 元漲停（委買 254 張）。三大法人合計買超 +1,180 張（外資 +1,044），惟須留意 <strong>凱基-台北買超 +940 張（5.72%）</strong>、凱基-虎尾 +96 張，合計隔日沖達 6.55% 亮高警訊。", "news": "FTNN／CMoney：CES 2027 機器人題材提前發酵，所羅門尾盤強拉鎖漲停", "peers": "盟立(2464)、高鋒(4510)、和大(1536)、彬台(3379)"}, {"rank": 10, "code": "2316", "name": "楠梓電", "market": "上市", "theme": "pcb_other", "close": "157", "changePct": "+9.79%", "volume": "7,824 張", "tradeValue": "12.09 億", "volRatio": "0.94x", "marketCap": "287 億", "weekPct": "+23.62%", "d10": "+16.30%", "d20": "+40.81%", "breakType": "鎖漲停 · 強勢延伸（5日 +23.62%）", "locked": true, "bidLockLots": 9077, "consecLU": 1, "foreignLots": -896, "trustLots": 524, "dealerLots": 9, "instTotalLots": -363, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 13.5%", "dfNetLots": 1057, "dfVolPct": 13.51, "mainConcPct": 23.15, "dfSummary": "知名隔日沖分點合計買超 1,057 張（佔成交 13.51%）：凱基-信義(+997張/12.74%、只買不賣)、凱基-台北(+40張/0.51%)、統一-城中(+20張/0.26%、只買不賣)；尾盤漲停鎖死（委買排隊 9,077 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "凱基-信義", "net": 997, "pct": 12.74, "isDF": true, "isFS": false}, {"broker": "凱基", "net": 484, "pct": 6.19, "isDF": false, "isFS": false}, {"broker": "元大證券", "net": 354, "pct": 4.52, "isDF": false, "isFS": false}, {"broker": "元大-新莊", "net": 255, "pct": 3.26, "isDF": false, "isFS": false}, {"broker": "永豐金-信義", "net": 244, "pct": 3.12, "isDF": false, "isFS": false}], "topSellers": [{"broker": "美商高盛", "net": 254, "pct": 3.25}, {"broker": "摩根大通", "net": 126, "pct": 1.61}, {"broker": "富邦-虎尾", "net": 111, "pct": 1.42}, {"broker": "美林", "net": 99, "pct": 1.27}, {"broker": "國泰-敦南", "net": 64, "pct": 0.82}], "driver": "AI 高階 PCB 與轉投資題材 · 鎖單 9,077 張 · 凱基-信義重壓 12.74%", "reason": "楠梓電成交 12.1 億元（7,824 張）強鎖 157 元漲停，盤後委買高掛 <strong>9,077 張</strong>。投信買超 +524 張（外資 -896 張），但須高度警覺 <strong>凱基-信義單點只買不賣掃貨 +997 張（佔成交 12.74%）</strong>，合計隔日沖達 13.51%，明日早盤開高慎防獲利了結倒貨。", "news": "PChome 股市／聯合報：AI 伺服器 PCB 概念點火，楠梓電強鎖 157 元漲停", "peers": "競國(6108)"}, {"rank": 11, "code": "6588", "name": "東典光電", "market": "上櫃", "theme": "optical_cpo", "close": "99.4", "changePct": "+9.96%", "volume": "10,582 張", "tradeValue": "10.23 億", "volRatio": "4.55x", "marketCap": "34 億", "weekPct": "+36.54%", "d10": "+24.72%", "d20": "+62.42%", "breakType": "連 3 停 · 短線過熱（5日 +36.54%）", "locked": true, "bidLockLots": 763, "consecLU": 3, "foreignLots": -471, "trustLots": 0, "dealerLots": 33, "instTotalLots": -438, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "medium", "dfLabel": "中隔日沖 4.2%", "dfNetLots": 450, "dfVolPct": 4.25, "mainConcPct": 0.67, "dfSummary": "知名隔日沖分點合計買超 450 張（佔成交 4.25%）：凱基-站前(+450張/4.22%、只買不賣)；尾盤漲停鎖死（委買排隊 763 張）；隔日開盤須防部分短線分點獲利了結，觀察前 15 分鐘承接力道。", "topBuyers": [{"broker": "凱基-站前", "net": 450, "pct": 4.22, "isDF": true, "isFS": false}, {"broker": "統一", "net": 337, "pct": 3.16, "isDF": false, "isFS": false}, {"broker": "華南永昌-高雄", "net": 95, "pct": 0.89, "isDF": false, "isFS": false}, {"broker": "第一金-自由", "net": 93, "pct": 0.87, "isDF": false, "isFS": false}, {"broker": "國泰-館前", "net": 49, "pct": 0.46, "isDF": false, "isFS": false}], "topSellers": [{"broker": "元大-台北", "net": 420, "pct": 3.94}, {"broker": "台新", "net": 208, "pct": 1.95}, {"broker": "凱基-台北", "net": 172, "pct": 1.61}, {"broker": "美林", "net": 111, "pct": 1.04}, {"broker": "美商高盛", "net": 97, "pct": 0.91}], "driver": "誠美材換股結盟 · 連 3 停逼近百元 · 隔日沖降至 4.25%", "reason": "東典光電受惠與誠美材換股結盟及轉投資半導體高純度材料題材，放量 10,582 張（10.2 億元、量比 4.55 倍）<strong>連 3 日鎖漲停</strong>收 99.4 元（委買 763 張）。今日外資調節 -471 張、凱基-站前買超 +450 張（4.22%，中度隔日沖），交投熱絡但短線漲幅已大（5 日 +36.54%）。", "news": "TradingView／FTNN：換股結盟與先進封裝材料題材發酵，東典光電連 3 停進逼百元", "peers": "中磊(5388)、台林(5353)、宇智(6470)"}, {"rank": 12, "code": "4174", "name": "浩鼎", "market": "上櫃", "theme": "biotech", "close": "160", "changePct": "+9.97%", "volume": "5,781 張", "tradeValue": "9.17 億", "volRatio": "5.23x", "marketCap": "210 億", "weekPct": "+44.14%", "d10": "+60.64%", "d20": "+168.46%", "breakType": "連 3 停 · 短線過熱（5日 +44.14%）", "locked": true, "bidLockLots": 1032, "consecLU": 3, "foreignLots": -386, "trustLots": 265, "dealerLots": 27, "instTotalLots": -94, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "medium", "dfLabel": "中隔日沖 5.5%", "dfNetLots": 318, "dfVolPct": 5.5, "mainConcPct": -1.04, "dfSummary": "知名隔日沖分點合計買超 318 張（佔成交 5.5%）：國票-安和(+120張/1.97%、只買不賣)、凱基-城中(+113張/1.85%、只買不賣)、凱基-台北(+85張/1.39%)；尾盤漲停鎖死（委買排隊 1,032 張）；隔日開盤須防部分短線分點獲利了結，觀察前 15 分鐘承接力道。", "topBuyers": [{"broker": "群益金鼎", "net": 252, "pct": 4.14, "isDF": false, "isFS": false}, {"broker": "富邦證券", "net": 236, "pct": 3.87, "isDF": false, "isFS": false}, {"broker": "元大-內湖民權", "net": 155, "pct": 2.54, "isDF": false, "isFS": false}, {"broker": "國票-安和", "net": 120, "pct": 1.97, "isDF": true, "isFS": false}, {"broker": "凱基-城中", "net": 113, "pct": 1.85, "isDF": true, "isFS": false}], "topSellers": [{"broker": "元大證券", "net": 440, "pct": 7.22}, {"broker": "美林", "net": 276, "pct": 4.53}, {"broker": "富邦-三峽", "net": 276, "pct": 4.53}, {"broker": "新加坡商瑞銀", "net": 113, "pct": 1.85}, {"broker": "凱基-永華", "net": 102, "pct": 1.67}], "driver": "諾華 ADC 授權發酵 · 連 3 停放量換手 · 投信買超 +265 張", "reason": "浩鼎受惠與諾華簽署 ADC 平台合作暨授權協議（獲 3,000 萬美元簽約金）利多，今日放量 5,781 張（9.2 億元、量比 5.23 倍）完成換手後再鎖 160 元<strong>連 3 停</strong>（委買 1,032 張），20 日累計飆漲 +168.46%。今日 <strong>投信買超 +265 張</strong>，隔日沖佔比從昨日 24.33% 明顯降至 5.50%（中度）。", "news": "中央社／永豐金證：新藥授權題材延燒，浩鼎換手再鎖 160 元連 3 停", "peers": "泰福-KY(6541)、昱展新藥(6785)、台新藥(6838)、寶齡富錦(1760)"}, {"rank": 13, "code": "6922", "name": "宸曜", "market": "上櫃", "theme": "ai_cooling_server", "close": "266", "changePct": "+9.92%", "volume": "2,175 張", "tradeValue": "5.74 億", "volRatio": "3.52x", "marketCap": "72 億", "weekPct": "+13.68%", "d10": "+18.49%", "d20": "+45.36%", "breakType": "鎖漲停 · 中期主升（20日 +45.36%）", "locked": true, "bidLockLots": 100, "consecLU": 1, "foreignLots": 132, "trustLots": 77, "dealerLots": -3, "instTotalLots": 206, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "normal", "dfLabel": "籌碼分散", "dfNetLots": 0, "dfVolPct": 0.0, "mainConcPct": 2.62, "dfSummary": "買超前 15 大未見本土指標隔日沖大戶明顯集中；外資分點合計買超 171 張（7.86%）：港商野村(+120張/5.4%)、美商高盛(+28張/1.26%)、新加坡商瑞銀(+23張/1.04%)；尾盤漲停鎖死（委買排隊 100 張）。", "topBuyers": [{"broker": "港商野村", "net": 120, "pct": 5.4, "isDF": false, "isFS": true}, {"broker": "統一", "net": 56, "pct": 2.52, "isDF": false, "isFS": false}, {"broker": "富邦證券", "net": 54, "pct": 2.43, "isDF": false, "isFS": false}, {"broker": "富邦-青埔", "net": 43, "pct": 1.94, "isDF": false, "isFS": false}, {"broker": "元大-竹科", "net": 38, "pct": 1.71, "isDF": false, "isFS": false}], "topSellers": [{"broker": "玉山-雙和", "net": 83, "pct": 3.74}, {"broker": "台新-中壢", "net": 82, "pct": 3.69}, {"broker": "統一-內湖", "net": 50, "pct": 2.25}, {"broker": "元大-中和", "net": 48, "pct": 2.16}, {"broker": "永豐金證券", "net": 31, "pct": 1.4}], "driver": "Edge AI 工控與半導體自動化 · 土洋齊買鎖停 · 零隔日沖", "reason": "宸曜受惠 Edge AI、軍工無人載具與北美半導體製程設備自動化訂單能見度高，放量 2,175 張（5.7 億元、量比 3.52 倍）強鎖 266 元漲停。外資(+132)與投信(+77)同步買超合計 +206 張（野村、統一、富邦進駐），本土隔日沖 0.0%，籌碼相對健康。", "news": "非凡新聞／自由財經：邊緣 AI 與半導體自動化雙引擎發威，宸曜放量漲停", "peers": "其陽(3564)、天擎(6708)、奇鋐(3017)"}, {"rank": 14, "code": "6108", "name": "競國", "market": "上市", "theme": "pcb_other", "close": "48.95", "changePct": "+10.00%", "volume": "5,706 張", "tradeValue": "2.72 億", "volRatio": "1.30x", "marketCap": "53 億", "weekPct": "—", "d10": "—", "d20": "+48.78%", "breakType": "鎖漲停 · 中期主升（20日 +48.78%）", "locked": true, "bidLockLots": 183, "consecLU": 1, "foreignLots": 1034, "trustLots": 0, "dealerLots": -1, "instTotalLots": 1033, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "foreign_short", "dfLabel": "外資短線大買", "dfNetLots": 79, "dfVolPct": 1.38, "mainConcPct": 11.23, "dfSummary": "知名隔日沖分點合計買超 79 張（佔成交 1.38%）：統一-城中(+52張/0.91%)、凱基-台北(+27張/0.47%)；外資分點合計買超 1,086 張（19.03%）：美商高盛(+433張/7.59%)、摩根大通(+204張/3.58%)、美林(+183張/3.21%)；尾盤漲停鎖死（委買排隊 183 張）。", "topBuyers": [{"broker": "美商高盛", "net": 433, "pct": 7.59, "isDF": false, "isFS": true}, {"broker": "摩根大通", "net": 204, "pct": 3.58, "isDF": false, "isFS": true}, {"broker": "美林", "net": 183, "pct": 3.21, "isDF": false, "isFS": true}, {"broker": "台灣摩根士丹利", "net": 179, "pct": 3.14, "isDF": false, "isFS": true}, {"broker": "富邦-台南", "net": 150, "pct": 2.63, "isDF": false, "isFS": false}], "topSellers": [{"broker": "台新-大裕", "net": 387, "pct": 6.78}, {"broker": "富邦-仁愛", "net": 118, "pct": 2.07}, {"broker": "凱基-站前", "net": 85, "pct": 1.49}, {"broker": "統一-新竹", "net": 84, "pct": 1.47}, {"broker": "國泰-敦南", "net": 70, "pct": 1.23}], "driver": "DDR5 記憶體模組板轉盈 · 外資大買 +1,034 張鎖停", "reason": "競國受惠組織重整及 DDR5／RDIMM 記憶體模組板與 AI 高速傳輸板出貨大增帶動轉盈，今日爆量 5,706 張強鎖 48.95 元漲停（委買 183 張）。外資單日大買 <strong>+1,034 張</strong>，高盛(+433)、摩根大通(+204)、美林(+183)列前三大買超，本土隔日沖僅 1.38%。", "news": "鉅亨網／CMoney：切入 AI 高速傳輸與 DDR5 記憶體板擴大昆山產能，競國鎖漲停", "peers": "楠梓電(2316)"}, {"rank": 15, "code": "2105", "name": "正新", "market": "上市", "theme": "pcb_other", "close": "29.95", "changePct": "+8.12%", "volume": "49,572 張", "tradeValue": "14.46 億", "volRatio": "1.48x", "marketCap": "971 億", "weekPct": "+5.46%", "d10": "+2.22%", "d20": "+5.09%", "breakType": "首日轉強（5日 +5.46%）", "locked": false, "bidLockLots": 0, "consecLU": 0, "foreignLots": 8821, "trustLots": -1017, "dealerLots": -1331, "instTotalLots": 6473, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "foreign_short", "dfLabel": "外資短線大買", "dfNetLots": 560, "dfVolPct": 1.13, "mainConcPct": 9.1, "dfSummary": "知名隔日沖分點合計買超 560 張（佔成交 1.13%）：凱基-台北(+560張/1.13%)；外資分點合計買超 8,118 張（16.38%）：台灣摩根士丹利(+5,102張/10.29%)、美商高盛(+945張/1.91%)、摩根大通(+819張/1.65%)。", "topBuyers": [{"broker": "凱基", "net": 8000, "pct": 16.14, "isDF": false, "isFS": false}, {"broker": "台灣摩根士丹利", "net": 5102, "pct": 10.29, "isDF": false, "isFS": true}, {"broker": "美商高盛", "net": 945, "pct": 1.91, "isDF": false, "isFS": true}, {"broker": "摩根大通", "net": 819, "pct": 1.65, "isDF": false, "isFS": true}, {"broker": "凱基-台北", "net": 560, "pct": 1.13, "isDF": true, "isFS": false}], "topSellers": [{"broker": "元大證券", "net": 9853, "pct": 19.88}, {"broker": "永豐金證券", "net": 690, "pct": 1.39}, {"broker": "福勝", "net": 490, "pct": 0.99}, {"broker": "台新-虎尾", "net": 184, "pct": 0.37}, {"broker": "新光", "net": 168, "pct": 0.34}], "driver": "外資爆買 +8,821 張 · 低基期傳產權值強漲 8.12%", "reason": "正新爆出 49,572 張（14.5 億元）大漲 8.12% 收 29.95 元，呈現強烈土洋對作：<strong>外資單日狂掃 +8,821 張</strong>（凱基總公司 +8,000 張、大摩 +5,102 張），投信(-1,017)與自營商(-1,331)則站賣方，本土隔日沖僅 1.13%。", "news": "2026/12/24 盤後強勢股清單；低基期傳產權值獲外資大舉回補", "peers": "聲寶(1604)"}, {"rank": 16, "code": "5353", "name": "台林", "market": "上櫃", "theme": "optical_cpo", "close": "34.8", "changePct": "+9.61%", "volume": "5,789 張", "tradeValue": "1.99 億", "volRatio": "10.13x", "marketCap": "27 億", "weekPct": "+36.47%", "d10": "+32.57%", "d20": "+45.00%", "breakType": "連 3 停 · 短線過熱（5日 +36.47%）", "locked": false, "bidLockLots": 0, "consecLU": 3, "foreignLots": 88, "trustLots": 0, "dealerLots": -5, "instTotalLots": 83, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "normal", "dfLabel": "籌碼分散", "dfNetLots": 0, "dfVolPct": 0.0, "mainConcPct": 3.73, "dfSummary": "買超前 15 大未見本土指標隔日沖大戶明顯集中。", "topBuyers": [{"broker": "元大-竹科", "net": 272, "pct": 4.67, "isDF": false, "isFS": false}, {"broker": "宏遠-民生", "net": 186, "pct": 3.19, "isDF": false, "isFS": false}, {"broker": "玉山-新莊", "net": 163, "pct": 2.8, "isDF": false, "isFS": false}, {"broker": "群益金鼎", "net": 160, "pct": 2.75, "isDF": false, "isFS": false}, {"broker": "華南永昌-竹北", "net": 77, "pct": 1.32, "isDF": false, "isFS": false}], "topSellers": [{"broker": "元大-內湖", "net": 209, "pct": 3.59}, {"broker": "第一金-自由", "net": 200, "pct": 3.44}, {"broker": "台新-中港", "net": 105, "pct": 1.8}, {"broker": "凱基-南崁", "net": 101, "pct": 1.73}, {"broker": "凱基-城中", "net": 78, "pct": 1.34}], "driver": "網通與工控通訊 · 放量 10.13 倍連 3 停 · 零隔日沖", "reason": "台林受惠網通族群輪動，放量 5,789 張（2.0 億元、<strong>量比高達 10.13 倍</strong>）上漲 9.61% 收 34.8 元，拉出連 3 日強攻氣勢（5 日 +36.47%）。外資買超 +88 張，元大-竹科、宏遠-民生為主買盤，本土隔日沖 0.0%。", "news": "2026/12/24 盤後強勢股清單；網通設備中小型股放量續攻", "peers": "中磊(5388)、東典光電(6588)、宇智(6470)"}, {"rank": 17, "code": "4510", "name": "高鋒", "market": "上櫃", "theme": "robot_auto", "close": "41.05", "changePct": "+9.91%", "volume": "3,427 張", "tradeValue": "1.40 億", "volRatio": "0.83x", "marketCap": "45 億", "weekPct": "+6.07%", "d10": "+14.35%", "d20": "+43.28%", "breakType": "鎖漲停 · 中期主升（20日 +43.28%）", "locked": true, "bidLockLots": 5564, "consecLU": 1, "foreignLots": 106, "trustLots": 0, "dealerLots": 0, "instTotalLots": 106, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "healthy", "dfLabel": "法人／主力集中", "dfNetLots": 121, "dfVolPct": 3.53, "mainConcPct": 28.48, "dfSummary": "知名隔日沖分點合計買超 121 張（佔成交 3.53%）：凱基-台北(+100張/2.89%)、統一-城中(+21張/0.61%、只買不賣)；外資分點合計買超 246 張（7.18%）：台灣摩根士丹利(+246張/7.12%)；尾盤漲停鎖死（委買排隊 5,564 張）；主力買賣超淨集中度 +28.48%，籌碼結構相對穩定。", "topBuyers": [{"broker": "元大證券", "net": 508, "pct": 14.7, "isDF": false, "isFS": false}, {"broker": "台灣摩根士丹利", "net": 246, "pct": 7.12, "isDF": false, "isFS": true}, {"broker": "新光-台南", "net": 200, "pct": 5.79, "isDF": false, "isFS": false}, {"broker": "元大-竹科", "net": 185, "pct": 5.35, "isDF": false, "isFS": false}, {"broker": "凱基-台北", "net": 100, "pct": 2.89, "isDF": true, "isFS": false}], "topSellers": [{"broker": "美林", "net": 105, "pct": 3.04}, {"broker": "光和", "net": 62, "pct": 1.79}, {"broker": "國泰-高雄", "net": 52, "pct": 1.51}, {"broker": "元大-亞灣", "net": 47, "pct": 1.36}, {"broker": "永豐金-天母", "net": 45, "pct": 1.3}], "driver": "工具機與先進封裝檢測 · 鎖單 5,564 張 · 法人買超 +106 張", "reason": "高鋒成交 3,427 張強鎖 41.05 元漲停，盤後委買高掛 <strong>5,564 張</strong>。外資買超 +106 張（元大證券 +508、大摩 +246），傳統隔日沖 3.53%，在機器人與 CoWoS 檢測設備題材帶動下表現穩健。", "news": "國泰證／聯合報：機器人概念股點火，高鋒強勢亮燈鎖停", "peers": "和大(1536)、盟立(2464)、所羅門(2359)、慶騰(4534)"}, {"rank": 18, "code": "1536", "name": "和大", "market": "上市", "theme": "robot_auto", "close": "42.15", "changePct": "+9.91%", "volume": "1,606 張", "tradeValue": "0.68 億", "volRatio": "0.58x", "marketCap": "118 億", "weekPct": "+11.66%", "d10": "+15.48%", "d20": "+34.45%", "breakType": "鎖漲停 · 突破延伸（5日 +11.66%）", "locked": true, "bidLockLots": 12676, "consecLU": 1, "foreignLots": 16, "trustLots": 0, "dealerLots": -5, "instTotalLots": 11, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "medium", "dfLabel": "中隔日沖 3.2%", "dfNetLots": 51, "dfVolPct": 3.18, "mainConcPct": 62.52, "dfSummary": "知名隔日沖分點合計買超 51 張（佔成交 3.18%）：凱基-台北(+34張/2.12%、只買不賣)、富邦-嘉義(+17張/1.06%、只買不賣)；尾盤漲停鎖死（委買排隊 12,676 張）；隔日開盤須防部分短線分點獲利了結，觀察前 15 分鐘承接力道。", "topBuyers": [{"broker": "元大證券", "net": 1299, "pct": 80.88, "isDF": false, "isFS": false}, {"broker": "國票-彰化", "net": 50, "pct": 3.11, "isDF": false, "isFS": false}, {"broker": "凱基-台北", "net": 34, "pct": 2.12, "isDF": true, "isFS": false}, {"broker": "兆豐-三民", "net": 32, "pct": 1.99, "isDF": false, "isFS": false}, {"broker": "美林", "net": 27, "pct": 1.68, "isDF": false, "isFS": true}], "topSellers": [{"broker": "兆豐-北高雄", "net": 115, "pct": 7.16}, {"broker": "國泰證券", "net": 54, "pct": 3.36}, {"broker": "國泰-敦南", "net": 43, "pct": 2.68}, {"broker": "統一-三重", "net": 41, "pct": 2.55}, {"broker": "台灣企銀-建成", "net": 39, "pct": 2.43}], "driver": "機器人關節減速機 · 鎖單 12,676 張 · 元大單點佔 80.9%", "reason": "和大強鎖 42.15 元漲停，盤後委買高達 <strong>12,676 張</strong>（全場最高鎖單張數）。惟須留意今日成交 1,606 張中，<strong>元大證券單點買超 +1,299 張（佔 80.88%）</strong>，傳統隔日沖為 3.18%（中度）。", "news": "國泰證／永豐金證：機器人關節減速機題材激勵，和大強鎖漲停", "peers": "高鋒(4510)、慶騰(4534)、盟立(2464)、所羅門(2359)"}, {"rank": 19, "code": "6907", "name": "雅特力-KY", "market": "上櫃", "theme": "robot_auto", "close": "129.5", "changePct": "+9.75%", "volume": "1,823 張", "tradeValue": "2.31 億", "volRatio": "0.88x", "marketCap": "81 億", "weekPct": "+21.60%", "d10": "+18.81%", "d20": "+32.14%", "breakType": "鎖漲停 · 強勢延伸（5日 +21.60%）", "locked": true, "bidLockLots": 416, "consecLU": 1, "foreignLots": -49, "trustLots": 0, "dealerLots": 2, "instTotalLots": -48, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "medium", "dfLabel": "中隔日沖 4.1%", "dfNetLots": 75, "dfVolPct": 4.11, "mainConcPct": 24.3, "dfSummary": "知名隔日沖分點合計買超 75 張（佔成交 4.11%）：凱基-台北(+57張/3.09%)、永豐金-敦南(+18張/0.98%、只買不賣)；尾盤漲停鎖死（委買排隊 416 張）；隔日開盤須防部分短線分點獲利了結，觀察前 15 分鐘承接力道。", "topBuyers": [{"broker": "元大-新莊", "net": 200, "pct": 10.85, "isDF": false, "isFS": false}, {"broker": "元大-松江", "net": 196, "pct": 10.63, "isDF": false, "isFS": false}, {"broker": "華南永昌", "net": 78, "pct": 4.23, "isDF": false, "isFS": false}, {"broker": "凱基-台北", "net": 57, "pct": 3.09, "isDF": true, "isFS": false}, {"broker": "富邦-豐原", "net": 54, "pct": 2.93, "isDF": false, "isFS": false}], "topSellers": [{"broker": "元大-南京", "net": 101, "pct": 5.48}, {"broker": "兆豐-來福", "net": 41, "pct": 2.22}, {"broker": "元大證券", "net": 31, "pct": 1.68}, {"broker": "統一-宜蘭", "net": 21, "pct": 1.14}, {"broker": "國泰-敦南", "net": 21, "pct": 1.14}], "driver": "人形機器人靈巧手 MCU · 鎖 129.5 元漲停 · 中隔日沖 4.11%", "reason": "雅特力-KY聚焦 32 位元 MCU 切入人形機器人關節馬達與靈巧手應用並導入客戶試產，今日成交 1,823 張（2.3 億元）鎖 129.5 元漲停（委買 416 張）。三大法人小賣 -48 張，凱基-台北與永豐金-敦南合計中度隔日沖 4.11%。", "news": "CMoney／台視財經：搶攻機器人靈巧手與無人機 MCU 商機，雅特力-KY 攻頂", "peers": "所羅門(2359)、富田-創(4590)、盟立(2464)"}, {"rank": 20, "code": "2365", "name": "昆盈", "market": "上市", "theme": "robot_auto", "close": "25.7", "changePct": "+9.83%", "volume": "5,904 張", "tradeValue": "1.48 億", "volRatio": "1.36x", "marketCap": "57 億", "weekPct": "+11.26%", "d10": "+16.55%", "d20": "+29.47%", "breakType": "鎖漲停 · 突破延伸（5日 +11.26%）", "locked": true, "bidLockLots": 499, "consecLU": 1, "foreignLots": -101, "trustLots": 0, "dealerLots": 14, "instTotalLots": -86, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "medium", "dfLabel": "中隔日沖 6.7%", "dfNetLots": 397, "dfVolPct": 6.72, "mainConcPct": 5.72, "dfSummary": "知名隔日沖分點合計買超 397 張（佔成交 6.72%）：凱基-台北(+278張/4.71%)、國票-安和(+88張/1.49%、只買不賣)、國泰-敦南(+31張/0.53%)；尾盤漲停鎖死（委買排隊 499 張）；隔日開盤須防部分短線分點獲利了結，觀察前 15 分鐘承接力道。", "topBuyers": [{"broker": "凱基-中港", "net": 301, "pct": 5.1, "isDF": false, "isFS": false}, {"broker": "凱基-台北", "net": 278, "pct": 4.71, "isDF": true, "isFS": false}, {"broker": "元大證券", "net": 258, "pct": 4.37, "isDF": false, "isFS": false}, {"broker": "富邦-木柵", "net": 117, "pct": 1.98, "isDF": false, "isFS": false}, {"broker": "台灣摩根士丹利", "net": 116, "pct": 1.96, "isDF": false, "isFS": true}], "topSellers": [{"broker": "國票-台中", "net": 215, "pct": 3.64}, {"broker": "美商高盛", "net": 142, "pct": 2.41}, {"broker": "統一-彰化", "net": 117, "pct": 1.98}, {"broker": "新加坡商瑞銀", "net": 91, "pct": 1.54}, {"broker": "元大-大甲", "net": 82, "pct": 1.39}], "driver": "機器人視覺與電腦週邊 · 爆量 5,904 張鎖停 · 中隔日沖 6.72%", "reason": "昆盈跟隨機器人族群走強，成交 5,904 張強鎖 25.7 元漲停（委買 499 張），外資小賣 -101 張。凱基-中港(+301)為主買盤，惟凱基-台北(+278, 4.71%)與國票-安和(+88)合計中度隔日沖 6.72%，留意明日早盤換手。", "news": "2026/12/24 盤後強勢股清單；機器人概念族群輪動補漲", "peers": "所羅門(2359)、彬台(3379)、慧友(5484)"}, {"rank": 21, "code": "3564", "name": "其陽", "market": "上櫃", "theme": "ai_cooling_server", "close": "71.8", "changePct": "+9.95%", "volume": "1,983 張", "tradeValue": "1.39 億", "volRatio": "1.62x", "marketCap": "43 億", "weekPct": "+7.49%", "d10": "+31.26%", "d20": "+66.01%", "breakType": "中期主升（20日 +66.01%）", "locked": false, "bidLockLots": 0, "consecLU": 1, "foreignLots": -33, "trustLots": 0, "dealerLots": 8, "instTotalLots": -25, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "medium", "dfLabel": "中隔日沖 4.0%", "dfNetLots": 80, "dfVolPct": 4.03, "mainConcPct": 23.9, "dfSummary": "知名隔日沖分點合計買超 80 張（佔成交 4.03%）：凱基-台北(+80張/3.94%)；隔日開盤須防部分短線分點獲利了結，觀察前 15 分鐘承接力道。", "topBuyers": [{"broker": "統一", "net": 263, "pct": 12.94, "isDF": false, "isFS": false}, {"broker": "凱基-台北", "net": 80, "pct": 3.94, "isDF": true, "isFS": false}, {"broker": "群益金鼎-內湖", "net": 60, "pct": 2.95, "isDF": false, "isFS": false}, {"broker": "凱基-長庚", "net": 57, "pct": 2.8, "isDF": false, "isFS": false}, {"broker": "永豐金-豐原", "net": 50, "pct": 2.46, "isDF": false, "isFS": false}], "topSellers": [{"broker": "元大-台南", "net": 45, "pct": 2.21}, {"broker": "康和-高雄", "net": 26, "pct": 1.28}, {"broker": "合庫-彰化", "net": 26, "pct": 1.28}, {"broker": "富邦-仁愛", "net": 26, "pct": 1.28}, {"broker": "富邦-建國", "net": 24, "pct": 1.18}], "driver": "雙相浸沒式液冷與網安伺服器 · 強漲 9.95% · 20 日 +66.0%", "reason": "其陽受惠 AI 網安伺服器與浸沒式液冷散熱布局，放量 1,983 張（量比 1.62 倍）收漲 9.95% 至 71.8 元（尾盤未鎖死），20 日累計漲 +66.01%。統一總公司買超 +263 張，凱基-台北介入 3.94%（中度隔日沖 4.03%）。", "news": "2026/12/24 盤後強勢股清單；AI 伺服器液冷散熱外溢題材點火", "peers": "奇鋐(3017)、宸曜(6922)、高力(8996)"}, {"rank": 22, "code": "6470", "name": "宇智", "market": "上櫃", "theme": "optical_cpo", "close": "53.5", "changePct": "+9.86%", "volume": "993 張", "tradeValue": "0.53 億", "volRatio": "9.26x", "marketCap": "20 億", "weekPct": "+23.27%", "d10": "+21.04%", "d20": "+30.49%", "breakType": "鎖漲停 · 強勢延伸（5日 +23.27%）", "locked": true, "bidLockLots": 3367, "consecLU": 1, "foreignLots": 12, "trustLots": 0, "dealerLots": 7, "instTotalLots": 19, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "healthy", "dfLabel": "法人／主力集中", "dfNetLots": 34, "dfVolPct": 3.42, "mainConcPct": 36.76, "dfSummary": "知名隔日沖分點合計買超 34 張（佔成交 3.42%）：凱基-台北(+34張/3.34%)；尾盤漲停鎖死（委買排隊 3,367 張）；主力買賣超淨集中度 +36.76%，籌碼結構相對穩定。", "topBuyers": [{"broker": "元大-竹科", "net": 188, "pct": 18.49, "isDF": false, "isFS": false}, {"broker": "統一", "net": 109, "pct": 10.72, "isDF": false, "isFS": false}, {"broker": "玉山-新莊", "net": 69, "pct": 6.78, "isDF": false, "isFS": false}, {"broker": "台新-花蓮", "net": 35, "pct": 3.44, "isDF": false, "isFS": false}, {"broker": "凱基-台北", "net": 34, "pct": 3.34, "isDF": true, "isFS": false}], "topSellers": [{"broker": "元大-板橋", "net": 45, "pct": 4.42}, {"broker": "凱基-城中", "net": 45, "pct": 4.42}, {"broker": "富邦-員林", "net": 23, "pct": 2.26}, {"broker": "兆豐-竹北", "net": 20, "pct": 1.97}, {"broker": "永豐金-嘉義", "net": 17, "pct": 1.67}], "driver": "5G FWA 與 Wi-Fi 7 網通 · 放量 9.26 倍鎖單 3,367 張", "reason": "宇智受惠網通族群走強，放量 993 張（量比 9.26 倍）強鎖 53.5 元漲停（委買高掛 3,367 張），元大-竹科(+188)與統一(+109)為主買盤，凱基-台北小額介入 3.34%，整體籌碼尚稱健康。", "news": "2026/12/24 盤後強勢股清單；網通設備落後補漲鎖停", "peers": "中磊(5388)、台林(5353)、東典光電(6588)"}, {"rank": 23, "code": "1325", "name": "恆大", "market": "上市", "theme": "biotech", "close": "28.15", "changePct": "+9.96%", "volume": "1,937 張", "tradeValue": "0.53 億", "volRatio": "8.49x", "marketCap": "24 億", "weekPct": "+19.28%", "d10": "+11.71%", "d20": "+20.56%", "breakType": "鎖漲停 · 強勢延伸（5日 +19.28%）", "locked": true, "bidLockLots": 777, "consecLU": 1, "foreignLots": -199, "trustLots": 0, "dealerLots": 7, "instTotalLots": -192, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "healthy", "dfLabel": "法人／主力集中", "dfNetLots": 10, "dfVolPct": 0.52, "mainConcPct": 18.84, "dfSummary": "知名隔日沖分點合計買超 10 張（佔成交 0.52%）：國泰-敦南(+10張/0.52%)；尾盤漲停鎖死（委買排隊 777 張）；主力買賣超淨集中度 +18.84%，籌碼結構相對穩定。", "topBuyers": [{"broker": "新光-台南", "net": 299, "pct": 15.44, "isDF": false, "isFS": false}, {"broker": "元大證券", "net": 215, "pct": 11.1, "isDF": false, "isFS": false}, {"broker": "元大-竹科", "net": 150, "pct": 7.74, "isDF": false, "isFS": false}, {"broker": "美商高盛", "net": 43, "pct": 2.22, "isDF": false, "isFS": true}, {"broker": "富邦-南屯", "net": 38, "pct": 1.96, "isDF": false, "isFS": false}], "topSellers": [{"broker": "新加坡商瑞銀", "net": 85, "pct": 4.39}, {"broker": "元大-基隆", "net": 71, "pct": 3.67}, {"broker": "美林", "net": 59, "pct": 3.05}, {"broker": "元大-北投", "net": 57, "pct": 2.94}, {"broker": "元大-嘉義", "net": 57, "pct": 2.94}], "driver": "防疫口罩與不織布 · 放量 8.49 倍鎖停 · 低隔日沖 0.52%", "reason": "恆大受市場傳出新疆等地疫情消息點火，放量 1,937 張（量比 8.49 倍）強鎖 28.15 元漲停（委買 777 張）。外資小賣 -199 張，內資散戶與地方分點承接為主，隔日沖僅 0.52%。", "news": "非凡新聞：疫情消息牽動資金流向防禦題材，恆大放量鎖漲停", "peers": "康那香(9919)、美德醫療-DR(9103)、毛寶(1732)"}, {"rank": 24, "code": "4534", "name": "慶騰", "market": "上櫃", "theme": "robot_auto", "close": "31.7", "changePct": "+9.88%", "volume": "2,323 張", "tradeValue": "0.71 億", "volRatio": "1.78x", "marketCap": "22 億", "weekPct": "+29.39%", "d10": "+21.46%", "d20": "+46.76%", "breakType": "鎖漲停 · 強勢延伸（5日 +29.39%）", "locked": true, "bidLockLots": 285, "consecLU": 1, "foreignLots": -398, "trustLots": 0, "dealerLots": 0, "instTotalLots": -398, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "normal", "dfLabel": "籌碼分散", "dfNetLots": 20, "dfVolPct": 0.86, "mainConcPct": 6.37, "dfSummary": "知名隔日沖分點合計買超 20 張（佔成交 0.86%）：永豐金-敦南(+20張/0.85%)；尾盤漲停鎖死（委買排隊 285 張）。", "topBuyers": [{"broker": "元大-新莊", "net": 194, "pct": 8.23, "isDF": false, "isFS": false}, {"broker": "台灣企銀-台中", "net": 105, "pct": 4.45, "isDF": false, "isFS": false}, {"broker": "台新-松德", "net": 103, "pct": 4.37, "isDF": false, "isFS": false}, {"broker": "永豐金-潮州", "net": 61, "pct": 2.59, "isDF": false, "isFS": false}, {"broker": "統一-台南", "net": 50, "pct": 2.12, "isDF": false, "isFS": false}], "topSellers": [{"broker": "台灣摩根士丹利", "net": 101, "pct": 4.29}, {"broker": "美商高盛", "net": 93, "pct": 3.95}, {"broker": "凱基-台北", "net": 73, "pct": 3.1}, {"broker": "美林", "net": 55, "pct": 2.33}, {"broker": "元大-金華", "net": 41, "pct": 1.74}], "driver": "機器人粉末冶金齒輪 · 放量鎖漲停 · 20 日 +46.8%", "reason": "慶騰受機器人概念帶動，成交 2,323 張（量比 1.78 倍）鎖 31.7 元漲停（委買 285 張），5 日累計漲 +29.39%。外資逢高調節 -398 張，元大-新莊(+194)與台企銀-台中為主買盤，隔日沖僅 0.86%。", "news": "國泰證／永豐金證：機器人概念同步走強，慶騰攻上漲停", "peers": "和大(1536)、高鋒(4510)、富田-創(4590)"}, {"rank": 25, "code": "4590", "name": "富田-創", "market": "上市", "theme": "robot_auto", "close": "78.6", "changePct": "+9.93%", "volume": "742 張", "tradeValue": "0.57 億", "volRatio": "2.09x", "marketCap": "43 億", "weekPct": "+16.79%", "d10": "+14.58%", "d20": "+26.16%", "breakType": "鎖漲停 · 突破延伸（5日 +16.79%）", "locked": true, "bidLockLots": 106, "consecLU": 1, "foreignLots": 12, "trustLots": 0, "dealerLots": 14, "instTotalLots": 26, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "healthy", "dfLabel": "法人／主力集中", "dfNetLots": 0, "dfVolPct": 0.0, "mainConcPct": 9.03, "dfSummary": "買超前 15 大未見本土指標隔日沖大戶明顯集中；尾盤漲停鎖死（委買排隊 106 張）；主力買賣超淨集中度 +9.03%，籌碼結構相對穩定。", "topBuyers": [{"broker": "玉山-士林", "net": 147, "pct": 19.81, "isDF": false, "isFS": false}, {"broker": "元大-忠孝", "net": 54, "pct": 7.28, "isDF": false, "isFS": false}, {"broker": "元大-永春", "net": 46, "pct": 6.2, "isDF": false, "isFS": false}, {"broker": "元大-大同", "net": 32, "pct": 4.31, "isDF": false, "isFS": false}, {"broker": "美商高盛", "net": 27, "pct": 3.64, "isDF": false, "isFS": true}], "topSellers": [{"broker": "兆豐-南門", "net": 58, "pct": 7.82}, {"broker": "統一-南京", "net": 50, "pct": 6.74}, {"broker": "永豐金-台南", "net": 47, "pct": 6.33}, {"broker": "台新", "net": 32, "pct": 4.31}, {"broker": "玉山證券", "net": 30, "pct": 4.04}], "driver": "機器狗關節模組與無人機馬達 · 零隔日沖鎖停", "reason": "富田-創積極轉型機器狗關節模組、AMR 代工與無人機無稀土馬達並通過航太認證，今日放量 742 張（量比 2.09 倍）鎖 78.6 元漲停（委買 106 張），法人小買 +26 張且傳統隔日沖 0.0%。", "news": "聯合報／工商時報：法說釋出機器狗與無人機馬達放量展望，富田-創鎖漲停", "peers": "雅特力-KY(6907)、和大(1536)、高鋒(4510)"}, {"rank": 26, "code": "9919", "name": "康那香", "market": "上市", "theme": "biotech", "close": "12.2", "changePct": "+9.91%", "volume": "1,567 張", "tradeValue": "0.19 億", "volRatio": "7.11x", "marketCap": "24 億", "weekPct": "+13.49%", "d10": "+6.55%", "d20": "+10.91%", "breakType": "鎖漲停 · 突破延伸（5日 +13.49%）", "locked": true, "bidLockLots": 283, "consecLU": 1, "foreignLots": 253, "trustLots": 0, "dealerLots": 2, "instTotalLots": 255, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "foreign_short", "dfLabel": "外資短線大買", "dfNetLots": 24, "dfVolPct": 1.53, "mainConcPct": 21.06, "dfSummary": "知名隔日沖分點合計買超 24 張（佔成交 1.53%）：凱基-台北(+24張/1.53%)；外資分點合計買超 257 張（16.4%）：港商野村(+106張/6.76%)、摩根大通(+67張/4.28%)、台灣摩根士丹利(+53張/3.38%)；尾盤漲停鎖死（委買排隊 283 張）。", "topBuyers": [{"broker": "富邦證券", "net": 401, "pct": 25.59, "isDF": false, "isFS": false}, {"broker": "港商野村", "net": 106, "pct": 6.76, "isDF": false, "isFS": true}, {"broker": "摩根大通", "net": 67, "pct": 4.28, "isDF": false, "isFS": true}, {"broker": "台灣摩根士丹利", "net": 53, "pct": 3.38, "isDF": false, "isFS": true}, {"broker": "富邦-高雄", "net": 36, "pct": 2.3, "isDF": false, "isFS": false}], "topSellers": [{"broker": "兆豐-來福", "net": 100, "pct": 6.38}, {"broker": "土銀", "net": 65, "pct": 4.15}, {"broker": "(牛牛牛)亞-鑫豐", "net": 55, "pct": 3.51}, {"broker": "富邦-虎尾", "net": 50, "pct": 3.19}, {"broker": "玉山-台南", "net": 45, "pct": 2.87}], "driver": "防疫概念點火 · 放量 7.11 倍鎖停 · 外資買超 +253 張", "reason": "康那香跟隨防疫題材同步啟動，放量 1,567 張（量比 7.11 倍）鎖 12.2 元漲停（委買 283 張）。外資單日買超 +253 張（富邦、野村、小摩進駐），凱基-台北介入僅 1.53%。", "news": "非凡新聞：防疫口罩族群全面轉強，康那香亮燈漲停", "peers": "恆大(1325)、美德醫療-DR(9103)、毛寶(1732)"}, {"rank": 27, "code": "9103", "name": "美德醫療-DR", "market": "上市", "theme": "biotech", "close": "5.29", "changePct": "+9.98%", "volume": "4,244 張", "tradeValue": "0.22 億", "volRatio": "7.55x", "marketCap": "29 億", "weekPct": "+12.79%", "d10": "+7.09%", "d20": "+15.50%", "breakType": "鎖漲停 · 突破延伸（5日 +12.79%）", "locked": true, "bidLockLots": 1023, "consecLU": 1, "foreignLots": -196, "trustLots": 0, "dealerLots": 1, "instTotalLots": -195, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "healthy", "dfLabel": "法人／主力集中", "dfNetLots": 0, "dfVolPct": 0.0, "mainConcPct": 17.81, "dfSummary": "買超前 15 大未見本土指標隔日沖大戶明顯集中；尾盤漲停鎖死（委買排隊 1,023 張）；主力買賣超淨集中度 +17.81%，籌碼結構相對穩定。", "topBuyers": [{"broker": "富邦證券", "net": 1082, "pct": 25.49, "isDF": false, "isFS": false}, {"broker": "凱基-高美館", "net": 164, "pct": 3.86, "isDF": false, "isFS": false}, {"broker": "華南永昌-朴子", "net": 98, "pct": 2.31, "isDF": false, "isFS": false}, {"broker": "台新-新竹", "net": 86, "pct": 2.03, "isDF": false, "isFS": false}, {"broker": "中國信託-三重", "net": 59, "pct": 1.39, "isDF": false, "isFS": false}], "topSellers": [{"broker": "兆豐-三民", "net": 255, "pct": 6.01}, {"broker": "元大-高雄", "net": 86, "pct": 2.03}, {"broker": "合庫-西台中", "net": 82, "pct": 1.93}, {"broker": "台灣摩根士丹利", "net": 70, "pct": 1.65}, {"broker": "美商高盛", "net": 70, "pct": 1.65}], "driver": "防疫醫材防護衣 · 放量 7.55 倍鎖單 1,023 張 · 零隔日沖", "reason": "美德醫療-DR 搭上防疫題材，放量 4,244 張（量比 7.55 倍）鎖 5.29 元漲停（委買 1,023 張），富邦證券買超 +1,082 張（25.49%），本土隔日沖 0.0%。", "news": "2026/12/24 盤後強勢股清單；防疫醫材族群齊步放量漲停", "peers": "恆大(1325)、康那香(9919)、毛寶(1732)"}, {"rank": 28, "code": "1732", "name": "毛寶", "market": "上市", "theme": "biotech", "close": "24.9", "changePct": "+8.26%", "volume": "986 張", "tradeValue": "0.24 億", "volRatio": "11.44x", "marketCap": "11 億", "weekPct": "+12.67%", "d10": "+9.21%", "d20": "+8.73%", "breakType": "突破延伸（5日 +12.67%）", "locked": false, "bidLockLots": 0, "consecLU": 0, "foreignLots": -180, "trustLots": 0, "dealerLots": 1, "instTotalLots": -180, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "normal", "dfLabel": "籌碼分散", "dfNetLots": 0, "dfVolPct": 0.0, "mainConcPct": -1.52, "dfSummary": "買超前 15 大未見本土指標隔日沖大戶明顯集中。", "topBuyers": [{"broker": "第一金-彰化", "net": 62, "pct": 6.29, "isDF": false, "isFS": false}, {"broker": "富邦-台南", "net": 43, "pct": 4.36, "isDF": false, "isFS": false}, {"broker": "元大-台中", "net": 36, "pct": 3.65, "isDF": false, "isFS": false}, {"broker": "凱基-員林", "net": 30, "pct": 3.04, "isDF": false, "isFS": false}, {"broker": "元大-博愛", "net": 27, "pct": 2.74, "isDF": false, "isFS": false}], "topSellers": [{"broker": "凱基-台北", "net": 107, "pct": 10.85}, {"broker": "台灣摩根士丹利", "net": 64, "pct": 6.49}, {"broker": "群益金鼎-北高雄", "net": 30, "pct": 3.04}, {"broker": "元大-永春", "net": 20, "pct": 2.03}, {"broker": "元大-新盛", "net": 17, "pct": 1.72}], "driver": "防疫清潔用品 · 爆量 11.44 倍大漲 8.26% · 零隔日沖", "reason": "毛寶受防疫題材外溢激勵，爆出 11.44 倍量比（986 張）上漲 8.26% 收 24.9 元，外資逢高調節 -180 張，第一金-彰化(+62)與地方分點進駐，傳統隔日沖 0.0%。", "news": "非凡新聞：防疫族群連動，毛寶爆量勁揚逾 8%", "peers": "恆大(1325)、康那香(9919)、美德醫療-DR(9103)"}, {"rank": 29, "code": "7823", "name": "奧義賽博-KY創", "market": "上市", "theme": "cyber_soft", "close": "146", "changePct": "+9.77%", "volume": "379 張", "tradeValue": "0.55 億", "volRatio": "0.52x", "marketCap": "49 億", "weekPct": "+56.82%", "d10": "+83.19%", "d20": "+129.92%", "breakType": "連 4 停 · 短線過熱（5日 +56.82%）", "locked": true, "bidLockLots": 5085, "consecLU": 4, "foreignLots": 0, "trustLots": 0, "dealerLots": 0, "instTotalLots": 0, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "healthy", "dfLabel": "法人／主力集中", "dfNetLots": 0, "dfVolPct": 0.0, "mainConcPct": 12.66, "dfSummary": "買超前 15 大未見本土指標隔日沖大戶明顯集中；尾盤漲停鎖死（委買排隊 5,085 張）；主力買賣超淨集中度 +12.66%，籌碼結構相對穩定。", "topBuyers": [{"broker": "華南永昌", "net": 197, "pct": 51.98, "isDF": false, "isFS": false}, {"broker": "統一", "net": 54, "pct": 14.25, "isDF": false, "isFS": false}, {"broker": "富邦證券", "net": 25, "pct": 6.6, "isDF": false, "isFS": false}, {"broker": "元大-台中中港", "net": 25, "pct": 6.6, "isDF": false, "isFS": false}, {"broker": "富邦-南屯", "net": 14, "pct": 3.69, "isDF": false, "isFS": false}], "topSellers": [{"broker": "元大-敦化", "net": 118, "pct": 31.13}, {"broker": "元大證券", "net": 65, "pct": 17.15}, {"broker": "元大-花蓮", "net": 25, "pct": 6.6}, {"broker": "元大-復北", "net": 23, "pct": 6.07}, {"broker": "玉山-桃園", "net": 11, "pct": 2.9}], "driver": "AI 自動化資安 · 連 4 停鎖單 5,085 張 · 華南永昌佔 52%", "reason": "奧義賽博-KY創連 4 日鎖漲停至 146 元（委買高掛 5,085 張），20 日累計飆漲 <strong>+129.92%</strong>。惟今日量縮僅 379 張（量比 0.52），且 <strong>華南永昌總公司單點吃下 +197 張（佔 51.98%）</strong>，流動性極低須嚴防波動。", "news": "2026/12/24 盤後強勢股清單；資安概念股連 4 停強勢鎖碼", "peers": "偉康科技(6865)、凌網(5212)、安瑞-KY(3664)"}, {"rank": 30, "code": "6865", "name": "偉康科技", "market": "上櫃", "theme": "cyber_soft", "close": "72.7", "changePct": "+9.98%", "volume": "853 張", "tradeValue": "0.62 億", "volRatio": "1.35x", "marketCap": "12 億", "weekPct": "+53.38%", "d10": "+60.13%", "d20": "+168.27%", "breakType": "連 4 停 · 短線過熱（5日 +53.38%）", "locked": true, "bidLockLots": 1349, "consecLU": 4, "foreignLots": -5, "trustLots": 0, "dealerLots": -2, "instTotalLots": -7, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 23.2%", "dfNetLots": 198, "dfVolPct": 23.21, "mainConcPct": -0.12, "dfSummary": "知名隔日沖分點合計買超 198 張（佔成交 23.21%）：凱基-城中(+163張/18.8%、只買不賣)、永豐金-松山(+35張/4.04%、只買不賣)；尾盤漲停鎖死（委買排隊 1,349 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "凱基-城中", "net": 163, "pct": 18.8, "isDF": true, "isFS": false}, {"broker": "統一", "net": 53, "pct": 6.11, "isDF": false, "isFS": false}, {"broker": "北城證券", "net": 41, "pct": 4.73, "isDF": false, "isFS": false}, {"broker": "永豐金-松山", "net": 35, "pct": 4.04, "isDF": true, "isFS": false}, {"broker": "元大-台中中港", "net": 20, "pct": 2.31, "isDF": false, "isFS": false}], "topSellers": [{"broker": "統一-松江", "net": 72, "pct": 8.3}, {"broker": "華南永昌", "net": 59, "pct": 6.81}, {"broker": "新光", "net": 58, "pct": 6.69}, {"broker": "永豐金證券", "net": 53, "pct": 6.11}, {"broker": "台新-成功", "net": 52, "pct": 6.0}], "driver": "數位金融零信任資安 · 連 4 停 · 高隔日沖 23.21%", "reason": "偉康科技連 4 日鎖漲停收 72.7 元（委買 1,349 張），20 日暴漲 <strong>+168.27%</strong>。今日成交 853 張中，<strong>凱基-城中買超 +163 張（18.80%）</strong>與永豐金-松山 +35 張（4.04%），合計隔日沖達 23.21% 亮高度警訊。", "news": "2026/12/24 盤後強勢股清單；資安軟體連 4 停但高隔日沖重壓", "peers": "奧義賽博-KY創(7823)、凌網(5212)、安瑞-KY(3664)"}, {"rank": 31, "code": "5212", "name": "凌網", "market": "上櫃", "theme": "cyber_soft", "close": "85.1", "changePct": "+9.95%", "volume": "349 張", "tradeValue": "0.30 億", "volRatio": "0.23x", "marketCap": "30 億", "weekPct": "+48.78%", "d10": "+73.85%", "d20": "+80.87%", "breakType": "連 4 停 · 短線過熱（5日 +48.78%）", "locked": true, "bidLockLots": 1950, "consecLU": 4, "foreignLots": 0, "trustLots": 0, "dealerLots": -4, "instTotalLots": -4, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 31.5%", "dfNetLots": 110, "dfVolPct": 31.52, "mainConcPct": 41.83, "dfSummary": "知名隔日沖分點合計買超 110 張（佔成交 31.52%）：凱基-城中(+65張/18.26%、只買不賣)、凱基-台北(+45張/12.64%、只買不賣)；尾盤漲停鎖死（委買排隊 1,950 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "台新-松德", "net": 214, "pct": 60.11, "isDF": false, "isFS": false}, {"broker": "凱基-城中", "net": 65, "pct": 18.26, "isDF": true, "isFS": false}, {"broker": "凱基-台北", "net": 45, "pct": 12.64, "isDF": true, "isFS": false}, {"broker": "元大-市府", "net": 5, "pct": 1.4, "isDF": false, "isFS": false}, {"broker": "國票-敦北法人", "net": 5, "pct": 1.4, "isDF": false, "isFS": false}], "topSellers": [{"broker": "群益金鼎-民權", "net": 47, "pct": 13.2}, {"broker": "台新-城東", "net": 31, "pct": 8.71}, {"broker": "凱基-站前", "net": 30, "pct": 8.43}, {"broker": "凱基-市政", "net": 23, "pct": 6.46}, {"broker": "永豐金-桃園", "net": 19, "pct": 5.34}], "driver": "支付與資安軟體 · 連 4 停 · 台新-松德 60%＋凱基系 30.9%", "reason": "凌網連 4 日鎖漲停收 85.1 元（委買 1,950 張），20 日累計漲 +80.87%。今日極度縮量僅 349 張（量比 0.23），其中台新-松德單點佔 60.11%，<strong>凱基-城中(18.26%)與凱基-台北(12.64%)合計隔日沖高達 31.52%</strong>，籌碼高度集中且短線極度過熱。", "news": "非凡新聞／台視財經：資安軟體續強，凌網連 4 停創新高", "peers": "偉康科技(6865)、奧義賽博-KY創(7823)、綠界科技*(6763)"}, {"rank": 32, "code": "6763", "name": "綠界科技*", "market": "上櫃", "theme": "cyber_soft", "close": "37.85", "changePct": "+9.87%", "volume": "788 張", "tradeValue": "0.29 億", "volRatio": "1.89x", "marketCap": "70 億", "weekPct": "+14.87%", "d10": "+19.97%", "d20": "+20.54%", "breakType": "鎖漲停 · 突破延伸（5日 +14.87%）", "locked": true, "bidLockLots": 103, "consecLU": 1, "foreignLots": -20, "trustLots": 0, "dealerLots": -18, "instTotalLots": -38, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 10.3%", "dfNetLots": 81, "dfVolPct": 10.28, "mainConcPct": 28.68, "dfSummary": "知名隔日沖分點合計買超 81 張（佔成交 10.28%）：凱基-站前(+63張/7.83%、只買不賣)、凱基-台北(+18張/2.24%)；尾盤漲停鎖死（委買排隊 103 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "華南永昌", "net": 158, "pct": 19.63, "isDF": false, "isFS": false}, {"broker": "凱基-板橋", "net": 70, "pct": 8.7, "isDF": false, "isFS": false}, {"broker": "凱基-站前", "net": 63, "pct": 7.83, "isDF": true, "isFS": false}, {"broker": "康和-高雄", "net": 29, "pct": 3.6, "isDF": false, "isFS": false}, {"broker": "美商高盛", "net": 25, "pct": 3.11, "isDF": false, "isFS": true}], "topSellers": [{"broker": "摩根大通", "net": 41, "pct": 5.09}, {"broker": "富邦-員林", "net": 30, "pct": 3.73}, {"broker": "元大-北投", "net": 29, "pct": 3.6}, {"broker": "永豐金證券", "net": 21, "pct": 2.61}, {"broker": "凱基-民權", "net": 20, "pct": 2.48}], "driver": "第三方支付與金融科技 · 鎖停惟高隔日沖 10.28%", "reason": "綠界科技*受金融軟體與資安板塊外溢帶動，成交 788 張鎖 37.85 元漲停（委買 103 張）。惟 <strong>凱基-站前(+63 張, 7.83%)與凱基-台北(+18 張, 2.24%)</strong>合計隔日沖達 10.28%，明日早盤慎防短線賣壓。", "news": "2026/12/24 盤後強勢股清單；金融科技與第三方支付補漲", "peers": "凌網(5212)、偉康科技(6865)、嘉實(3158)"}, {"rank": 33, "code": "3158", "name": "嘉實", "market": "上櫃", "theme": "cyber_soft", "close": "101", "changePct": "+9.66%", "volume": "314 張", "tradeValue": "0.31 億", "volRatio": "7.30x", "marketCap": "31 億", "weekPct": "+13.23%", "d10": "+20.10%", "d20": "+23.62%", "breakType": "鎖漲停 · 突破延伸（5日 +13.23%）", "locked": true, "bidLockLots": 11, "consecLU": 1, "foreignLots": 16, "trustLots": 0, "dealerLots": 0, "instTotalLots": 16, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "normal", "dfLabel": "籌碼分散", "dfNetLots": 0, "dfVolPct": 0.0, "mainConcPct": 2.55, "dfSummary": "買超前 15 大未見本土指標隔日沖大戶明顯集中；尾盤漲停鎖死（委買排隊 11 張）。", "topBuyers": [{"broker": "永豐金-桃園", "net": 50, "pct": 15.63, "isDF": false, "isFS": false}, {"broker": "富邦-永和", "net": 20, "pct": 6.25, "isDF": false, "isFS": false}, {"broker": "元大-永春", "net": 18, "pct": 5.63, "isDF": false, "isFS": false}, {"broker": "第一金-豐原", "net": 14, "pct": 4.38, "isDF": false, "isFS": false}, {"broker": "美商高盛", "net": 10, "pct": 3.13, "isDF": false, "isFS": true}], "topSellers": [{"broker": "富邦-建國", "net": 41, "pct": 12.81}, {"broker": "凱基-台北", "net": 21, "pct": 6.56}, {"broker": "國泰-敦南", "net": 18, "pct": 5.63}, {"broker": "元大-雙和", "net": 13, "pct": 4.06}, {"broker": "國泰-忠孝", "net": 11, "pct": 3.44}], "driver": "金融資訊軟體 XQ · 放量 7.3 倍突破百元鎖停 · 零隔日沖", "reason": "嘉實跟隨軟體資訊服務族群走強，放量 314 張（量比 7.30 倍）攻上 101 元百元關卡鎖停，永豐金-桃園買超 +50 張（15.63%），本土隔日沖 0.0%。", "news": "2026/12/24 盤後強勢股清單；資訊軟體族群輪動漲停", "peers": "凌網(5212)、偉康科技(6865)、綠界科技*(6763)"}, {"rank": 34, "code": "6884", "name": "海柏特", "market": "上櫃", "theme": "cyber_soft", "close": "38.3", "changePct": "+9.90%", "volume": "609 張", "tradeValue": "0.23 億", "volRatio": "8.48x", "marketCap": "7 億", "weekPct": "+19.69%", "d10": "+24.96%", "d20": "+21.97%", "breakType": "連 2 停 · 強勢延伸（5日 +19.69%）", "locked": true, "bidLockLots": 276, "consecLU": 2, "foreignLots": 12, "trustLots": 0, "dealerLots": 0, "instTotalLots": 12, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 10.8%", "dfNetLots": 66, "dfVolPct": 10.84, "mainConcPct": -4.76, "dfSummary": "知名隔日沖分點合計買超 66 張（佔成交 10.84%）：凱基-台北(+57張/9.11%)、元大-嘉義(+9張/1.44%、只買不賣)；尾盤漲停鎖死（委買排隊 276 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "兆豐-城中", "net": 60, "pct": 9.58, "isDF": false, "isFS": false}, {"broker": "凱基-台北", "net": 57, "pct": 9.11, "isDF": true, "isFS": false}, {"broker": "第一金-安和", "net": 20, "pct": 3.19, "isDF": false, "isFS": false}, {"broker": "國票-北投", "net": 16, "pct": 2.56, "isDF": false, "isFS": false}, {"broker": "亞東-高雄", "net": 15, "pct": 2.4, "isDF": false, "isFS": false}], "topSellers": [{"broker": "凱基-士林", "net": 100, "pct": 15.97}, {"broker": "富邦-中壢", "net": 30, "pct": 4.79}, {"broker": "富邦-台南", "net": 30, "pct": 4.79}, {"broker": "玉山-新莊", "net": 25, "pct": 3.99}, {"broker": "兆豐-西螺", "net": 20, "pct": 3.19}], "driver": "亞太跨國 IT 維修服務 · 連 2 停 · 高隔日沖 10.84%", "reason": "海柏特受東南亞／印度市場布局與跨國設備維運題材帶動，放量 609 張（量比 8.48 倍）連 2 日鎖漲停收 38.3 元（委買 276 張）。惟 <strong>凱基-台北介入 +57 張（9.11%）</strong>，合計隔日沖達 10.84% 亮高警訊。", "news": "2026/12/24 盤後強勢股清單；資訊服務連 2 停", "peers": "凌網(5212)、偉康科技(6865)、嘉實(3158)"}, {"rank": 35, "code": "3664", "name": "安瑞-KY", "market": "上櫃", "theme": "cyber_soft", "close": "8.51", "changePct": "+9.95%", "volume": "625 張", "tradeValue": "0.05 億", "volRatio": "6.38x", "marketCap": "6 億", "weekPct": "+46.22%", "d10": "+18.36%", "d20": "+8.41%", "breakType": "連 4 停 · 短線過熱（5日 +46.22%）", "locked": false, "bidLockLots": 0, "consecLU": 4, "foreignLots": 0, "trustLots": 0, "dealerLots": 0, "instTotalLots": 0, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "medium", "dfLabel": "中隔日沖 4.5%", "dfNetLots": 28, "dfVolPct": 4.48, "mainConcPct": -22.4, "dfSummary": "知名隔日沖分點合計買超 28 張（佔成交 4.48%）：國泰-敦南(+18張/2.87%、只買不賣)、凱基-站前(+10張/1.59%、只買不賣)；隔日開盤須防部分短線分點獲利了結，觀察前 15 分鐘承接力道。", "topBuyers": [{"broker": "國泰-台中", "net": 181, "pct": 28.87, "isDF": false, "isFS": false}, {"broker": "華南永昌-楠梓", "net": 40, "pct": 6.38, "isDF": false, "isFS": false}, {"broker": "兆豐-復興", "net": 35, "pct": 5.58, "isDF": false, "isFS": false}, {"broker": "合庫-自強", "net": 25, "pct": 3.99, "isDF": false, "isFS": false}, {"broker": "元大-六合", "net": 24, "pct": 3.83, "isDF": false, "isFS": false}], "topSellers": [{"broker": "新光", "net": 273, "pct": 43.54}, {"broker": "中國信託-松江", "net": 200, "pct": 31.9}, {"broker": "凱基-敦北", "net": 30, "pct": 4.78}, {"broker": "富邦-竹北", "net": 15, "pct": 2.39}, {"broker": "富邦-南港", "net": 10, "pct": 1.59}], "driver": "資安網路安全設備 · 連 4 停 · 尾盤未鎖死（625 張）", "reason": "安瑞-KY搭上資安熱潮連 4 日攻上漲停價位 8.51 元（量比 6.38 倍），但尾盤未完全鎖死且全場僅成交 625 張，國泰-敦南與凱基-站前合計中度隔日沖 4.48%。", "news": "2026/12/24 盤後強勢股清單；低價資安股連 4 漲", "peers": "奧義賽博-KY創(7823)、偉康科技(6865)、凌網(5212)"}, {"rank": 36, "code": "6541", "name": "泰福-KY", "market": "上市", "theme": "biotech", "close": "30.35", "changePct": "+9.96%", "volume": "278 張", "tradeValue": "0.08 億", "volRatio": "0.86x", "marketCap": "80 億", "weekPct": "+24.90%", "d10": "+25.41%", "d20": "+31.96%", "breakType": "連 2 停 · 強勢延伸（5日 +24.90%）", "locked": true, "bidLockLots": 664, "consecLU": 2, "foreignLots": -116, "trustLots": 0, "dealerLots": 0, "instTotalLots": -116, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "healthy", "dfLabel": "法人／主力集中", "dfNetLots": 3, "dfVolPct": 1.08, "mainConcPct": 19.78, "dfSummary": "知名隔日沖分點合計買超 3 張（佔成交 1.08%）：國泰-敦南(+3張/1.08%、只買不賣)；尾盤漲停鎖死（委買排隊 664 張）；主力買賣超淨集中度 +19.78%，籌碼結構相對穩定。", "topBuyers": [{"broker": "華南永昌", "net": 107, "pct": 38.49, "isDF": false, "isFS": false}, {"broker": "統一", "net": 84, "pct": 30.22, "isDF": false, "isFS": false}, {"broker": "台新-松德", "net": 43, "pct": 15.47, "isDF": false, "isFS": false}, {"broker": "台新-九如", "net": 6, "pct": 2.16, "isDF": false, "isFS": false}, {"broker": "國泰-敦南", "net": 3, "pct": 1.08, "isDF": true, "isFS": false}], "topSellers": [{"broker": "凱基-台北", "net": 63, "pct": 22.66}, {"broker": "國票-敦北法人", "net": 25, "pct": 8.99}, {"broker": "摩根大通", "net": 24, "pct": 8.63}, {"broker": "台灣摩根士丹利", "net": 20, "pct": 7.19}, {"broker": "永豐金證券", "net": 12, "pct": 4.32}], "driver": "生物相似藥 · 量縮連 2 停 · 隔日沖降至 1.08%", "reason": "泰福-KY今日成交 278 張連 2 日鎖漲停至 30.35 元（委買 664 張），外資小賣 -116 張；昨日介入的凱基-台北今日退出，改由華南永昌(+107)與統一(+84)總公司進駐，傳統隔日沖降至 1.08%。", "news": "2026/12/24 盤後強勢股清單；生技醫療族群延續強勢", "peers": "浩鼎(4174)、昱展新藥(6785)、台新藥(6838)"}, {"rank": 37, "code": "6785", "name": "昱展新藥", "market": "上櫃", "theme": "biotech", "close": "83.7", "changePct": "+9.99%", "volume": "273 張", "tradeValue": "0.23 億", "volRatio": "5.74x", "marketCap": "56 億", "weekPct": "+2.07%", "d10": "+9.13%", "d20": "+27.59%", "breakType": "鎖漲停 · 首日轉強（5日 +2.07%）", "locked": true, "bidLockLots": 44, "consecLU": 1, "foreignLots": 6, "trustLots": 0, "dealerLots": 0, "instTotalLots": 6, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "medium", "dfLabel": "中隔日沖 4.8%", "dfNetLots": 13, "dfVolPct": 4.76, "mainConcPct": 8.06, "dfSummary": "知名隔日沖分點合計買超 13 張（佔成交 4.76%）：永豐金-松山(+9張/3.26%、只買不賣)、凱基-台北(+4張/1.45%)；外資分點合計買超 16 張（5.86%）：港商野村(+10張/3.62%)、美商高盛(+4張/1.45%)、摩根大通(+2張/0.72%)；尾盤漲停鎖死（委買排隊 44 張）；隔日開盤須防部分短線分點獲利了結，觀察前 15 分鐘承接力道。", "topBuyers": [{"broker": "華南永昌-高雄", "net": 20, "pct": 7.25, "isDF": false, "isFS": false}, {"broker": "華南永昌-長虹", "net": 17, "pct": 6.16, "isDF": false, "isFS": false}, {"broker": "國泰證券", "net": 13, "pct": 4.71, "isDF": false, "isFS": false}, {"broker": "港商野村", "net": 10, "pct": 3.62, "isDF": false, "isFS": true}, {"broker": "兆豐-南京", "net": 10, "pct": 3.62, "isDF": false, "isFS": false}], "topSellers": [{"broker": "元大-三峽", "net": 15, "pct": 5.43}, {"broker": "新光-台中", "net": 10, "pct": 3.62}, {"broker": "玉山-新莊", "net": 8, "pct": 2.9}, {"broker": "富邦-高雄", "net": 7, "pct": 2.54}, {"broker": "凱基-市府", "net": 6, "pct": 2.17}], "driver": "中樞神經新藥題材 · 放量 5.74 倍鎖停 · 中隔日沖 4.76%", "reason": "昱展新藥放量 273 張（量比 5.74 倍）強鎖 83.7 元漲停（委買 44 張），華南永昌-高雄(+20)為主買盤，永豐金-松山與凱基-台北合計中度隔日沖 4.76%，成交量偏低。", "news": "sinotrade／盤後強勢股：生技醫藥族群買氣續溫，昱展新藥亮燈漲停", "peers": "浩鼎(4174)、泰福-KY(6541)、台新藥(6838)"}, {"rank": 38, "code": "1784", "name": "訊聯", "market": "上櫃", "theme": "biotech", "close": "54.5", "changePct": "+9.99%", "volume": "539 張", "tradeValue": "0.29 億", "volRatio": "4.58x", "marketCap": "29 億", "weekPct": "+22.47%", "d10": "+18.35%", "d20": "+30.54%", "breakType": "鎖漲停 · 強勢延伸（5日 +22.47%）", "locked": true, "bidLockLots": 34, "consecLU": 1, "foreignLots": -8, "trustLots": 0, "dealerLots": 3, "instTotalLots": -5, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 11.7%", "dfNetLots": 63, "dfVolPct": 11.69, "mainConcPct": 15.96, "dfSummary": "知名隔日沖分點合計買超 63 張（佔成交 11.69%）：凱基-台北(+26張/4.75%)、凱基-站前(+19張/3.47%、只買不賣)、統一-嘉義(+10張/1.83%、只買不賣)、統一-城中(+8張/1.46%、只買不賣)；尾盤漲停鎖死（委買排隊 34 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "凱基-台北", "net": 26, "pct": 4.75, "isDF": true, "isFS": false}, {"broker": "富邦-永和", "net": 20, "pct": 3.66, "isDF": false, "isFS": false}, {"broker": "元大-新竹", "net": 20, "pct": 3.66, "isDF": false, "isFS": false}, {"broker": "元大-永春", "net": 20, "pct": 3.66, "isDF": false, "isFS": false}, {"broker": "凱基-站前", "net": 19, "pct": 3.47, "isDF": true, "isFS": false}], "topSellers": [{"broker": "玉山-大里", "net": 21, "pct": 3.84}, {"broker": "元大-龍潭", "net": 14, "pct": 2.56}, {"broker": "新光-台南", "net": 12, "pct": 2.19}, {"broker": "富邦-樹林", "net": 12, "pct": 2.19}, {"broker": "台灣摩根士丹利", "net": 9, "pct": 1.65}], "driver": "再生醫療與外泌體 · 放量 4.58 倍鎖停 · 高隔日沖 11.69%", "reason": "訊聯帶動集團生技題材，放量 539 張（量比 4.58 倍）鎖 54.5 元漲停（委買 34 張）。惟 <strong>凱基-台北(4.75%)、凱基-站前(3.47%)、統一-嘉義(1.83%)</strong>等隔日沖合計達 11.69% 亮高警訊。", "news": "sinotrade／盤後強勢股：生技族群輪動點火，訊聯強攻漲停", "peers": "訊聯基因(4160)、浩鼎(4174)、博晟生醫(6733)"}, {"rank": 39, "code": "4160", "name": "訊聯基因", "market": "上櫃", "theme": "biotech", "close": "37.75", "changePct": "+9.90%", "volume": "389 張", "tradeValue": "0.15 億", "volRatio": "11.37x", "marketCap": "11 億", "weekPct": "+25.00%", "d10": "+18.71%", "d20": "+12.69%", "breakType": "連 2 停 · 強勢延伸（5日 +25.00%）", "locked": true, "bidLockLots": 59, "consecLU": 2, "foreignLots": 27, "trustLots": 0, "dealerLots": 0, "instTotalLots": 27, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 7.5%", "dfNetLots": 29, "dfVolPct": 7.46, "mainConcPct": -9.0, "dfSummary": "知名隔日沖分點合計買超 29 張（佔成交 7.46%）：凱基-台北(+29張/7.21%)；尾盤漲停鎖死（委買排隊 59 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "凱基-台北", "net": 29, "pct": 7.21, "isDF": true, "isFS": false}, {"broker": "兆豐-嘉義", "net": 16, "pct": 3.98, "isDF": false, "isFS": false}, {"broker": "富邦-新店", "net": 12, "pct": 2.99, "isDF": false, "isFS": false}, {"broker": "凱基-林口", "net": 10, "pct": 2.49, "isDF": false, "isFS": false}, {"broker": "元大-長榮", "net": 9, "pct": 2.24, "isDF": false, "isFS": false}], "topSellers": [{"broker": "永豐金-大園", "net": 47, "pct": 11.69}, {"broker": "國票-北投", "net": 41, "pct": 10.2}, {"broker": "國票-中正", "net": 10, "pct": 2.49}, {"broker": "凱基-站前", "net": 10, "pct": 2.49}, {"broker": "兆豐-新營", "net": 9, "pct": 2.24}], "driver": "基因檢測與智慧醫療 · 連 2 停 · 高隔日沖 7.46%", "reason": "訊聯基因與母公司訊聯同步走強，放量 389 張（量比 11.37 倍）連 2 日鎖漲停至 37.75 元（委買 59 張）。惟 <strong>凱基-台北單點介入 +29 張（7.21%）</strong>，列入高度隔日沖警訊。", "news": "2026/12/24 盤後強勢股清單；訊聯集團生技股連袂漲停", "peers": "訊聯(1784)、博晟生醫(6733)、欣大健康(4198)"}, {"rank": 40, "code": "6838", "name": "台新藥", "market": "上市", "theme": "biotech", "close": "21.05", "changePct": "+9.92%", "volume": "969 張", "tradeValue": "0.19 億", "volRatio": "2.83x", "marketCap": "32 億", "weekPct": "+27.58%", "d10": "+16.94%", "d20": "+10.79%", "breakType": "連 2 停 · 強勢延伸（5日 +27.58%）", "locked": true, "bidLockLots": 43, "consecLU": 2, "foreignLots": -44, "trustLots": 0, "dealerLots": 0, "instTotalLots": -44, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "medium", "dfLabel": "中隔日沖 8.5%", "dfNetLots": 82, "dfVolPct": 8.46, "mainConcPct": -8.57, "dfSummary": "知名隔日沖分點合計買超 82 張（佔成交 8.46%）：凱基-台北(+32張/3.3%)、群益金鼎-大安(+21張/2.17%、只買不賣)、富邦-虎尾(+15張/1.55%、只買不賣)、元大-嘉義(+14張/1.44%、只買不賣)；尾盤漲停鎖死（委買排隊 43 張）；隔日開盤須防部分短線分點獲利了結，觀察前 15 分鐘承接力道。", "topBuyers": [{"broker": "永豐金-台南", "net": 55, "pct": 5.68, "isDF": false, "isFS": false}, {"broker": "宏遠-光隆", "net": 52, "pct": 5.37, "isDF": false, "isFS": false}, {"broker": "元大-中山北路", "net": 44, "pct": 4.54, "isDF": false, "isFS": false}, {"broker": "凱基-台北", "net": 32, "pct": 3.3, "isDF": true, "isFS": false}, {"broker": "永豐金-板新", "net": 26, "pct": 2.68, "isDF": false, "isFS": false}], "topSellers": [{"broker": "中國信託", "net": 154, "pct": 15.89}, {"broker": "台灣摩根士丹利", "net": 104, "pct": 10.73}, {"broker": "群益金鼎-大甲", "net": 32, "pct": 3.3}, {"broker": "美商高盛", "net": 24, "pct": 2.48}, {"broker": "摩根大通", "net": 22, "pct": 2.27}], "driver": "眼科新藥補漲 · 連 2 停 · 中隔日沖 8.46%", "reason": "台新藥延續昨日反彈氣勢，成交 969 張（量比 2.83 倍）連 2 日鎖漲停至 21.05 元（委買 43 張），凱基-台北(3.30%)、群益-大安、富邦-虎尾合計中度隔日沖 8.46%。", "news": "2026/12/24 盤後強勢股清單；低基期生技新藥連 2 停", "peers": "浩鼎(4174)、泰福-KY(6541)、合富-KY(4745)"}, {"rank": 41, "code": "1760", "name": "寶齡富錦", "market": "上市", "theme": "biotech", "close": "53.1", "changePct": "+8.81%", "volume": "837 張", "tradeValue": "0.44 億", "volRatio": "6.71x", "marketCap": "46 億", "weekPct": "+10.97%", "d10": "+1.53%", "d20": "+31.11%", "breakType": "首日轉強（5日 +10.97%）", "locked": false, "bidLockLots": 0, "consecLU": 0, "foreignLots": 22, "trustLots": 0, "dealerLots": 1, "instTotalLots": 23, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "normal", "dfLabel": "籌碼分散", "dfNetLots": 7, "dfVolPct": 0.84, "mainConcPct": 6.57, "dfSummary": "知名隔日沖分點合計買超 7 張（佔成交 0.84%）：富邦-仁愛(+7張/0.84%)；外資分點合計買超 42 張（5.02%）：美林(+27張/3.23%)、新加坡商瑞銀(+8張/0.96%)、摩根大通(+7張/0.84%)。", "topBuyers": [{"broker": "玉山-嘉義", "net": 118, "pct": 14.1, "isDF": false, "isFS": false}, {"broker": "美林", "net": 27, "pct": 3.23, "isDF": false, "isFS": true}, {"broker": "國票-南京", "net": 20, "pct": 2.39, "isDF": false, "isFS": false}, {"broker": "凱基-大直", "net": 17, "pct": 2.03, "isDF": false, "isFS": false}, {"broker": "永豐金-古亭", "net": 15, "pct": 1.79, "isDF": false, "isFS": false}], "topSellers": [{"broker": "新光", "net": 35, "pct": 4.18}, {"broker": "台新-世貿", "net": 30, "pct": 3.58}, {"broker": "元大-亞灣", "net": 23, "pct": 2.75}, {"broker": "富邦-台北", "net": 19, "pct": 2.27}, {"broker": "美商高盛", "net": 18, "pct": 2.15}], "driver": "腎病新藥與醫美 · 放量 6.71 倍漲 8.81%", "reason": "寶齡富錦受生技買氣擴散帶動，放量 837 張（量比 6.71 倍）收漲 8.81% 至 53.1 元，玉山-嘉義買超 +118 張（14.10%），隔日沖僅 0.84%。", "news": "2026/12/24 盤後強勢股清單；生技醫療族群輪動走強", "peers": "浩鼎(4174)、昱展新藥(6785)、永笙-KY(4178)"}, {"rank": 42, "code": "4198", "name": "欣大健康", "market": "上櫃", "theme": "biotech", "close": "118", "changePct": "+9.77%", "volume": "303 張", "tradeValue": "0.36 億", "volRatio": "0.76x", "marketCap": "28 億", "weekPct": "+54.05%", "d10": "+102.75%", "d20": "+151.06%", "breakType": "鎖漲停 · 短線過熱（5日 +54.05%）", "locked": true, "bidLockLots": 55, "consecLU": 1, "foreignLots": -5, "trustLots": 0, "dealerLots": 0, "instTotalLots": -5, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 23.1%", "dfNetLots": 70, "dfVolPct": 23.1, "mainConcPct": 20.46, "dfSummary": "知名隔日沖分點合計買超 70 張（佔成交 23.1%）：凱基-站前(+58張/18.35%、只買不賣)、凱基-台北(+8張/2.53%)、永豐金-敦南(+4張/1.27%、只買不賣)；尾盤漲停鎖死（委買排隊 55 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "凱基-站前", "net": 58, "pct": 18.35, "isDF": true, "isFS": false}, {"broker": "永豐金-古亭", "net": 37, "pct": 11.71, "isDF": false, "isFS": false}, {"broker": "永豐金-萬盛", "net": 29, "pct": 9.18, "isDF": false, "isFS": false}, {"broker": "國泰-館前", "net": 24, "pct": 7.59, "isDF": false, "isFS": false}, {"broker": "群益金鼎", "net": 17, "pct": 5.38, "isDF": false, "isFS": false}], "topSellers": [{"broker": "國票-安和", "net": 29, "pct": 9.18}, {"broker": "群益金鼎-崇德", "net": 20, "pct": 6.33}, {"broker": "元大-淡水", "net": 15, "pct": 4.75}, {"broker": "台灣摩根士丹利", "net": 14, "pct": 4.43}, {"broker": "永豐金-北高雄", "net": 12, "pct": 3.8}], "driver": "數位 X 光醫材 · 20 日飆漲 151% · 高隔日沖 23.10%", "reason": "欣大健康（原環瑞醫）近年聚焦高階數位 X 光機與大健康領域，今日成交 303 張鎖 118 元漲停，近 20 日累計狂飆 <strong>+151.06%</strong>。須高度警覺 <strong>凱基-站前(+58 張, 18.35%)與凱基-台北(+8 張, 2.53%)</strong>介入合計達 23.10%，高檔震盪風險極大。", "news": "2026/12/24 盤後強勢股清單；強勢醫療器材股鎖停但隔日沖偏高", "peers": "博晟生醫(6733)、合富-KY(4745)、訊聯(1784)"}, {"rank": 43, "code": "4178", "name": "永笙-KY", "market": "上市", "theme": "biotech", "close": "16.6", "changePct": "+8.14%", "volume": "1,190 張", "tradeValue": "0.19 億", "volRatio": "5.58x", "marketCap": "36 億", "weekPct": "+19.00%", "d10": "+32.27%", "d20": "+36.07%", "breakType": "強勢延伸（5日 +19.00%）", "locked": false, "bidLockLots": 0, "consecLU": 0, "foreignLots": -281, "trustLots": 0, "dealerLots": 2, "instTotalLots": -279, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "normal", "dfLabel": "籌碼分散", "dfNetLots": 6, "dfVolPct": 0.5, "mainConcPct": 0.84, "dfSummary": "知名隔日沖分點合計買超 6 張（佔成交 0.5%）：永豐金-忠孝(+6張/0.5%、只買不賣)。", "topBuyers": [{"broker": "台新-松德", "net": 532, "pct": 44.71, "isDF": false, "isFS": false}, {"broker": "華南永昌-世貿", "net": 176, "pct": 14.79, "isDF": false, "isFS": false}, {"broker": "元大-成功", "net": 73, "pct": 6.13, "isDF": false, "isFS": false}, {"broker": "元大-大安", "net": 24, "pct": 2.02, "isDF": false, "isFS": false}, {"broker": "永豐金-板新", "net": 23, "pct": 1.93, "isDF": false, "isFS": false}], "topSellers": [{"broker": "臺銀-高雄", "net": 499, "pct": 41.93}, {"broker": "凱基-台北", "net": 153, "pct": 12.86}, {"broker": "台灣摩根士丹利", "net": 50, "pct": 4.2}, {"broker": "美林", "net": 43, "pct": 3.61}, {"broker": "台新-台中", "net": 22, "pct": 1.85}], "driver": "臍帶血細胞治療 · 放量 5.58 倍漲 8.14% · 台新-松德佔 44.7%", "reason": "永笙-KY放量 1,190 張（量比 5.58 倍）收漲 8.14% 至 16.6 元，20 日漲 +36.07%。外資調節 -281 張，台新-松德單點買超 +532 張（44.71%），傳統隔日沖僅 0.50%。", "news": "2026/12/24 盤後強勢股清單；細胞治療與生技股輪動補漲", "peers": "訊聯(1784)、寶齡富錦(1760)、浩鼎(4174)"}, {"rank": 44, "code": "4745", "name": "合富-KY", "market": "上櫃", "theme": "biotech", "close": "10.95", "changePct": "+9.72%", "volume": "206 張", "tradeValue": "0.02 億", "volRatio": "7.80x", "marketCap": "7 億", "weekPct": "+9.94%", "d10": "+7.88%", "d20": "+17.36%", "breakType": "首日轉強（5日 +9.94%）", "locked": false, "bidLockLots": 0, "consecLU": 1, "foreignLots": 25, "trustLots": 0, "dealerLots": 0, "instTotalLots": 25, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "medium", "dfLabel": "中隔日沖 5.8%", "dfNetLots": 12, "dfVolPct": 5.83, "mainConcPct": 2.91, "dfSummary": "知名隔日沖分點合計買超 12 張（佔成交 5.83%）：凱基-台北(+12張/5.71%)；外資分點合計買超 13 張（6.31%）：美商高盛(+8張/3.81%)、台灣摩根士丹利(+5張/2.38%)；隔日開盤須防部分短線分點獲利了結，觀察前 15 分鐘承接力道。", "topBuyers": [{"broker": "光和-高雄", "net": 21, "pct": 10.0, "isDF": false, "isFS": false}, {"broker": "凱基-市府", "net": 20, "pct": 9.52, "isDF": false, "isFS": false}, {"broker": "兆豐-埔墘", "net": 18, "pct": 8.57, "isDF": false, "isFS": false}, {"broker": "群益金鼎-敦南", "net": 16, "pct": 7.62, "isDF": false, "isFS": false}, {"broker": "凱基-高美館", "net": 15, "pct": 7.14, "isDF": false, "isFS": false}], "topSellers": [{"broker": "元大-歸仁", "net": 36, "pct": 17.14}, {"broker": "凱基-土城", "net": 27, "pct": 12.86}, {"broker": "華南永昌-高雄", "net": 16, "pct": 7.62}, {"broker": "兆豐-南門", "net": 9, "pct": 4.29}, {"broker": "群益金鼎-土城", "net": 8, "pct": 3.81}], "driver": "兩岸高階醫材通路 · 放量 7.8 倍漲 9.72% · 量微 206 張", "reason": "合富-KY放量 206 張（量比 7.80 倍）上漲 9.72% 收 10.95 元（未鎖停），凱基-台北介入 5.71%（中度隔日沖 5.83%），市值與日成交金額均極小，流動性偏低。", "news": "2026/12/24 盤後強勢股清單；低價生技醫材補漲", "peers": "欣大健康(4198)、博晟生醫(6733)"}, {"rank": 45, "code": "6733", "name": "博晟生醫", "market": "上櫃", "theme": "biotech", "close": "24.25", "changePct": "+9.98%", "volume": "211 張", "tradeValue": "0.05 億", "volRatio": "3.65x", "marketCap": "33 億", "weekPct": "+22.17%", "d10": "+20.65%", "d20": "+28.99%", "breakType": "鎖漲停 · 強勢延伸（5日 +22.17%）", "locked": true, "bidLockLots": 4833, "consecLU": 1, "foreignLots": 0, "trustLots": 0, "dealerLots": 0, "instTotalLots": 0, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 63.5%", "dfNetLots": 134, "dfVolPct": 63.51, "mainConcPct": 27.01, "dfSummary": "知名隔日沖分點合計買超 134 張（佔成交 63.51%）：永豐金-忠孝(+89張/41.59%、只買不賣)、凱基-城中(+45張/21.03%、只買不賣)；尾盤漲停鎖死（委買排隊 4,833 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "永豐金-忠孝", "net": 89, "pct": 41.59, "isDF": true, "isFS": false}, {"broker": "凱基-城中", "net": 45, "pct": 21.03, "isDF": true, "isFS": false}, {"broker": "統一", "net": 32, "pct": 14.95, "isDF": false, "isFS": false}, {"broker": "群益金鼎-館前", "net": 17, "pct": 7.94, "isDF": false, "isFS": false}, {"broker": "台新-信義", "net": 12, "pct": 5.61, "isDF": false, "isFS": false}], "topSellers": [{"broker": "玉山-大里", "net": 30, "pct": 14.02}, {"broker": "國泰-敦南", "net": 23, "pct": 10.75}, {"broker": "玉山-台中", "net": 22, "pct": 10.28}, {"broker": "玉山-雙和", "net": 17, "pct": 7.94}, {"broker": "元大-鹿港", "net": 15, "pct": 7.01}], "driver": "再生醫材與骨科植入物 · 全場最高隔日沖 63.51%", "reason": "博晟生醫今日鎖 24.25 元漲停（委買 4,833 張），但全場僅成交 211 張中，<strong>永豐金-忠孝(+89 張, 41.59%)與凱基-城中(+45 張, 21.03%)</strong>聯手掃貨高達 <strong>63.51%（全場最高隔日沖比重）</strong>，明日早盤開盤拋壓風險極高。", "news": "sinotrade／盤後強勢股：生技醫療題材點火，博晟生醫漲停", "peers": "欣大健康(4198)、訊聯(1784)、合富-KY(4745)"}, {"rank": 46, "code": "6708", "name": "天擎", "market": "上櫃", "theme": "ai_cooling_server", "close": "55.2", "changePct": "+9.96%", "volume": "294 張", "tradeValue": "0.16 億", "volRatio": "0.40x", "marketCap": "16 億", "weekPct": "-9.51%", "d10": "+6.56%", "d20": "-23.12%", "breakType": "鎖漲停 · 跌深反彈（5日 -9.51%）", "locked": true, "bidLockLots": 484, "consecLU": 1, "foreignLots": -1, "trustLots": 0, "dealerLots": 0, "instTotalLots": -1, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "medium", "dfLabel": "中隔日沖 3.1%", "dfNetLots": 9, "dfVolPct": 3.06, "mainConcPct": 42.18, "dfSummary": "知名隔日沖分點合計買超 9 張（佔成交 3.06%）：國泰-敦南(+6張/1.92%、只買不賣)、凱基-台北(+3張/0.96%)；尾盤漲停鎖死（委買排隊 484 張）；隔日開盤須防部分短線分點獲利了結，觀察前 15 分鐘承接力道。", "topBuyers": [{"broker": "富邦-豐原", "net": 226, "pct": 72.44, "isDF": false, "isFS": false}, {"broker": "國泰-敦南", "net": 6, "pct": 1.92, "isDF": true, "isFS": false}, {"broker": "統一", "net": 4, "pct": 1.28, "isDF": false, "isFS": false}, {"broker": "群益金鼎-中港", "net": 4, "pct": 1.28, "isDF": false, "isFS": false}, {"broker": "元大-莒光", "net": 4, "pct": 1.28, "isDF": false, "isFS": false}], "topSellers": [{"broker": "合庫-自強", "net": 20, "pct": 6.41}, {"broker": "國泰-台中", "net": 19, "pct": 6.09}, {"broker": "元大證券", "net": 14, "pct": 4.49}, {"broker": "永豐金-內湖", "net": 14, "pct": 4.49}, {"broker": "玉山-新莊", "net": 12, "pct": 3.85}], "driver": "eBMC 邊緣伺服器管理晶片 · 富邦-豐原單點佔 72.44%", "reason": "天擎近 20 日修正 -23.12% 後今日跌深反彈鎖 55.2 元漲停（委買 484 張），但全場僅成交 294 張，其中 <strong>富邦-豐原單點買超 +226 張（72.44%）</strong>，國泰-敦南與凱基-台北合計中度隔日沖 3.06%。", "news": "2026/12/24 盤後強勢股清單；IC 設計跌深反彈鎖停", "peers": "宸曜(6922)、其陽(3564)"}, {"rank": 47, "code": "8431", "name": "匯鑽科", "market": "上櫃", "theme": "ai_cooling_server", "close": "43.9", "changePct": "+9.89%", "volume": "439 張", "tradeValue": "0.19 億", "volRatio": "1.00x", "marketCap": "21 億", "weekPct": "+7.07%", "d10": "+5.28%", "d20": "+17.54%", "breakType": "鎖漲停 · 首日轉強（5日 +7.07%）", "locked": true, "bidLockLots": 139, "consecLU": 1, "foreignLots": 38, "trustLots": 0, "dealerLots": 0, "instTotalLots": 38, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 28.0%", "dfNetLots": 123, "dfVolPct": 28.02, "mainConcPct": 37.81, "dfSummary": "知名隔日沖分點合計買超 123 張（佔成交 28.02%）：凱基-台北(+66張/14.73%、只買不賣)、凱基-站前(+57張/12.72%、只買不賣)；尾盤漲停鎖死（委買排隊 139 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "華南永昌", "net": 115, "pct": 25.67, "isDF": false, "isFS": false}, {"broker": "凱基-台北", "net": 66, "pct": 14.73, "isDF": true, "isFS": false}, {"broker": "凱基-站前", "net": 57, "pct": 12.72, "isDF": true, "isFS": false}, {"broker": "統一", "net": 22, "pct": 4.91, "isDF": false, "isFS": false}, {"broker": "凱基", "net": 15, "pct": 3.35, "isDF": false, "isFS": false}], "topSellers": [{"broker": "中國信託", "net": 32, "pct": 7.14}, {"broker": "元大-鳳中", "net": 26, "pct": 5.8}, {"broker": "元大-龍潭", "net": 14, "pct": 3.13}, {"broker": "群益金鼎-大安", "net": 12, "pct": 2.68}, {"broker": "永豐金證券", "net": 11, "pct": 2.46}], "driver": "AI 液冷／CPO 金屬表面處理 · 高隔日沖 28.02%", "reason": "匯鑽科近年積極切入 AI 伺服器液冷、CPO 與企業級高容量硬碟表面處理，今日成交 439 張鎖 43.9 元漲停。惟 <strong>凱基-台北(14.73%)與凱基-站前(12.72%)</strong>雙雙鎖板合計高達 <strong>28.02%</strong>，明日早盤慎防倒貨。", "news": "2026/12/24 盤後強勢股清單；AI 液冷與 CPO 外溢概念鎖停", "peers": "奇鋐(3017)、健策(3653)、高力(8996)"}, {"rank": 48, "code": "7848", "name": "騏億鑫", "market": "上櫃", "theme": "ai_cooling_server", "close": "250", "changePct": "+9.17%", "volume": "236 張", "tradeValue": "0.58 億", "volRatio": "1.50x", "marketCap": "95 億", "weekPct": "+17.92%", "d10": "+19.05%", "d20": "+13.90%", "breakType": "突破延伸（5日 +17.92%）", "locked": false, "bidLockLots": 0, "consecLU": 0, "foreignLots": 20, "trustLots": 0, "dealerLots": 1, "instTotalLots": 21, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 7.6%", "dfNetLots": 18, "dfVolPct": 7.63, "mainConcPct": 33.05, "dfSummary": "知名隔日沖分點合計買超 18 張（佔成交 7.63%）：凱基-台北(+18張/7.38%、只買不賣)；外資分點合計買超 21 張（8.9%）：美林(+9張/3.69%)、新加坡商瑞銀(+8張/3.28%)、摩根大通(+4張/1.64%)；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "玉山-嘉義", "net": 89, "pct": 36.48, "isDF": false, "isFS": false}, {"broker": "華南永昌-楠梓", "net": 39, "pct": 15.98, "isDF": false, "isFS": false}, {"broker": "凱基-台北", "net": 18, "pct": 7.38, "isDF": true, "isFS": false}, {"broker": "元大-大天母", "net": 13, "pct": 5.33, "isDF": false, "isFS": false}, {"broker": "美林", "net": 9, "pct": 3.69, "isDF": false, "isFS": true}], "topSellers": [{"broker": "凱基-站前", "net": 28, "pct": 11.48}, {"broker": "凱基-高雄", "net": 13, "pct": 5.33}, {"broker": "臺銀-金山", "net": 12, "pct": 4.92}, {"broker": "第一金-大稻埕", "net": 10, "pct": 4.1}, {"broker": "元大-大甲", "net": 10, "pct": 4.1}], "driver": "半導體先進製程／CoWoS 二次配工程 · 高隔日沖 7.63%", "reason": "騏億鑫（2026/11 上櫃廠務工程股）受惠台積電海內外與 CoWoS 擴產工程需求，今日成交 236 張大漲 9.17% 收 250 元。玉山-嘉義(+89, 36.48%)為主買盤，惟凱基-台北介入 7.38% 亮高警訊且成交量偏低。", "news": "聯合報／盤後強勢股：半導體廠務工程股受關注，騏億鑫大漲逾 9%", "peers": "奇鋐(3017)、健策(3653)"}, {"rank": 49, "code": "3379", "name": "彬台", "market": "上櫃", "theme": "robot_auto", "close": "31.95", "changePct": "+9.98%", "volume": "1,555 張", "tradeValue": "0.49 億", "volRatio": "0.75x", "marketCap": "12 億", "weekPct": "-0.62%", "d10": "-5.47%", "d20": "+34.81%", "breakType": "鎖漲停 · 跌深反彈（5日 -0.62%）", "locked": true, "bidLockLots": 826, "consecLU": 1, "foreignLots": 222, "trustLots": 0, "dealerLots": 0, "instTotalLots": 222, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 9.8%", "dfNetLots": 152, "dfVolPct": 9.77, "mainConcPct": 19.68, "dfSummary": "知名隔日沖分點合計買超 152 張（佔成交 9.77%）：凱基-台北(+152張/9.74%、只買不賣)；外資分點合計買超 125 張（8.04%）：美商高盛(+41張/2.63%)、台灣摩根士丹利(+39張/2.5%)、港商野村(+30張/1.92%)；尾盤漲停鎖死（委買排隊 826 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "凱基-台北", "net": 152, "pct": 9.74, "isDF": true, "isFS": false}, {"broker": "元大-內湖民權", "net": 134, "pct": 8.58, "isDF": false, "isFS": false}, {"broker": "兆豐-松德", "net": 90, "pct": 5.77, "isDF": false, "isFS": false}, {"broker": "美商高盛", "net": 41, "pct": 2.63, "isDF": false, "isFS": true}, {"broker": "台灣摩根士丹利", "net": 39, "pct": 2.5, "isDF": false, "isFS": true}], "topSellers": [{"broker": "元大-大同", "net": 61, "pct": 3.91}, {"broker": "富邦-中壢", "net": 35, "pct": 2.24}, {"broker": "華南永昌-林口", "net": 24, "pct": 1.54}, {"broker": "玉山證券", "net": 23, "pct": 1.47}, {"broker": "永豐金-彰化", "net": 22, "pct": 1.41}], "driver": "整廠自動化與智慧製造 · 鎖停惟高隔日沖 9.77%", "reason": "彬台延續自動化與機器人熱度，成交 1,555 張強鎖 31.95 元漲停（委買 826 張），外資買超 +222 張。惟 <strong>凱基-台北介入 +152 張（9.74%）</strong>亮高警訊，明日早盤開高觀察承接力。", "news": "非凡新聞／盤後強勢股：機器人與自動化族群強攻，彬台亮燈鎖停", "peers": "所羅門(2359)、盟立(2464)、慧友(5484)"}, {"rank": 50, "code": "5484", "name": "慧友", "market": "上市", "theme": "robot_auto", "close": "27.75", "changePct": "+9.90%", "volume": "392 張", "tradeValue": "0.11 億", "volRatio": "1.68x", "marketCap": "18 億", "weekPct": "+14.20%", "d10": "+9.68%", "d20": "+12.58%", "breakType": "鎖漲停 · 突破延伸（5日 +14.20%）", "locked": true, "bidLockLots": 5, "consecLU": 1, "foreignLots": 78, "trustLots": 0, "dealerLots": 0, "instTotalLots": 78, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 15.3%", "dfNetLots": 60, "dfVolPct": 15.31, "mainConcPct": 19.64, "dfSummary": "知名隔日沖分點合計買超 60 張（佔成交 15.31%）：凱基-台北(+46張/11.73%)、永豐金-忠孝(+8張/2.04%、只買不賣)、國泰-敦南(+6張/1.53%)；外資分點合計買超 61 張（15.56%）：美商高盛(+44張/11.22%)、美林(+10張/2.55%)、摩根大通(+7張/1.79%)；尾盤漲停鎖死（委買排隊 5 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "凱基-台北", "net": 46, "pct": 11.73, "isDF": true, "isFS": false}, {"broker": "美商高盛", "net": 44, "pct": 11.22, "isDF": false, "isFS": true}, {"broker": "統一-新竹", "net": 25, "pct": 6.38, "isDF": false, "isFS": false}, {"broker": "台新", "net": 20, "pct": 5.1, "isDF": false, "isFS": false}, {"broker": "元大-南投", "net": 14, "pct": 3.57, "isDF": false, "isFS": false}], "topSellers": [{"broker": "元大-板橋三民", "net": 50, "pct": 12.76}, {"broker": "合庫-台中", "net": 13, "pct": 3.32}, {"broker": "富邦-台東", "net": 11, "pct": 2.81}, {"broker": "元大-內湖", "net": 10, "pct": 2.55}, {"broker": "康和-延平", "net": 10, "pct": 2.55}], "driver": "邊緣 AI 機器視覺 · 量微 392 張 · 高隔日沖 15.31%", "reason": "慧友跟隨機器人與邊緣視覺題材鎖 27.75 元漲停（委買僅 5 張），成交 392 張中 <strong>凱基-台北單點介入 +46 張（11.73%）</strong>，合計隔日沖達 15.31%，慎防明日開盤回吐。", "news": "2026/12/24 盤後強勢股清單；機器人視覺概念補漲", "peers": "所羅門(2359)、昆盈(2365)、彬台(3379)"}, {"rank": 51, "code": "6142", "name": "友勁", "market": "上市", "theme": "optical_cpo", "close": "8.93", "changePct": "+9.98%", "volume": "825 張", "tradeValue": "0.07 億", "volRatio": "0.80x", "marketCap": "27 億", "weekPct": "-2.93%", "d10": "+21.66%", "d20": "+25.42%", "breakType": "鎖漲停 · 跌深反彈（5日 -2.93%）", "locked": true, "bidLockLots": 174, "consecLU": 1, "foreignLots": 320, "trustLots": 0, "dealerLots": 3, "instTotalLots": 323, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "high", "dfLabel": "高隔日沖 26.1%", "dfNetLots": 215, "dfVolPct": 26.06, "mainConcPct": 31.52, "dfSummary": "知名隔日沖分點合計買超 215 張（佔成交 26.06%）：凱基-台北(+182張/22.06%、只買不賣)、永豐金-忠孝(+33張/4.0%、只買不賣)；外資分點合計買超 147 張（17.82%）：新加坡商瑞銀(+99張/12.0%)、台灣摩根士丹利(+48張/5.82%)；尾盤漲停鎖死（委買排隊 174 張）；隔日早盤開高遇隔日沖倒貨機率高，切忌開盤無腦追價。", "topBuyers": [{"broker": "凱基-台北", "net": 182, "pct": 22.06, "isDF": true, "isFS": false}, {"broker": "新加坡商瑞銀", "net": 99, "pct": 12.0, "isDF": false, "isFS": true}, {"broker": "永豐金證券", "net": 53, "pct": 6.42, "isDF": false, "isFS": false}, {"broker": "台灣摩根士丹利", "net": 48, "pct": 5.82, "isDF": false, "isFS": true}, {"broker": "群益金鼎", "net": 40, "pct": 4.85, "isDF": false, "isFS": false}], "topSellers": [{"broker": "國泰-台中", "net": 46, "pct": 5.58}, {"broker": "元大-潮州", "net": 40, "pct": 4.85}, {"broker": "新光", "net": 38, "pct": 4.61}, {"broker": "元大-屏東中正", "net": 30, "pct": 3.64}, {"broker": "富邦-內湖", "net": 25, "pct": 3.03}], "driver": "低價網通交換器 · 高隔日沖 26.06%", "reason": "友勁受網通族群強勢帶動鎖 8.93 元漲停（委買 174 張），外資買超 +320 張，但全場成交 825 張中 <strong>凱基-台北(+182 張, 22.06%)與永豐金-忠孝(+33 張, 4.00%)</strong>合計隔日沖高達 26.06%。", "news": "2026/12/24 盤後強勢股清單；低價網通補漲鎖停", "peers": "中磊(5388)、台林(5353)、宇智(6470)"}, {"rank": 52, "code": "8249", "name": "菱光", "market": "上市", "theme": "pcb_other", "close": "32.75", "changePct": "+8.26%", "volume": "900 張", "tradeValue": "0.29 億", "volRatio": "4.72x", "marketCap": "45 億", "weekPct": "+11.21%", "d10": "+6.68%", "d20": "+13.52%", "breakType": "突破延伸（5日 +11.21%）", "locked": false, "bidLockLots": 0, "consecLU": 0, "foreignLots": 117, "trustLots": 0, "dealerLots": -5, "instTotalLots": 112, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "foreign_short", "dfLabel": "外資短線大買", "dfNetLots": 30, "dfVolPct": 3.33, "mainConcPct": 8.11, "dfSummary": "知名隔日沖分點合計買超 30 張（佔成交 3.33%）：凱基-台北(+30張/3.33%)；外資分點合計買超 108 張（12.0%）：摩根大通(+50張/5.56%)、美商高盛(+42張/4.67%)、台灣摩根士丹利(+10張/1.11%)。", "topBuyers": [{"broker": "摩根大通", "net": 50, "pct": 5.56, "isDF": false, "isFS": true}, {"broker": "凱基-八德", "net": 45, "pct": 5.0, "isDF": false, "isFS": false}, {"broker": "美商高盛", "net": 42, "pct": 4.67, "isDF": false, "isFS": true}, {"broker": "中國信託", "net": 31, "pct": 3.44, "isDF": false, "isFS": false}, {"broker": "凱基-台北", "net": 30, "pct": 3.33, "isDF": true, "isFS": false}], "topSellers": [{"broker": "聯邦-高雄", "net": 100, "pct": 11.11}, {"broker": "凱基-中港", "net": 26, "pct": 2.89}, {"broker": "富邦-台北", "net": 20, "pct": 2.22}, {"broker": "元大-汐止", "net": 18, "pct": 2.0}, {"broker": "台灣企銀-嘉義", "net": 10, "pct": 1.11}], "driver": "CIS 光學影像感測與無人機紅外線 · 放量 4.72 倍漲 8.26%", "reason": "菱光受惠非中供應鏈安控與無人機紅外線感測驗證進展，放量 900 張（量比 4.72 倍）收漲 8.26% 至 32.75 元，外資買超 +117 張（大摩、高盛進駐），凱基-台北介入 3.33%。", "news": "聯合報／盤後強勢股：光學感測與非中供應鏈題材帶動，菱光勁揚逾 8%", "peers": "虹光(2380)"}, {"rank": 53, "code": "2380", "name": "虹光", "market": "上市", "theme": "pcb_other", "close": "11.15", "changePct": "+9.85%", "volume": "381 張", "tradeValue": "0.04 億", "volRatio": "9.61x", "marketCap": "7 億", "weekPct": "+7.21%", "d10": "+3.72%", "d20": "+2.76%", "breakType": "鎖漲停 · 首日轉強（5日 +7.21%）", "locked": true, "bidLockLots": 154, "consecLU": 1, "foreignLots": 4, "trustLots": 0, "dealerLots": 1, "instTotalLots": 5, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "normal", "dfLabel": "籌碼分散", "dfNetLots": 0, "dfVolPct": 0.0, "mainConcPct": -10.24, "dfSummary": "買超前 15 大未見本土指標隔日沖大戶明顯集中；尾盤漲停鎖死（委買排隊 154 張）。", "topBuyers": [{"broker": "永豐金-羅東", "net": 58, "pct": 15.22, "isDF": false, "isFS": false}, {"broker": "元大-敦化", "net": 38, "pct": 9.97, "isDF": false, "isFS": false}, {"broker": "光和-溪湖", "net": 24, "pct": 6.3, "isDF": false, "isFS": false}, {"broker": "新百王", "net": 22, "pct": 5.77, "isDF": false, "isFS": false}, {"broker": "(牛牛牛)亞-鑫豐", "net": 12, "pct": 3.15, "isDF": false, "isFS": false}], "topSellers": [{"broker": "富邦-桃園", "net": 93, "pct": 24.41}, {"broker": "永豐金-新竹", "net": 35, "pct": 9.19}, {"broker": "富邦-陽明", "net": 31, "pct": 8.14}, {"broker": "統一-嘉義", "net": 27, "pct": 7.09}, {"broker": "兆豐-新莊", "net": 15, "pct": 3.94}], "driver": "影像掃描與事務機 · 放量 9.61 倍鎖停 · 零隔日沖", "reason": "虹光放量 381 張（量比 9.61 倍）鎖 11.15 元漲停（委買 154 張），永豐金-羅東、元大-敦化進駐，傳統隔日沖 0.0%，惟總成交金額不及千萬，屬小型低價輪動股。", "news": "2026/12/24 盤後強勢股清單；低價影像設備股放量鎖停", "peers": "菱光(8249)"}, {"rank": 54, "code": "1604", "name": "聲寶", "market": "上市", "theme": "pcb_other", "close": "23", "changePct": "+9.79%", "volume": "250 張", "tradeValue": "0.06 億", "volRatio": "1.66x", "marketCap": "86 億", "weekPct": "+11.65%", "d10": "+9.79%", "d20": "+7.73%", "breakType": "突破延伸（5日 +11.65%）", "locked": false, "bidLockLots": 0, "consecLU": 1, "foreignLots": -5, "trustLots": 0, "dealerLots": -7, "instTotalLots": -12, "dayTradePct": "0.0%", "dayTradeLots": 0, "dfLevel": "healthy", "dfLabel": "法人／主力集中", "dfNetLots": 2, "dfVolPct": 0.8, "mainConcPct": 38.0, "dfSummary": "知名隔日沖分點合計買超 2 張（佔成交 0.8%）：元大-土城永寧(+2張/0.8%、只買不賣)；主力買賣超淨集中度 +38.0%，籌碼結構相對穩定。", "topBuyers": [{"broker": "元大-中山北路", "net": 100, "pct": 40.0, "isDF": false, "isFS": false}, {"broker": "元大-鹿港", "net": 80, "pct": 32.0, "isDF": false, "isFS": false}, {"broker": "元大-和平", "net": 20, "pct": 8.0, "isDF": false, "isFS": false}, {"broker": "玉山-台南", "net": 8, "pct": 3.2, "isDF": false, "isFS": false}, {"broker": "摩根大通", "net": 5, "pct": 2.0, "isDF": false, "isFS": true}], "topSellers": [{"broker": "合庫-高雄", "net": 20, "pct": 8.0}, {"broker": "元大-桃興", "net": 12, "pct": 4.8}, {"broker": "永豐金證券", "net": 11, "pct": 4.4}, {"broker": "統一-台南", "net": 10, "pct": 4.0}, {"broker": "統一-基隆", "net": 10, "pct": 4.0}], "driver": "內需家電防禦股 · 成交 250 張、元大-中山北路佔 40%", "reason": "聲寶收漲 9.79% 至 23.0 元（尾盤未鎖死），全場僅成交 250 張，元大-中山北路(+100)與元大-鹿港(+80)包辦逾七成買盤，流動性偏低。", "news": "2026/12/24 盤後強勢股清單；傳統內需股零星補漲", "peers": "正新(2105)"}];
+const ALL=[{"idx": 1, "code": "6108", "name": "競國", "market": "上市", "theme": "PCB / 傳產與其他電子", "close": "48.95", "changePct": "+10.00%", "volume": "5,706", "volRatio": "1.30x", "weekPct": "—", "d10": "—", "d20": "+48.78%", "instTotal": "+1,033", "dtPct": "0.0%", "dfPct": "1.4%", "dfLevel": "foreign_short", "dfShort": "外資短線", "n_close": 48.95, "n_chg": 10.0, "n_vol": 5706, "n_vr": 1.3, "n_d5": null, "n_d10": null, "n_d20": 48.78, "n_inst": 1033, "n_dt": 0.0, "n_df": 1.38}, {"idx": 2, "code": "1784", "name": "訊聯", "market": "上櫃", "theme": "生技醫療 / 防疫概念", "close": "54.5", "changePct": "+9.99%", "volume": "539", "volRatio": "4.58x", "weekPct": "+22.47%", "d10": "+18.35%", "d20": "+30.54%", "instTotal": "-5", "dtPct": "0.0%", "dfPct": "11.7%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 54.5, "n_chg": 9.99, "n_vol": 539, "n_vr": 4.58, "n_d5": 22.47, "n_d10": 18.35, "n_d20": 30.54, "n_inst": -5, "n_dt": 0.0, "n_df": 11.69}, {"idx": 3, "code": "6785", "name": "昱展新藥", "market": "上櫃", "theme": "生技醫療 / 防疫概念", "close": "83.7", "changePct": "+9.99%", "volume": "273", "volRatio": "5.74x", "weekPct": "+2.07%", "d10": "+9.13%", "d20": "+27.59%", "instTotal": "+6", "dtPct": "0.0%", "dfPct": "4.8%", "dfLevel": "medium", "dfShort": "中隔日沖", "n_close": 83.7, "n_chg": 9.99, "n_vol": 273, "n_vr": 5.74, "n_d5": 2.07, "n_d10": 9.13, "n_d20": 27.59, "n_inst": 6, "n_dt": 0.0, "n_df": 4.76}, {"idx": 4, "code": "9103", "name": "美德醫療-DR", "market": "上市", "theme": "生技醫療 / 防疫概念", "close": "5.29", "changePct": "+9.98%", "volume": "4,244", "volRatio": "7.55x", "weekPct": "+12.79%", "d10": "+7.09%", "d20": "+15.50%", "instTotal": "-195", "dtPct": "0.0%", "dfPct": "0.0%", "dfLevel": "healthy", "dfShort": "主力集中", "n_close": 5.29, "n_chg": 9.98, "n_vol": 4244, "n_vr": 7.55, "n_d5": 12.79, "n_d10": 7.09, "n_d20": 15.5, "n_inst": -195, "n_dt": 0.0, "n_df": 0.0}, {"idx": 5, "code": "3379", "name": "彬台", "market": "上櫃", "theme": "機器人 / 工具機 / 自動化", "close": "31.95", "changePct": "+9.98%", "volume": "1,555", "volRatio": "0.75x", "weekPct": "-0.62%", "d10": "-5.47%", "d20": "+34.81%", "instTotal": "+222", "dtPct": "0.0%", "dfPct": "9.8%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 31.95, "n_chg": 9.98, "n_vol": 1555, "n_vr": 0.75, "n_d5": -0.62, "n_d10": -5.47, "n_d20": 34.81, "n_inst": 222, "n_dt": 0.0, "n_df": 9.77}, {"idx": 6, "code": "6865", "name": "偉康科技", "market": "上櫃", "theme": "資安 / 軟體 / 系統整合", "close": "72.7", "changePct": "+9.98%", "volume": "853", "volRatio": "1.35x", "weekPct": "+53.38%", "d10": "+60.13%", "d20": "+168.27%", "instTotal": "-7", "dtPct": "0.0%", "dfPct": "23.2%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 72.7, "n_chg": 9.98, "n_vol": 853, "n_vr": 1.35, "n_d5": 53.38, "n_d10": 60.13, "n_d20": 168.27, "n_inst": -7, "n_dt": 0.0, "n_df": 23.21}, {"idx": 7, "code": "6142", "name": "友勁", "market": "上市", "theme": "網通 / 光通訊", "close": "8.93", "changePct": "+9.98%", "volume": "825", "volRatio": "0.80x", "weekPct": "-2.93%", "d10": "+21.66%", "d20": "+25.42%", "instTotal": "+323", "dtPct": "0.0%", "dfPct": "26.1%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 8.93, "n_chg": 9.98, "n_vol": 825, "n_vr": 0.8, "n_d5": -2.93, "n_d10": 21.66, "n_d20": 25.42, "n_inst": 323, "n_dt": 0.0, "n_df": 26.06}, {"idx": 8, "code": "6733", "name": "博晟生醫", "market": "上櫃", "theme": "生技醫療 / 防疫概念", "close": "24.25", "changePct": "+9.98%", "volume": "211", "volRatio": "3.65x", "weekPct": "+22.17%", "d10": "+20.65%", "d20": "+28.99%", "instTotal": "0", "dtPct": "0.0%", "dfPct": "63.5%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 24.25, "n_chg": 9.98, "n_vol": 211, "n_vr": 3.65, "n_d5": 22.17, "n_d10": 20.65, "n_d20": 28.99, "n_inst": 0, "n_dt": 0.0, "n_df": 63.51}, {"idx": 9, "code": "4174", "name": "浩鼎", "market": "上櫃", "theme": "生技醫療 / 防疫概念", "close": "160", "changePct": "+9.97%", "volume": "5,781", "volRatio": "5.23x", "weekPct": "+44.14%", "d10": "+60.64%", "d20": "+168.46%", "instTotal": "-94", "dtPct": "0.0%", "dfPct": "5.5%", "dfLevel": "medium", "dfShort": "中隔日沖", "n_close": 160.0, "n_chg": 9.97, "n_vol": 5781, "n_vr": 5.23, "n_d5": 44.14, "n_d10": 60.64, "n_d20": 168.46, "n_inst": -94, "n_dt": 0.0, "n_df": 5.5}, {"idx": 10, "code": "6588", "name": "東典光電", "market": "上櫃", "theme": "網通 / 光通訊", "close": "99.4", "changePct": "+9.96%", "volume": "10,582", "volRatio": "4.55x", "weekPct": "+36.54%", "d10": "+24.72%", "d20": "+62.42%", "instTotal": "-438", "dtPct": "0.0%", "dfPct": "4.2%", "dfLevel": "medium", "dfShort": "中隔日沖", "n_close": 99.4, "n_chg": 9.96, "n_vol": 10582, "n_vr": 4.55, "n_d5": 36.54, "n_d10": 24.72, "n_d20": 62.42, "n_inst": -438, "n_dt": 0.0, "n_df": 4.25}, {"idx": 11, "code": "1325", "name": "恆大", "market": "上市", "theme": "生技醫療 / 防疫概念", "close": "28.15", "changePct": "+9.96%", "volume": "1,937", "volRatio": "8.49x", "weekPct": "+19.28%", "d10": "+11.71%", "d20": "+20.56%", "instTotal": "-192", "dtPct": "0.0%", "dfPct": "0.5%", "dfLevel": "healthy", "dfShort": "主力集中", "n_close": 28.15, "n_chg": 9.96, "n_vol": 1937, "n_vr": 8.49, "n_d5": 19.28, "n_d10": 11.71, "n_d20": 20.56, "n_inst": -192, "n_dt": 0.0, "n_df": 0.52}, {"idx": 12, "code": "6708", "name": "天擎", "market": "上櫃", "theme": "AI 散熱 / 伺服器 / 半導體與通路", "close": "55.2", "changePct": "+9.96%", "volume": "294", "volRatio": "0.40x", "weekPct": "-9.51%", "d10": "+6.56%", "d20": "-23.12%", "instTotal": "-1", "dtPct": "0.0%", "dfPct": "3.1%", "dfLevel": "medium", "dfShort": "中隔日沖", "n_close": 55.2, "n_chg": 9.96, "n_vol": 294, "n_vr": 0.4, "n_d5": -9.51, "n_d10": 6.56, "n_d20": -23.12, "n_inst": -1, "n_dt": 0.0, "n_df": 3.06}, {"idx": 13, "code": "6541", "name": "泰福-KY", "market": "上市", "theme": "生技醫療 / 防疫概念", "close": "30.35", "changePct": "+9.96%", "volume": "278", "volRatio": "0.86x", "weekPct": "+24.90%", "d10": "+25.41%", "d20": "+31.96%", "instTotal": "-116", "dtPct": "0.0%", "dfPct": "1.1%", "dfLevel": "healthy", "dfShort": "主力集中", "n_close": 30.35, "n_chg": 9.96, "n_vol": 278, "n_vr": 0.86, "n_d5": 24.9, "n_d10": 25.41, "n_d20": 31.96, "n_inst": -116, "n_dt": 0.0, "n_df": 1.08}, {"idx": 14, "code": "3564", "name": "其陽", "market": "上櫃", "theme": "AI 散熱 / 伺服器 / 半導體與通路", "close": "71.8", "changePct": "+9.95%", "volume": "1,983", "volRatio": "1.62x", "weekPct": "+7.49%", "d10": "+31.26%", "d20": "+66.01%", "instTotal": "-25", "dtPct": "0.0%", "dfPct": "4.0%", "dfLevel": "medium", "dfShort": "中隔日沖", "n_close": 71.8, "n_chg": 9.95, "n_vol": 1983, "n_vr": 1.62, "n_d5": 7.49, "n_d10": 31.26, "n_d20": 66.01, "n_inst": -25, "n_dt": 0.0, "n_df": 4.03}, {"idx": 15, "code": "3664", "name": "安瑞-KY", "market": "上櫃", "theme": "資安 / 軟體 / 系統整合", "close": "8.51", "changePct": "+9.95%", "volume": "625", "volRatio": "6.38x", "weekPct": "+46.22%", "d10": "+18.36%", "d20": "+8.41%", "instTotal": "0", "dtPct": "0.0%", "dfPct": "4.5%", "dfLevel": "medium", "dfShort": "中隔日沖", "n_close": 8.51, "n_chg": 9.95, "n_vol": 625, "n_vr": 6.38, "n_d5": 46.22, "n_d10": 18.36, "n_d20": 8.41, "n_inst": 0, "n_dt": 0.0, "n_df": 4.48}, {"idx": 16, "code": "5212", "name": "凌網", "market": "上櫃", "theme": "資安 / 軟體 / 系統整合", "close": "85.1", "changePct": "+9.95%", "volume": "349", "volRatio": "0.23x", "weekPct": "+48.78%", "d10": "+73.85%", "d20": "+80.87%", "instTotal": "-4", "dtPct": "0.0%", "dfPct": "31.5%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 85.1, "n_chg": 9.95, "n_vol": 349, "n_vr": 0.23, "n_d5": 48.78, "n_d10": 73.85, "n_d20": 80.87, "n_inst": -4, "n_dt": 0.0, "n_df": 31.52}, {"idx": 17, "code": "3017", "name": "奇鋐", "market": "上市", "theme": "AI 散熱 / 伺服器 / 半導體與通路", "close": "2,325", "changePct": "+9.93%", "volume": "3,234", "volRatio": "1.02x", "weekPct": "-9.88%", "d10": "-8.28%", "d20": "-16.82%", "instTotal": "+609", "dtPct": "0.0%", "dfPct": "1.9%", "dfLevel": "healthy", "dfShort": "主力集中", "n_close": 2325.0, "n_chg": 9.93, "n_vol": 3234, "n_vr": 1.02, "n_d5": -9.88, "n_d10": -8.28, "n_d20": -16.82, "n_inst": 609, "n_dt": 0.0, "n_df": 1.92}, {"idx": 18, "code": "3653", "name": "健策", "market": "上市", "theme": "AI 散熱 / 伺服器 / 半導體與通路", "close": "4,925", "changePct": "+9.93%", "volume": "847", "volRatio": "0.54x", "weekPct": "-10.54%", "d10": "-3.43%", "d20": "+7.42%", "instTotal": "+26", "dtPct": "0.0%", "dfPct": "3.9%", "dfLevel": "foreign_short", "dfShort": "外資短線", "n_close": 4925.0, "n_chg": 9.93, "n_vol": 847, "n_vr": 0.54, "n_d5": -10.54, "n_d10": -3.43, "n_d20": 7.42, "n_inst": 26, "n_dt": 0.0, "n_df": 3.9}, {"idx": 19, "code": "4590", "name": "富田-創", "market": "上市", "theme": "機器人 / 工具機 / 自動化", "close": "78.6", "changePct": "+9.93%", "volume": "742", "volRatio": "2.09x", "weekPct": "+16.79%", "d10": "+14.58%", "d20": "+26.16%", "instTotal": "+26", "dtPct": "0.0%", "dfPct": "0.0%", "dfLevel": "healthy", "dfShort": "主力集中", "n_close": 78.6, "n_chg": 9.93, "n_vol": 742, "n_vr": 2.09, "n_d5": 16.79, "n_d10": 14.58, "n_d20": 26.16, "n_inst": 26, "n_dt": 0.0, "n_df": 0.0}, {"idx": 20, "code": "6922", "name": "宸曜", "market": "上櫃", "theme": "AI 散熱 / 伺服器 / 半導體與通路", "close": "266", "changePct": "+9.92%", "volume": "2,175", "volRatio": "3.52x", "weekPct": "+13.68%", "d10": "+18.49%", "d20": "+45.36%", "instTotal": "+206", "dtPct": "0.0%", "dfPct": "0.0%", "dfLevel": "normal", "dfShort": "一般", "n_close": 266.0, "n_chg": 9.92, "n_vol": 2175, "n_vr": 3.52, "n_d5": 13.68, "n_d10": 18.49, "n_d20": 45.36, "n_inst": 206, "n_dt": 0.0, "n_df": 0.0}, {"idx": 21, "code": "6838", "name": "台新藥", "market": "上市", "theme": "生技醫療 / 防疫概念", "close": "21.05", "changePct": "+9.92%", "volume": "969", "volRatio": "2.83x", "weekPct": "+27.58%", "d10": "+16.94%", "d20": "+10.79%", "instTotal": "-44", "dtPct": "0.0%", "dfPct": "8.5%", "dfLevel": "medium", "dfShort": "中隔日沖", "n_close": 21.05, "n_chg": 9.92, "n_vol": 969, "n_vr": 2.83, "n_d5": 27.58, "n_d10": 16.94, "n_d20": 10.79, "n_inst": -44, "n_dt": 0.0, "n_df": 8.46}, {"idx": 22, "code": "2359", "name": "所羅門", "market": "上市", "theme": "機器人 / 工具機 / 自動化", "close": "122", "changePct": "+9.91%", "volume": "16,420", "volRatio": "0.79x", "weekPct": "+15.64%", "d10": "+22.00%", "d20": "+59.48%", "instTotal": "+1,180", "dtPct": "0.0%", "dfPct": "6.5%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 122.0, "n_chg": 9.91, "n_vol": 16420, "n_vr": 0.79, "n_d5": 15.64, "n_d10": 22.0, "n_d20": 59.48, "n_inst": 1180, "n_dt": 0.0, "n_df": 6.55}, {"idx": 23, "code": "4510", "name": "高鋒", "market": "上櫃", "theme": "機器人 / 工具機 / 自動化", "close": "41.05", "changePct": "+9.91%", "volume": "3,427", "volRatio": "0.83x", "weekPct": "+6.07%", "d10": "+14.35%", "d20": "+43.28%", "instTotal": "+106", "dtPct": "0.0%", "dfPct": "3.5%", "dfLevel": "healthy", "dfShort": "主力集中", "n_close": 41.05, "n_chg": 9.91, "n_vol": 3427, "n_vr": 0.83, "n_d5": 6.07, "n_d10": 14.35, "n_d20": 43.28, "n_inst": 106, "n_dt": 0.0, "n_df": 3.53}, {"idx": 24, "code": "1536", "name": "和大", "market": "上市", "theme": "機器人 / 工具機 / 自動化", "close": "42.15", "changePct": "+9.91%", "volume": "1,606", "volRatio": "0.58x", "weekPct": "+11.66%", "d10": "+15.48%", "d20": "+34.45%", "instTotal": "+11", "dtPct": "0.0%", "dfPct": "3.2%", "dfLevel": "medium", "dfShort": "中隔日沖", "n_close": 42.15, "n_chg": 9.91, "n_vol": 1606, "n_vr": 0.58, "n_d5": 11.66, "n_d10": 15.48, "n_d20": 34.45, "n_inst": 11, "n_dt": 0.0, "n_df": 3.18}, {"idx": 25, "code": "9919", "name": "康那香", "market": "上市", "theme": "生技醫療 / 防疫概念", "close": "12.2", "changePct": "+9.91%", "volume": "1,567", "volRatio": "7.11x", "weekPct": "+13.49%", "d10": "+6.55%", "d20": "+10.91%", "instTotal": "+255", "dtPct": "0.0%", "dfPct": "1.5%", "dfLevel": "foreign_short", "dfShort": "外資短線", "n_close": 12.2, "n_chg": 9.91, "n_vol": 1567, "n_vr": 7.11, "n_d5": 13.49, "n_d10": 6.55, "n_d20": 10.91, "n_inst": 255, "n_dt": 0.0, "n_df": 1.53}, {"idx": 26, "code": "6884", "name": "海柏特", "market": "上櫃", "theme": "資安 / 軟體 / 系統整合", "close": "38.3", "changePct": "+9.90%", "volume": "609", "volRatio": "8.48x", "weekPct": "+19.69%", "d10": "+24.96%", "d20": "+21.97%", "instTotal": "+12", "dtPct": "0.0%", "dfPct": "10.8%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 38.3, "n_chg": 9.9, "n_vol": 609, "n_vr": 8.48, "n_d5": 19.69, "n_d10": 24.96, "n_d20": 21.97, "n_inst": 12, "n_dt": 0.0, "n_df": 10.84}, {"idx": 27, "code": "5484", "name": "慧友", "market": "上市", "theme": "機器人 / 工具機 / 自動化", "close": "27.75", "changePct": "+9.90%", "volume": "392", "volRatio": "1.68x", "weekPct": "+14.20%", "d10": "+9.68%", "d20": "+12.58%", "instTotal": "+78", "dtPct": "0.0%", "dfPct": "15.3%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 27.75, "n_chg": 9.9, "n_vol": 392, "n_vr": 1.68, "n_d5": 14.2, "n_d10": 9.68, "n_d20": 12.58, "n_inst": 78, "n_dt": 0.0, "n_df": 15.31}, {"idx": 28, "code": "4160", "name": "訊聯基因", "market": "上櫃", "theme": "生技醫療 / 防疫概念", "close": "37.75", "changePct": "+9.90%", "volume": "389", "volRatio": "11.37x", "weekPct": "+25.00%", "d10": "+18.71%", "d20": "+12.69%", "instTotal": "+27", "dtPct": "0.0%", "dfPct": "7.5%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 37.75, "n_chg": 9.9, "n_vol": 389, "n_vr": 11.37, "n_d5": 25.0, "n_d10": 18.71, "n_d20": 12.69, "n_inst": 27, "n_dt": 0.0, "n_df": 7.46}, {"idx": 29, "code": "8431", "name": "匯鑽科", "market": "上櫃", "theme": "AI 散熱 / 伺服器 / 半導體與通路", "close": "43.9", "changePct": "+9.89%", "volume": "439", "volRatio": "1.00x", "weekPct": "+7.07%", "d10": "+5.28%", "d20": "+17.54%", "instTotal": "+38", "dtPct": "0.0%", "dfPct": "28.0%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 43.9, "n_chg": 9.89, "n_vol": 439, "n_vr": 1.0, "n_d5": 7.07, "n_d10": 5.28, "n_d20": 17.54, "n_inst": 38, "n_dt": 0.0, "n_df": 28.02}, {"idx": 30, "code": "4534", "name": "慶騰", "market": "上櫃", "theme": "機器人 / 工具機 / 自動化", "close": "31.7", "changePct": "+9.88%", "volume": "2,323", "volRatio": "1.78x", "weekPct": "+29.39%", "d10": "+21.46%", "d20": "+46.76%", "instTotal": "-398", "dtPct": "0.0%", "dfPct": "0.9%", "dfLevel": "normal", "dfShort": "一般", "n_close": 31.7, "n_chg": 9.88, "n_vol": 2323, "n_vr": 1.78, "n_d5": 29.39, "n_d10": 21.46, "n_d20": 46.76, "n_inst": -398, "n_dt": 0.0, "n_df": 0.86}, {"idx": 31, "code": "6763", "name": "綠界科技*", "market": "上櫃", "theme": "資安 / 軟體 / 系統整合", "close": "37.85", "changePct": "+9.87%", "volume": "788", "volRatio": "1.89x", "weekPct": "+14.87%", "d10": "+19.97%", "d20": "+20.54%", "instTotal": "-38", "dtPct": "0.0%", "dfPct": "10.3%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 37.85, "n_chg": 9.87, "n_vol": 788, "n_vr": 1.89, "n_d5": 14.87, "n_d10": 19.97, "n_d20": 20.54, "n_inst": -38, "n_dt": 0.0, "n_df": 10.28}, {"idx": 32, "code": "6470", "name": "宇智", "market": "上櫃", "theme": "網通 / 光通訊", "close": "53.5", "changePct": "+9.86%", "volume": "993", "volRatio": "9.26x", "weekPct": "+23.27%", "d10": "+21.04%", "d20": "+30.49%", "instTotal": "+19", "dtPct": "0.0%", "dfPct": "3.4%", "dfLevel": "healthy", "dfShort": "主力集中", "n_close": 53.5, "n_chg": 9.86, "n_vol": 993, "n_vr": 9.26, "n_d5": 23.27, "n_d10": 21.04, "n_d20": 30.49, "n_inst": 19, "n_dt": 0.0, "n_df": 3.42}, {"idx": 33, "code": "2380", "name": "虹光", "market": "上市", "theme": "PCB / 傳產與其他電子", "close": "11.15", "changePct": "+9.85%", "volume": "381", "volRatio": "9.61x", "weekPct": "+7.21%", "d10": "+3.72%", "d20": "+2.76%", "instTotal": "+5", "dtPct": "0.0%", "dfPct": "0.0%", "dfLevel": "normal", "dfShort": "一般", "n_close": 11.15, "n_chg": 9.85, "n_vol": 381, "n_vr": 9.61, "n_d5": 7.21, "n_d10": 3.72, "n_d20": 2.76, "n_inst": 5, "n_dt": 0.0, "n_df": 0.0}, {"idx": 34, "code": "2365", "name": "昆盈", "market": "上市", "theme": "機器人 / 工具機 / 自動化", "close": "25.7", "changePct": "+9.83%", "volume": "5,904", "volRatio": "1.36x", "weekPct": "+11.26%", "d10": "+16.55%", "d20": "+29.47%", "instTotal": "-86", "dtPct": "0.0%", "dfPct": "6.7%", "dfLevel": "medium", "dfShort": "中隔日沖", "n_close": 25.7, "n_chg": 9.83, "n_vol": 5904, "n_vr": 1.36, "n_d5": 11.26, "n_d10": 16.55, "n_d20": 29.47, "n_inst": -86, "n_dt": 0.0, "n_df": 6.72}, {"idx": 35, "code": "2316", "name": "楠梓電", "market": "上市", "theme": "PCB / 傳產與其他電子", "close": "157", "changePct": "+9.79%", "volume": "7,824", "volRatio": "0.94x", "weekPct": "+23.62%", "d10": "+16.30%", "d20": "+40.81%", "instTotal": "-363", "dtPct": "0.0%", "dfPct": "13.5%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 157.0, "n_chg": 9.79, "n_vol": 7824, "n_vr": 0.94, "n_d5": 23.62, "n_d10": 16.3, "n_d20": 40.81, "n_inst": -363, "n_dt": 0.0, "n_df": 13.51}, {"idx": 36, "code": "1604", "name": "聲寶", "market": "上市", "theme": "PCB / 傳產與其他電子", "close": "23", "changePct": "+9.79%", "volume": "250", "volRatio": "1.66x", "weekPct": "+11.65%", "d10": "+9.79%", "d20": "+7.73%", "instTotal": "-12", "dtPct": "0.0%", "dfPct": "0.8%", "dfLevel": "healthy", "dfShort": "主力集中", "n_close": 23.0, "n_chg": 9.79, "n_vol": 250, "n_vr": 1.66, "n_d5": 11.65, "n_d10": 9.79, "n_d20": 7.73, "n_inst": -12, "n_dt": 0.0, "n_df": 0.8}, {"idx": 37, "code": "7823", "name": "奧義賽博-KY創", "market": "上市", "theme": "資安 / 軟體 / 系統整合", "close": "146", "changePct": "+9.77%", "volume": "379", "volRatio": "0.52x", "weekPct": "+56.82%", "d10": "+83.19%", "d20": "+129.92%", "instTotal": "0", "dtPct": "0.0%", "dfPct": "0.0%", "dfLevel": "healthy", "dfShort": "主力集中", "n_close": 146.0, "n_chg": 9.77, "n_vol": 379, "n_vr": 0.52, "n_d5": 56.82, "n_d10": 83.19, "n_d20": 129.92, "n_inst": 0, "n_dt": 0.0, "n_df": 0.0}, {"idx": 38, "code": "4198", "name": "欣大健康", "market": "上櫃", "theme": "生技醫療 / 防疫概念", "close": "118", "changePct": "+9.77%", "volume": "303", "volRatio": "0.76x", "weekPct": "+54.05%", "d10": "+102.75%", "d20": "+151.06%", "instTotal": "-5", "dtPct": "0.0%", "dfPct": "23.1%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 118.0, "n_chg": 9.77, "n_vol": 303, "n_vr": 0.76, "n_d5": 54.05, "n_d10": 102.75, "n_d20": 151.06, "n_inst": -5, "n_dt": 0.0, "n_df": 23.1}, {"idx": 39, "code": "6907", "name": "雅特力-KY", "market": "上櫃", "theme": "機器人 / 工具機 / 自動化", "close": "129.5", "changePct": "+9.75%", "volume": "1,823", "volRatio": "0.88x", "weekPct": "+21.60%", "d10": "+18.81%", "d20": "+32.14%", "instTotal": "-48", "dtPct": "0.0%", "dfPct": "4.1%", "dfLevel": "medium", "dfShort": "中隔日沖", "n_close": 129.5, "n_chg": 9.75, "n_vol": 1823, "n_vr": 0.88, "n_d5": 21.6, "n_d10": 18.81, "n_d20": 32.14, "n_inst": -48, "n_dt": 0.0, "n_df": 4.11}, {"idx": 40, "code": "4745", "name": "合富-KY", "market": "上櫃", "theme": "生技醫療 / 防疫概念", "close": "10.95", "changePct": "+9.72%", "volume": "206", "volRatio": "7.80x", "weekPct": "+9.94%", "d10": "+7.88%", "d20": "+17.36%", "instTotal": "+25", "dtPct": "0.0%", "dfPct": "5.8%", "dfLevel": "medium", "dfShort": "中隔日沖", "n_close": 10.95, "n_chg": 9.72, "n_vol": 206, "n_vr": 7.8, "n_d5": 9.94, "n_d10": 7.88, "n_d20": 17.36, "n_inst": 25, "n_dt": 0.0, "n_df": 5.83}, {"idx": 41, "code": "3158", "name": "嘉實", "market": "上櫃", "theme": "資安 / 軟體 / 系統整合", "close": "101", "changePct": "+9.66%", "volume": "314", "volRatio": "7.30x", "weekPct": "+13.23%", "d10": "+20.10%", "d20": "+23.62%", "instTotal": "+16", "dtPct": "0.0%", "dfPct": "0.0%", "dfLevel": "normal", "dfShort": "一般", "n_close": 101.0, "n_chg": 9.66, "n_vol": 314, "n_vr": 7.3, "n_d5": 13.23, "n_d10": 20.1, "n_d20": 23.62, "n_inst": 16, "n_dt": 0.0, "n_df": 0.0}, {"idx": 42, "code": "5353", "name": "台林", "market": "上櫃", "theme": "網通 / 光通訊", "close": "34.8", "changePct": "+9.61%", "volume": "5,789", "volRatio": "10.13x", "weekPct": "+36.47%", "d10": "+32.57%", "d20": "+45.00%", "instTotal": "+83", "dtPct": "0.0%", "dfPct": "0.0%", "dfLevel": "normal", "dfShort": "一般", "n_close": 34.8, "n_chg": 9.61, "n_vol": 5789, "n_vr": 10.13, "n_d5": 36.47, "n_d10": 32.57, "n_d20": 45.0, "n_inst": 83, "n_dt": 0.0, "n_df": 0.0}, {"idx": 43, "code": "7848", "name": "騏億鑫", "market": "上櫃", "theme": "AI 散熱 / 伺服器 / 半導體與通路", "close": "250", "changePct": "+9.17%", "volume": "236", "volRatio": "1.50x", "weekPct": "+17.92%", "d10": "+19.05%", "d20": "+13.90%", "instTotal": "+21", "dtPct": "0.0%", "dfPct": "7.6%", "dfLevel": "high", "dfShort": "高隔日沖", "n_close": 250.0, "n_chg": 9.17, "n_vol": 236, "n_vr": 1.5, "n_d5": 17.92, "n_d10": 19.05, "n_d20": 13.9, "n_inst": 21, "n_dt": 0.0, "n_df": 7.63}, {"idx": 44, "code": "1760", "name": "寶齡富錦", "market": "上市", "theme": "生技醫療 / 防疫概念", "close": "53.1", "changePct": "+8.81%", "volume": "837", "volRatio": "6.71x", "weekPct": "+10.97%", "d10": "+1.53%", "d20": "+31.11%", "instTotal": "+23", "dtPct": "0.0%", "dfPct": "0.8%", "dfLevel": "normal", "dfShort": "一般", "n_close": 53.1, "n_chg": 8.81, "n_vol": 837, "n_vr": 6.71, "n_d5": 10.97, "n_d10": 1.53, "n_d20": 31.11, "n_inst": 23, "n_dt": 0.0, "n_df": 0.84}, {"idx": 45, "code": "6669", "name": "緯穎", "market": "上市", "theme": "AI 散熱 / 伺服器 / 半導體與通路", "close": "1,675", "changePct": "+8.41%", "volume": "7,035", "volRatio": "0.87x", "weekPct": "+7.03%", "d10": "+13.18%", "d20": "+6.69%", "instTotal": "+2,110", "dtPct": "0.0%", "dfPct": "0.0%", "dfLevel": "healthy", "dfShort": "主力集中", "n_close": 1675.0, "n_chg": 8.41, "n_vol": 7035, "n_vr": 0.87, "n_d5": 7.03, "n_d10": 13.18, "n_d20": 6.69, "n_inst": 2110, "n_dt": 0.0, "n_df": 0.0}, {"idx": 46, "code": "3036", "name": "文曄", "market": "上市", "theme": "AI 散熱 / 伺服器 / 半導體與通路", "close": "214.5", "changePct": "+8.33%", "volume": "20,890", "volRatio": "0.76x", "weekPct": "+15.32%", "d10": "+28.06%", "d20": "+27.30%", "instTotal": "+5,649", "dtPct": "0.0%", "dfPct": "0.0%", "dfLevel": "healthy", "dfShort": "主力集中", "n_close": 214.5, "n_chg": 8.33, "n_vol": 20890, "n_vr": 0.76, "n_d5": 15.32, "n_d10": 28.06, "n_d20": 27.3, "n_inst": 5649, "n_dt": 0.0, "n_df": 0.0}, {"idx": 47, "code": "1732", "name": "毛寶", "market": "上市", "theme": "生技醫療 / 防疫概念", "close": "24.9", "changePct": "+8.26%", "volume": "986", "volRatio": "11.44x", "weekPct": "+12.67%", "d10": "+9.21%", "d20": "+8.73%", "instTotal": "-180", "dtPct": "0.0%", "dfPct": "0.0%", "dfLevel": "normal", "dfShort": "一般", "n_close": 24.9, "n_chg": 8.26, "n_vol": 986, "n_vr": 11.44, "n_d5": 12.67, "n_d10": 9.21, "n_d20": 8.73, "n_inst": -180, "n_dt": 0.0, "n_df": 0.0}, {"idx": 48, "code": "8249", "name": "菱光", "market": "上市", "theme": "PCB / 傳產與其他電子", "close": "32.75", "changePct": "+8.26%", "volume": "900", "volRatio": "4.72x", "weekPct": "+11.21%", "d10": "+6.68%", "d20": "+13.52%", "instTotal": "+112", "dtPct": "0.0%", "dfPct": "3.3%", "dfLevel": "foreign_short", "dfShort": "外資短線", "n_close": 32.75, "n_chg": 8.26, "n_vol": 900, "n_vr": 4.72, "n_d5": 11.21, "n_d10": 6.68, "n_d20": 13.52, "n_inst": 112, "n_dt": 0.0, "n_df": 3.33}, {"idx": 49, "code": "3702", "name": "大聯大", "market": "上市", "theme": "AI 散熱 / 伺服器 / 半導體與通路", "close": "94.7", "changePct": "+8.23%", "volume": "44,763", "volRatio": "1.37x", "weekPct": "+11.81%", "d10": "+16.63%", "d20": "+20.95%", "instTotal": "+7,636", "dtPct": "0.0%", "dfPct": "0.0%", "dfLevel": "healthy", "dfShort": "主力集中", "n_close": 94.7, "n_chg": 8.23, "n_vol": 44763, "n_vr": 1.37, "n_d5": 11.81, "n_d10": 16.63, "n_d20": 20.95, "n_inst": 7636, "n_dt": 0.0, "n_df": 0.0}, {"idx": 50, "code": "4178", "name": "永笙-KY", "market": "上市", "theme": "生技醫療 / 防疫概念", "close": "16.6", "changePct": "+8.14%", "volume": "1,190", "volRatio": "5.58x", "weekPct": "+19.00%", "d10": "+32.27%", "d20": "+36.07%", "instTotal": "-279", "dtPct": "0.0%", "dfPct": "0.5%", "dfLevel": "normal", "dfShort": "一般", "n_close": 16.6, "n_chg": 8.14, "n_vol": 1190, "n_vr": 5.58, "n_d5": 19.0, "n_d10": 32.27, "n_d20": 36.07, "n_inst": -279, "n_dt": 0.0, "n_df": 0.5}, {"idx": 51, "code": "2105", "name": "正新", "market": "上市", "theme": "PCB / 傳產與其他電子", "close": "29.95", "changePct": "+8.12%", "volume": "49,572", "volRatio": "1.48x", "weekPct": "+5.46%", "d10": "+2.22%", "d20": "+5.09%", "instTotal": "+6,473", "dtPct": "0.0%", "dfPct": "1.1%", "dfLevel": "foreign_short", "dfShort": "外資短線", "n_close": 29.95, "n_chg": 8.12, "n_vol": 49572, "n_vr": 1.48, "n_d5": 5.46, "n_d10": 2.22, "n_d20": 5.09, "n_inst": 6473, "n_dt": 0.0, "n_df": 1.13}, {"idx": 52, "code": "5388", "name": "中磊", "market": "上市", "theme": "網通 / 光通訊", "close": "109.5", "changePct": "+7.35%", "volume": "77,545", "volRatio": "2.28x", "weekPct": "+43.51%", "d10": "+52.29%", "d20": "+60.56%", "instTotal": "+3,255", "dtPct": "0.0%", "dfPct": "0.5%", "dfLevel": "normal", "dfShort": "一般", "n_close": 109.5, "n_chg": 7.35, "n_vol": 77545, "n_vr": 2.28, "n_d5": 43.51, "n_d10": 52.29, "n_d20": 60.56, "n_inst": 3255, "n_dt": 0.0, "n_df": 0.46}, {"idx": 53, "code": "2464", "name": "盟立", "market": "上市", "theme": "機器人 / 工具機 / 自動化", "close": "188.5", "changePct": "+7.10%", "volume": "43,172", "volRatio": "1.08x", "weekPct": "+4.43%", "d10": "+2.17%", "d20": "+32.75%", "instTotal": "-5,054", "dtPct": "0.0%", "dfPct": "0.3%", "dfLevel": "normal", "dfShort": "一般", "n_close": 188.5, "n_chg": 7.1, "n_vol": 43172, "n_vr": 1.08, "n_d5": 4.43, "n_d10": 2.17, "n_d20": 32.75, "n_inst": -5054, "n_dt": 0.0, "n_df": 0.28}, {"idx": 54, "code": "8996", "name": "高力", "market": "上市", "theme": "AI 散熱 / 伺服器 / 半導體與通路", "close": "1,215", "changePct": "+7.05%", "volume": "3,367", "volRatio": "1.06x", "weekPct": "-2.41%", "d10": "-5.81%", "d20": "+27.09%", "instTotal": "-604", "dtPct": "0.0%", "dfPct": "3.2%", "dfLevel": "normal", "dfShort": "一般", "n_close": 1215.0, "n_chg": 7.05, "n_vol": 3367, "n_vr": 1.06, "n_d5": -2.41, "n_d10": -5.81, "n_d20": 27.09, "n_inst": -604, "n_dt": 0.0, "n_df": 3.21}];
+let themeFilter='all';
+let chipFilter='all';
+let query='';
+let visibleLimit=40;
+const expanded=new Set([1, 2, 3]);
+
+function th(id){return THEMES.find(x=>x.id===id)||{name:'其他'}}
+function info(k,v,cls=''){return `<div class="info"><div class="k">${k}</div><div class="v ${cls}">${v}</div></div>`}
+function fmtLots(n){return n>0?`<span class="up">+${n.toLocaleString()}</span>`:n<0?`<span class="dn">${n.toLocaleString()}</span>`:'0'}
+
+function chipPillClass(lv){
+  if(lv==='high') return 'pill pill-high';
+  if(lv==='medium') return 'pill pill-medium';
+  if(lv==='healthy') return 'pill pill-healthy';
+  return 'pill pill-neutral';
+}
+
+function renderBrokerRows(list, isBuy){
+  if(!list||!list.length) return '<div class="b-row">無分點資料</div>';
+  return list.map(b=>{
+    const cls = b.isDF ? 'df-hit' : (b.isFS ? 'fs-hit' : '');
+    const tag = b.isDF ? '<span class="b-tag">隔日沖</span>' : (b.isFS ? '<span class="b-tag">外資</span>' : '');
+    const val = isBuy ? `+${b.net.toLocaleString()}` : `-${b.net.toLocaleString()}`;
+    return `<div class="b-row ${cls}"><span>${b.broker}${tag}</span><span class="mono">${val} 張 (${b.pct}%)</span></div>`;
+  }).join('');
+}
+
+function matchesChip(s){
+  if(chipFilter==='all') return true;
+  if(chipFilter==='df_warn') return s.dfLevel==='high'||s.dfLevel==='medium';
+  if(chipFilter==='df_high') return s.dfLevel==='high';
+  if(chipFilter==='healthy') return s.dfLevel==='healthy'||(s.instTotalLots>0 && s.dfLevel!=='high');
+  if(chipFilter==='locked') return s.locked;
+  return true;
+}
+
+function matchesQuery(s){
+  if(!query) return true;
+  const q=query.toLowerCase();
+  return s.code.toLowerCase().includes(q) || s.name.toLowerCase().includes(q) || s.reason.toLowerCase().includes(q) || s.dfLabel.toLowerCase().includes(q);
+}
+
+function render(){
+  const f=document.getElementById('filters'); f.innerHTML='';
+  const ab=document.createElement('button');
+  ab.textContent=`全部 (${STOCKS.length})`;
+  ab.className=themeFilter==='all'?'active':'';
+  ab.onclick=()=>{themeFilter='all';visibleLimit=40;render()};
+  f.appendChild(ab);
+
+  THEMES.forEach(t=>{
+    const n=STOCKS.filter(s=>s.theme===t.id).length;
+    if(!n) return;
+    const b=document.createElement('button');
+    b.textContent=`${t.name} (${n})`;
+    b.className=themeFilter===t.id?'active':'';
+    b.onclick=()=>{themeFilter=t.id;visibleLimit=40;render()};
+    f.appendChild(b);
+  });
+
+  const cf=document.getElementById('chip-filters'); cf.innerHTML='';
+  const chipOpts=[
+    {id:'all', label:`全部 (${STOCKS.length})`, warn:false},
+    {id:'df_high', label:`高隔日沖 (${STOCKS.filter(s=>s.dfLevel==='high').length})`, warn:true},
+    {id:'df_warn', label:`隔日沖介入合計 (${STOCKS.filter(s=>s.dfLevel==='high'||s.dfLevel==='medium').length})`, warn:true},
+    {id:'locked', label:`漲停鎖死 (${STOCKS.filter(s=>s.locked).length})`, warn:false},
+    {id:'healthy', label:`法人買超／低隔日沖 (${STOCKS.filter(s=>s.dfLevel==='healthy'||(s.instTotalLots>0&&s.dfLevel!=='high')).length})`, warn:false}
+  ];
+  chipOpts.forEach(opt=>{
+    const b=document.createElement('button');
+    b.textContent=opt.label;
+    if(chipFilter===opt.id) b.className=opt.warn?'active-warn':'active';
+    b.onclick=()=>{chipFilter=opt.id;visibleLimit=40;render()};
+    cf.appendChild(b);
+  });
+
+  const filtered=STOCKS.filter(s=>(themeFilter==='all'||s.theme===themeFilter)&&matchesChip(s)&&matchesQuery(s));
+  const meta=document.getElementById('result-meta');
+  const shown=filtered.slice(0, visibleLimit);
+  meta.textContent=`顯示 ${shown.length} / ${filtered.length} 檔（點擊卡片可展開分點與法人明細）`;
+
+  const list=document.getElementById('stock-list'); list.innerHTML='';
+  if(!filtered.length){
+    list.innerHTML='<div style="text-align:center;padding:32px;color:#7c8496;background:#171a21;border:1px solid #262b36;border-radius:10px">目前篩選條件下無符合個股</div>';
+    document.getElementById('load-more-wrap').innerHTML='';
+    return;
+  }
+
+  shown.forEach(s=>{
+    const t=th(s.theme);
+    const card=document.createElement('div');
+    card.className='stock-card'+(expanded.has(s.rank)?' expanded':'');
+    const lockTag = s.locked ? `<span class="pill pill-lock">${s.consecLU>=2?`連${s.consecLU}停`:'鎖漲停'} ${s.bidLockLots.toLocaleString()}張</span>` : '';
+    const chipTag = `<span class="${chipPillClass(s.dfLevel)}">${s.dfLabel}</span>`;
+    const alertBoxCls = s.dfLevel==='high'?'alert-high':s.dfLevel==='medium'?'alert-medium':s.dfLevel==='healthy'?'alert-healthy':'';
+    const instLine = `${fmtLots(s.instTotalLots)} 張（外 ${fmtLots(s.foreignLots)} / 投 ${fmtLots(s.trustLots)} / 自 ${fmtLots(s.dealerLots)}）`;
+    const plainPreview = s.reason.replace(/<[^>]+>/g,'');
+
+    card.innerHTML=`
+    <div class="card-header" data-r="${s.rank}">
+      <div class="rank mono">${s.rank}</div>
+      <div style="min-width:0">
+        <div class="title-line">
+          <span class="name">${s.name}</span>
+          <span class="code mono">${s.code}</span>
+          <span class="pill pill-mkt">${s.market}</span>
+          <span class="pill">${t.name}</span>
+          ${lockTag}
+          ${chipTag}
+        </div>
+        <div class="preview">${plainPreview}</div>
+      </div>
+      <div class="price">
+        <div><span class="p mono">${s.close}</span><span class="pct mono">${s.changePct}</span></div>
+        <div class="vol-mini mono">${s.volume} · 量比 ${s.volRatio}</div>
+      </div>
+    </div>
+    <div class="card-body"><div class="inner">
+      <div class="info-grid">
+        ${info('成交量 / 量比', `${s.volume} · ${s.volRatio}`, 'mono')}
+        ${info('成交值 / 市值', `${s.tradeValue} · ${s.marketCap}`, 'mono')}
+        ${info('近 5 / 10 / 20 日', `${s.weekPct} / ${s.d10} / ${s.d20}`, 'mono')}
+        ${info('強勢型態', s.breakType)}
+        ${info('三大法人', instLine, 'mono')}
+        ${info('當沖比 / 張數', `${s.dayTradePct}（${s.dayTradeLots.toLocaleString()} 張）`, 'mono')}
+        ${info('前15大主力集中度', `${s.mainConcPct>0?'+':''}${s.mainConcPct}%`, 'mono')}
+        ${info('知名隔日沖佔比', `${s.dfVolPct}%（+${s.dfNetLots.toLocaleString()} 張）`, s.dfVolPct>=10?'mono up':'mono')}
+      </div>
+
+      <div class="chip-box ${alertBoxCls}">
+        <div class="chip-head">
+          <div class="chip-title">券商分點與隔日沖判讀</div>
+          <span class="${chipPillClass(s.dfLevel)}">${s.dfLabel}</span>
+        </div>
+        <div class="chip-summary">${s.dfSummary}</div>
+        <div class="broker-grid">
+          <div class="broker-col">
+            <div class="bt">買超前 5 大分點</div>
+            ${renderBrokerRows(s.topBuyers, true)}
+          </div>
+          <div class="broker-col">
+            <div class="bt">賣超前 5 大分點</div>
+            ${renderBrokerRows(s.topSellers, false)}
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-list">
+        <div class="detail"><div class="k">驅動屬性</div><div class="v">${s.driver}</div></div>
+        <div class="detail"><div class="k">上漲原因</div><div class="v">${s.reason}</div></div>
+        <div class="detail"><div class="k">相關新聞 / 來源</div><div class="v">${s.news}</div></div>
+        <div class="detail"><div class="k">同題材連動</div><div class="v">${s.peers}</div></div>
+      </div>
+    </div></div>`;
+    list.appendChild(card);
+  });
+
+  document.querySelectorAll('.card-header').forEach(h=>h.onclick=()=>{
+    const r=+h.dataset.r; expanded.has(r)?expanded.delete(r):expanded.add(r); render();
+  });
+
+  const lm=document.getElementById('load-more-wrap');
+  if(filtered.length > visibleLimit){
+    const rem=filtered.length - visibleLimit;
+    lm.innerHTML=`<button class="load-more-btn" id="loadMoreBtn" type="button">顯示更多（剩餘 ${rem} 檔）</button>`;
+    document.getElementById('loadMoreBtn').onclick=()=>{visibleLimit+=60;render()};
+  } else {
+    lm.innerHTML='';
+  }
+}
+
+document.getElementById('searchBox').addEventListener('input', e=>{
+  query=e.target.value.trim();
+  visibleLimit=60;
+  render();
+});
+
+document.getElementById('toggleAllBtn').addEventListener('click', ()=>{
+  if(expanded.size > 0){
+    expanded.clear();
+    document.getElementById('toggleAllBtn').textContent='展開前 5 檔';
+  } else {
+    [1,2,3,4,5].forEach(r=>expanded.add(r));
+    document.getElementById('toggleAllBtn').textContent='全部收合';
+  }
+  render();
+});
+
+let tblSort={key:'idx', dir:1}; // 1=asc, -1=desc
+const tblFilters={};
+
+function initTableFilters(){
+  const fillSelect=(fkey, vals)=>{
+    const sel=document.querySelector(`#all-filter-row select[data-fkey="${fkey}"]`);
+    if(!sel) return;
+    vals.forEach(v=>{
+      const o=document.createElement('option');
+      o.value=v; o.textContent=v;
+      sel.appendChild(o);
+    });
+  };
+  fillSelect('market', [...new Set(ALL.map(s=>s.market))]);
+  fillSelect('theme', THEMES.map(t=>t.name).filter(n=>ALL.some(s=>s.theme===n)));
+  fillSelect('dfShort', ['高隔日沖','中隔日沖','外資短線','主力集中','當沖主導','一般'].filter(n=>ALL.some(s=>s.dfShort===n)));
+
+  document.querySelectorAll('#all-sort-row th').forEach(th=>{
+    th.addEventListener('click', ()=>{
+      const key=th.dataset.key;
+      const type=th.dataset.type;
+      if(tblSort.key===key){
+        tblSort.dir *= -1;
+      } else {
+        tblSort.key=key;
+        tblSort.dir = (type==='num' && key!=='idx') ? -1 : 1;
+      }
+      updateSortIcons();
+      renderAll();
+    });
+  });
+
+  document.querySelectorAll('#all-filter-row input, #all-filter-row select').forEach(el=>{
+    const ev = el.tagName==='SELECT' ? 'change' : 'input';
+    el.addEventListener(ev, ()=>{
+      tblFilters[el.dataset.fkey]={
+        val: el.value.trim(),
+        num: el.dataset.num==='1',
+        exact: el.dataset.exact==='1'
+      };
+      renderAll();
+    });
+  });
+
+  document.getElementById('resetTableBtn').addEventListener('click', ()=>{
+    tblSort={key:'idx', dir:1};
+    Object.keys(tblFilters).forEach(k=>delete tblFilters[k]);
+    document.querySelectorAll('#all-filter-row input').forEach(i=>i.value='');
+    document.querySelectorAll('#all-filter-row select').forEach(s=>s.value='');
+    updateSortIcons();
+    renderAll();
+  });
+  updateSortIcons();
+}
+
+function updateSortIcons(){
+  document.querySelectorAll('#all-sort-row th').forEach(th=>{
+    const active = th.dataset.key===tblSort.key;
+    th.classList.toggle('sorted', active);
+    const ico=th.querySelector('.sort-ico');
+    if(ico) ico.textContent = active ? (tblSort.dir===1 ? '▲' : '▼') : '↕';
+  });
+}
+
+function matchNumFilter(val, expr){
+  if(val===null || val===undefined) return false;
+  const clean=expr.replace(/[,%xX\s]/g,'');
+  const m=clean.match(/^(>=|<=|>|<|=)?(-?\d+(?:\.\d+)?)$/);
+  if(!m) return true;
+  const op=m[1] || '>=';
+  const num=parseFloat(m[2]);
+  if(op==='>=') return val >= num;
+  if(op==='<=') return val <= num;
+  if(op==='>') return val > num;
+  if(op==='<') return val < num;
+  if(op==='=') return val === num;
+  return true;
+}
+
+function renderAll(){
+  let rows = ALL.filter(s=>{
+    for(const [k, f] of Object.entries(tblFilters)){
+      if(!f || !f.val) continue;
+      if(f.num){
+        if(!matchNumFilter(s[k], f.val)) return false;
+      } else if(f.exact){
+        if(String(s[k]) !== f.val) return false;
+      } else {
+        if(!String(s[k]||'').toLowerCase().includes(f.val.toLowerCase())) return false;
+      }
+    }
+    return true;
+  });
+
+  rows.sort((a,b)=>{
+    const k=tblSort.key, d=tblSort.dir;
+    const va=a[k], vb=b[k];
+    const na=(va===null||va===undefined), nb=(vb===null||vb===undefined);
+    if(na && nb) return 0;
+    if(na) return 1;
+    if(nb) return -1;
+    if(typeof va==='number' && typeof vb==='number') return (va - vb) * d;
+    return String(va).localeCompare(String(vb), 'zh-Hant') * d;
+  });
+
+  const meta=document.getElementById('all-meta');
+  if(meta) meta.textContent=`顯示 ${rows.length} / ${ALL.length} 檔 · 點標題排序，數值欄可輸入如 1000 或 <50`;
+
+  const tbody=document.getElementById('all-body');
+  if(!rows.length){
+    tbody.innerHTML='<tr><td colspan="16" style="text-align:center;padding:24px;color:var(--muted)">無符合篩選條件的個股</td></tr>';
+    return;
+  }
+
+  tbody.innerHTML=rows.map(s=>{
+    const dfCls = s.dfLevel==='high'?'up':s.dfLevel==='medium'?'warn':'';
+    return `<tr>
+      <td class="num">${s.idx}</td>
+      <td class="mono">${s.code}</td>
+      <td><strong>${s.name}</strong></td>
+      <td>${s.market}</td>
+      <td>${s.theme}</td>
+      <td class="num">${s.close}</td>
+      <td class="num ${s.changePct.startsWith('+')?'up':'dn'}">${s.changePct}</td>
+      <td class="num">${s.volume}</td>
+      <td class="num">${s.volRatio}</td>
+      <td class="num ${s.weekPct.startsWith('+')?'up':s.weekPct.startsWith('-')?'dn':''}">${s.weekPct}</td>
+      <td class="num ${s.d10.startsWith('+')?'up':s.d10.startsWith('-')?'dn':''}">${s.d10}</td>
+      <td class="num ${s.d20.startsWith('+')?'up':s.d20.startsWith('-')?'dn':''}">${s.d20}</td>
+      <td class="num ${s.instTotal.startsWith('+')?'up':s.instTotal.startsWith('-')?'dn':''}">${s.instTotal}</td>
+      <td class="num">${s.dtPct}</td>
+      <td class="num ${dfCls}">${s.dfPct}</td>
+      <td class="${dfCls}">${s.dfShort}</td>
+    </tr>`;
+  }).join('');
+}
+
+render(); initTableFilters(); renderAll();
+
+function applyFontSize(sz){
+  document.body.classList.remove('fs-sm','fs-md','fs-lg');
+  document.body.classList.add('fs-'+sz);
+  document.querySelectorAll('#fsGroup .pref-btn').forEach(b=>b.classList.toggle('on', b.dataset.fs===sz));
+  try{ localStorage.setItem('tw_report_fs', sz); }catch(e){}
+}
+function applyBrightness(br){
+  document.body.classList.remove('br-dark','br-mid','br-bright','br-light');
+  if(br!=='mid') document.body.classList.add('br-'+br);
+  document.querySelectorAll('#brGroup .pref-btn').forEach(b=>b.classList.toggle('on', b.dataset.br===br));
+  try{ localStorage.setItem('tw_report_br', br); }catch(e){}
+}
+document.querySelectorAll('#fsGroup .pref-btn').forEach(b=>b.addEventListener('click', ()=>applyFontSize(b.dataset.fs)));
+document.querySelectorAll('#brGroup .pref-btn').forEach(b=>b.addEventListener('click', ()=>applyBrightness(b.dataset.br)));
+try{
+  applyFontSize(localStorage.getItem('tw_report_fs') || 'md');
+  const savedBr = localStorage.getItem('tw_report_br') || (localStorage.getItem('tw_report_theme')==='light' ? 'light' : 'mid');
+  applyBrightness(savedBr);
+}catch(e){
+  applyFontSize('md'); applyBrightness('mid');
+}
+</script>
+</body></html>
