@@ -28,7 +28,7 @@ iframe{width:100%;height:calc(100% - 46px);border:0;display:block;background:#1e
 </div>
 <iframe id="frame" title="台股強勢股日報內容"></iframe>
 <script>
-const REPORTS = [{"date": "20261223", "label": "2026/12/23", "file": "reports/20261223.html"}, {"date": "20261222", "label": "2026/12/22", "file": "reports/20261222.html"}, {"date": "20261221", "label": "2026/12/21", "file": "reports/20261221.html"}, {"date": "20261218", "label": "2026/12/18", "file": "reports/20261218.html"}, {"date": "20261217", "label": "2026/12/17", "file": "reports/20261217.html"}, {"date": "20261216", "label": "2026/12/16", "file": "reports/20261216.html"}];
+const REPORTS = [{"date": "20261224", "label": "2026/12/24", "file": "reports/20261224.html"}, {"date": "20261223", "label": "2026/12/23", "file": "reports/20261223.html"}, {"date": "20261222", "label": "2026/12/22", "file": "reports/20261222.html"}, {"date": "20261221", "label": "2026/12/21", "file": "reports/20261221.html"}, {"date": "20261218", "label": "2026/12/18", "file": "reports/20261218.html"}, {"date": "20261217", "label": "2026/12/17", "file": "reports/20261217.html"}, {"date": "20261216", "label": "2026/12/16", "file": "reports/20261216.html"}];
 const sel = document.getElementById('dateSel');
 const frame = document.getElementById('frame');
 const rawLink = document.getElementById('rawLink');
@@ -41,7 +41,7 @@ REPORTS.forEach(r => {
 });
 
 function loadReport(file) {
-  const busted = file + '?v=1798022316';
+  const busted = file + '?v=1798108785';
   frame.src = busted;
   rawLink.href = busted;
 }
